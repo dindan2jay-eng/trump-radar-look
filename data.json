@@ -1,32 +1,31 @@
 {
-  "last_updated": "2026/12/05 22:44",
+  "last_updated": "2026/12/05 23:32",
   "items": [
     {
-      "headline_zh": "路透曝川普媒體急掏2500萬追繳保證金",
-      "impact_zh": "路透指出川普媒體補繳保證金，引發市場對其加密資產財務槓桿與流動性壓力的擔憂。",
+      "headline_zh": "比特幣崩盤遭追繳！川普媒體急搬2500萬補破洞",
+      "impact_zh": "槓桿炒幣遇逆風，抵押品補繳反映流動性壓力，恐引發關聯資產連鎖拋售效應。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣/加密貨幣",
-        "川普概念股"
+        "比特幣",
+        "美股迷因股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:41:33 GMT"
     },
     {
-      "headline_zh": "關稅大逆轉？美政府退稅達千億美元",
-      "impact_zh": "ABC報導政府發放千億關稅退款，反映法規與貿易爭議成本，牽動進口商資金回流。",
-      "sentiment": "偏多題材",
+      "headline_zh": "關稅踢鐵板？川普政府退稅千億美元加劇財政負擔",
+      "impact_zh": "龐大退款反映關稅政策執行受阻與法律爭議，恐擴大美國財政赤字並擾亂供應鏈定價。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "美股大盤",
+        "美債",
         "進出口貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:51:56 GMT"
     },
     {
-      "headline_zh": "耶誕檔期硬傷！美中小零售商痛批關稅",
-      "impact_zh": "衛報指關稅推升成本，衝擊年底消費旺季零售商獲利，市場關注民生消費板塊承壓。",
+      "headline_zh": "旺季變心酸！美零售商痛批川普關稅根本剝皮",
+      "impact_zh": "關稅成本直接壓迫中小零售商毛利，若轉嫁消費者恐削弱節慶買氣並推升短期通膨。",
       "sentiment": "偏空警訊",
       "sectors": [
         "零售消費",
@@ -36,38 +35,37 @@
       "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
     },
     {
-      "headline_zh": "保守派媒認了：川普加密帝國慘遭重創",
-      "impact_zh": "國評雜誌分析川普相關加密項目受挫，打擊政治題材幣種信心，資金流向趨於保守。",
+      "headline_zh": "AI牛市有隱憂？潛在黑天鵝恐撼動川普經濟學",
+      "impact_zh": "高估值科技股對宏觀風險敏感度拉高，政策雜音可能促使法人獲利了結並加劇波動。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣/加密貨幣",
-        "Web3概念"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEtON1dIbDhJTVFHVGExZEZSZ2YtbVA5ckFmNFc2N2NZU0hoNXVoUmo3RGVJeHg1QTh6T05wMjNNNHJhRmZ1M1NzT1RaNzFlT3oySWVHTG9pcmtabmxJcGxhRTJ5MkNXcUZidmVMeUVYWHI1aFBSVHlTOGROUHpUVEF4SmM?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "headline_zh": "警報響起！潛在利空恐顛覆AI牛市",
-      "impact_zh": "研調警示宏觀政策變數可能干擾AI行情與經濟動能，牽動半導體與高估值科技股評價。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "AI科技股",
+        "AI概念股",
         "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm1jLTRVLU9uLVMxaExSNV9zYXg2d1VESlVvVEV6dl9OaHM1cmRJVTRLYVM4aV9McF92eGkwLVRmWHpVMUJhSlNMU1RVS000VlZfalVCejJpYXFUU2VjQkhnQlQ3emRmeEN6Rno0ZFlvNjdDOVpyZUNBa1dWSkxFRHJpV3gzaElNSy1yaDFob004N0o0SVNSem45R3pHVmlvcnhLb0dRWUt3RThJNkxaLXIzXzk0eGZPM3JMQnU5elRKNDR3ajVidg?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:06:02 GMT"
     },
     {
-      "headline_zh": "幣價崩跌牽連！川普媒體爆兩億貸款追繳",
-      "impact_zh": "Yahoo財經指幣價下挫觸發貸款追繳，凸顯企業重押加密資產作為擔保的連鎖風險。",
+      "headline_zh": "幣價跳水被抄家！川普媒體2億美元貸款驚傳追繳",
+      "impact_zh": "巨額貸款遭保證金催繳，打擊市場對加密貨幣政策題材信心，幣圈流動性風險升溫。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣/加密貨幣",
+        "比特幣",
         "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
       "pubDate": "Sat, 05 Dec 2026 00:53:00 GMT"
+    },
+    {
+      "headline_zh": "賣錶兼賣吉他！川普狂撈22億鎂展現吸金體質",
+      "impact_zh": "個人資產收益龐大且來源多元，雖顯現其IP號召力，但也引來利益衝突與監管檢視眼光。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "川普概念股",
+        "精品消費"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"
     }
   ]
 }

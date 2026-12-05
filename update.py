@@ -63,7 +63,7 @@ def analyze_with_gemini(news_items):
         headers={"Content-Type": "application/json"}
     )
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=180) as resp:
             res_data = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         print("API 錯誤詳細內容：", e.read().decode("utf-8"))

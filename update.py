@@ -1,6 +1,7 @@
 import os
 import json
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
@@ -21,8 +22,24 @@ def fetch_news():
         })
     return items
 
+def get_available_model():
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
+    req = urllib.request.Request(url)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    models = [
+        m["name"] for m in data.get("models", [])
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+    ]
+    # 優先挑最新且免費額度高的 flash 模型
+    flash_models = [m for m in models if "flash" in m.lower() and "tts" not in m.lower() and "image" not in m.lower()]
+    chosen = flash_models[-1] if flash_models else models[0]
+    print("自動選用模型：", chosen)
+    return chosen
+
 def analyze_with_gemini(news_items):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+    model_name = get_available_model()
+    url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={API_KEY}"
     prompt = f"""
 你是一位毒舌、精準的台灣財經新聞編輯。請閱讀以下最新關於川普的英文財經新聞標題，挑出最具市場影響力或話題性的 6 則，並回傳嚴格的 JSON 陣列。
 每個物件必須包含以下欄位：
@@ -45,8 +62,12 @@ def analyze_with_gemini(news_items):
         data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json"}
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        res_data = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            res_data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        print("API 錯誤詳細內容：", e.read().decode("utf-8"))
+        raise
     text = res_data["candidates"][0]["content"]["parts"][0]["text"]
     return json.loads(text)
 

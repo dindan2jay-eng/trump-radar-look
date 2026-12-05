@@ -1,21 +1,67 @@
 {
-  "last_updated": "2026/12/05 21:08",
+  "last_updated": "2026/12/05 22:00",
   "items": [
     {
-      "headline_zh": "川普政府發還千億關稅 退稅金流牽動通膨",
-      "impact_zh": "ABC新聞指出退稅金額達千億，或緩解進口商成本壓力，同時引發赤字與通膨討論。",
+      "headline_zh": "關稅戰打到國庫倒貼？百億退稅引震撼",
+      "impact_zh": "美國政府退還千億關稅，反映貿易政策法理爭議，短線舒緩進口商成本壓力。",
       "sentiment": "偏多題材",
       "sectors": [
         "關稅概念股",
-        "美債",
-        "零售通路"
+        "美股零售",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:51:56 GMT"
     },
     {
-      "headline_zh": "黑天鵝來襲？川普政策恐動搖AI牛市根基",
-      "impact_zh": "Motley Fool分析非預期變數恐干擾整體經濟，引發市場對高估值科技股修正之擔憂。",
+      "headline_zh": "比特幣跳水！川普媒體急補八億保證金",
+      "impact_zh": "川普媒體被迫緊急補繳保證金，揭露其加密資產曝險引發的流動性壓力。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣",
+        "川普概念股",
+        "美股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 11:41:33 GMT"
+    },
+    {
+      "headline_zh": "幣價崩跌拖下水！川普媒體驚爆被追繳",
+      "impact_zh": "2億美元貸款因比特幣重挫遭追繳，引發市場對川普概念股槓桿斷頭的擔憂。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "川普概念股",
+        "比特幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:53:00 GMT"
+    },
+    {
+      "headline_zh": "金主豪擲百億搬救兵！川普媒體獲大金援",
+      "impact_zh": "加密貨幣金主注資4.5億美元解圍，暫解債務燃眉之急但恐加深政商綁定疑慮。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "川普概念股",
+        "比特幣",
+        "金融科技"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 14:10:22 GMT"
+    },
+    {
+      "headline_zh": "旺季不旺！高關稅重創美零售小商家",
+      "impact_zh": "年底旺季面臨關稅成本轉嫁困難，小型零售商獲利受創，或壓抑民間消費力道。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "美股零售",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
+    },
+    {
+      "headline_zh": "黑天鵝來襲？川普政策恐掀AI牛市底牌",
+      "impact_zh": "市場分析指非預期變數恐衝擊川普政權經濟佈局，令高估值AI板塊面臨回檔考驗。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
@@ -24,50 +70,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm1jLTRVLU9uLVMxaExSNV9zYXg2d1VESlVvVEV6dl9OaHM1cmRJVTRLYVM4aV9McF92eGkwLVRmWHpVMUJhSlNMU1RVS000VlZfalVCejJpYXFUU2VjQkhnQlQ3emRmeEN6Rno0ZFlvNjdDOVpyZUNBa1dWSkxFRHJpV3gzaElNSy1yaDFob004N0o0SVNSem45R3pHVmlvcnhLb0dRWUt3RThJNkxaLXIzXzk0eGZPM3JMQnU5elRKNDR3ajVidg?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:06:02 GMT"
-    },
-    {
-      "headline_zh": "幣圈金主注資4.5億 川普媒體獲金援還債",
-      "impact_zh": "CNBC報導政治捐款者提供巨額貸款協助償債，引發市場對政商金流與監管風險之關注。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "加密貨幣",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 14:10:22 GMT"
-    },
-    {
-      "headline_zh": "比特幣暴跌引爆保證金追繳 川普媒體承壓",
-      "impact_zh": "Yahoo Finance報導幣價下滑引發兩億美元貸款保證金追繳，增加相關標的流動性疑慮。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 00:53:00 GMT"
-    },
-    {
-      "headline_zh": "急調2500萬美元 川普媒體補繳保證金",
-      "impact_zh": "路透指出該公司已轉移資金因應追繳，顯示槓桿部位受加密資產價格震盪之衝擊。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "金融科技"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:41:33 GMT"
-    },
-    {
-      "headline_zh": "川普加密版圖受挫 保守派媒體敲響警鐘",
-      "impact_zh": "National Review分析其加密事業面臨逆風，投機買盤退潮可能壓抑相關題材資產表現。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "加密貨幣",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEtON1dIbDhJTVFHVGExZEZSZ2YtbVA5ckFmNFc2N2NZU0hoNXVoUmo3RGVJeHg1QTh6T05wMjNNNHJhRmZ1M1NzT1RaNzFlT3oySWVHTG9pcmtabmxJcGxhRTJ5MkNXcUZidmVMeUVYWHI1aFBSVHlTOGROUHpUVEF4SmM?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:00:00 GMT"
     }
   ]
 }

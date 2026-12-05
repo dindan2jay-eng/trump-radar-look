@@ -1,68 +1,74 @@
 {
-  "last_updated": "2026/12/06 06:32",
+  "last_updated": "2026/12/06 07:29",
   "items": [
     {
-      "headline_zh": "路透指川普媒體急掏2500萬鎂補保證金",
-      "impact_zh": "路透引述消息稱其補繳保證金，市場憂流動性壓力衝擊DJT股價及加密貨幣。",
+      "headline_zh": "川普媒體驚傳補繳2500萬追繳保證金",
+      "impact_zh": "川普媒體被迫搬錢補倉，暴露槓桿操作隱憂，重挫市場對川普概念股與加密市場的流動性信心。",
       "sentiment": "偏空警訊",
       "sectors": [
         "川普概念股",
-        "比特幣/加密貨幣"
+        "比特幣",
+        "金融科技"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:41:33 GMT"
     },
     {
-      "headline_zh": "衛報曝關稅重擊美零售商 耶誕旺季變虛稅",
-      "impact_zh": "衛報報導關稅推升進口成本與物價，恐壓抑零售銷售數據並引發通膨疑慮。",
+      "headline_zh": "比特幣跌到哪會再爆倉？市場緊盯斷頭線",
+      "impact_zh": "市場推演川普媒體下一次保證金追繳防線，若幣價續跌恐引發踩踏賣壓，加密幣波動度急速飆升。",
       "sentiment": "偏空警訊",
       "sectors": [
+        "比特幣",
+        "虛擬貨幣交易所",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFZCeWh1ZW90QkFBTmNXZjJwMW5qQjY2Und1OF80amd3ZTMwbkM1TTNFNVJSSHk0SVVESGR2YVRwTS15Vy1SVUttT2NvUWdBdXBjbDlFSlVmRVYzcGc2N3UtV1dXOE40SlJQZ0VrRFByYTlFY01rYUpCTnlWYktkZ0VJSnZsVTZQRDIzVjVYczNwZjVmMzhQbDhB?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 15:17:44 GMT"
+    },
+    {
+      "headline_zh": "旺季迎關稅重拳！美零售小商哀號是冤枉稅",
+      "impact_zh": "進口關稅成本直撲終端，侵蝕中小零售商利潤並助長通膨，可能衝擊年底消費旺季數據與降息預期。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "零售通路",
         "關稅概念股",
-        "美股零售業"
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
       "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
     },
     {
-      "headline_zh": "雅虎財經稱美政府若入股輝達需砸三千億",
-      "impact_zh": "報導評估政府入股代價極高，引發市場對科技主權與AI巨頭股權架構的討論。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "AI概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 16:27:54 GMT"
-    },
-    {
-      "headline_zh": "傻瓜投資指南示警：黑天鵝恐重創AI牛市",
-      "impact_zh": "該分析指出潛在總體風險可能干擾川普經濟政策，引發高估值科技股震盪。",
+      "headline_zh": "非預期黑天鵝來襲？恐攪局川普AI大牛市",
+      "impact_zh": "市場預警非典型變數恐衝擊川普新政與AI投資狂潮，科技權值股面臨評價面修正壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
         "AI概念股",
-        "美股大盤"
+        "美股大盤",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm1jLTRVLU9uLVMxaExSNV9zYXg2d1VESlVvVEV6dl9OaHM1cmRJVTRLYVM4aV9McF92eGkwLVRmWHpVMUJhSlNMU1RVS000VlZfalVCejJpYXFUU2VjQkhnQlQ3emRmeEN6Rno0ZFlvNjdDOVpyZUNBa1dWSkxFRHJpV3gzaElNSy1yaDFob004N0o0SVNSem45R3pHVmlvcnhLb0dRWUt3RThJNkxaLXIzXzk0eGZPM3JMQnU5elRKNDR3ajVidg?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:06:02 GMT"
     },
     {
-      "headline_zh": "台北時報稱川普對台軍售未給出具體時間",
-      "impact_zh": "報導指軍售時程不明確，可能牽動地緣政治風險溢價與國防供應鏈走勢。",
+      "headline_zh": "對台軍售沒給時間表，川普只打太極嘴砲？",
+      "impact_zh": "川普未提具體交貨時程，增添地緣政治與國防採購不確定性，軍工題材短線轉為觀望震盪。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "軍工概念股",
+        "地緣政治",
         "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRbWtiZ0RJRlZIUmpCWGNaYzZ6a01YY0FuUUwzLXdVVUlPMFhRMkF2bUVFOWg1WUw2UWpucWVRcEpKZVZ3NWJsZVljWHNneHd1WXdSSkZOcF9pREdIY2ZzMW1FVVVwN0NDNUtDVU5Bb0oxdTZQdU92emVn?oc=5",
       "pubDate": "Sat, 05 Dec 2026 16:00:00 GMT"
     },
     {
-      "headline_zh": "ABC曝川普年賺22億鎂 不只靠加密幣",
-      "impact_zh": "報導揭露地產與周邊收益占大宗，淡化外界對其個人財務純押注幣圈的看法。",
+      "headline_zh": "吉他手錶房產通通賣！川普吸金22億不只靠幣",
+      "impact_zh": "川普龐大非幣資產曝光，顯示其變現管道多元，短線削弱幣圈政策獨厚加密市場的單一幻想。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "川普概念股",
-        "比特幣/加密貨幣"
+        "房地產",
+        "比特幣",
+        "奢侈品消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"

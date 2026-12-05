@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>川普金句與股市雷達｜24H 自動追蹤</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans p-4 md:p-8">
+  <div class="max-w-3xl mx-auto">
+    <!-- Header -->
+    <header class="text-center mb-8">
+      <div class="inline-block px-3 py-1 rounded-full bg-red-500/20 text-red-400 text-xs font-bold mb-2 border border-red-500/30">
+        ● 24H AI 自動監控中
+      </div>
+      <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white mb-2">
+        🦅 川普金句與股市雷達
+      </h1>
+      <p class="text-slate-400 text-sm">每小時自動掃描全球財經快訊，AI 秒譯重點與受影響板塊</p>
+      <p id="updateTime" class="text-xs text-amber-400/90 mt-2">資料載入中...</p>
+    </header>
+
+    <!-- 變現橫幅（可換成券商開戶 / 交易所返佣連結） -->
+    <div class="bg-gradient-to-r from-amber-500/20 via-slate-900 to-indigo-500/20 border border-amber-500/30 rounded-2xl p-4 mb-6 flex flex-col md:flex-row items-center justify-between gap-3">
+      <div>
+        <div class="text-sm font-bold text-amber-300">⚡ 怕半夜被川普突襲？提早準備好美股／複委託帳戶</div>
+        <div class="text-xs text-slate-400">透過專屬連結開戶，享手續費優惠與即時行情工具</div>
+      </div>
+      <a href="https://你的推薦連結放這裡" target="_blank" class="shrink-0 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs px-4 py-2.5 rounded-xl transition">
+        領取開戶優惠 →
+      </a>
+    </div>
+
+    <!-- 新聞卡片列表 -->
+    <main id="cards" class="space-y-4">
+      <div class="text-center text-slate-500 py-12">正在連線取得最新情報...</div>
+    </main>
+
+    <!-- 免責聲明 -->
+    <footer class="mt-10 pt-6 border-t border-slate-800 text-center text-xs text-slate-500 space-y-1">
+      <p>⚠️ 免責聲明：本網站內容由 AI 自動彙整全球公開新聞並翻譯整理，僅供資訊參考，不構成任何投資建議或買賣邀約。</p>
+      <p>市場波動劇烈，投資前請獨立判斷並自負風險。</p>
+    </footer>
+  </div>
+
+  <script>
+    const badgeStyle = {
+      "偏多題材": "bg-rose-500/20 text-rose-300 border-rose-500/40",
+      "偏空警訊": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "嘴砲觀望": "bg-amber-500/20 text-amber-300 border-amber-500/40"
+    };
+
+    async function loadData() {
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("尚未產生資料");
+        const data = await res.json();
+
+        document.getElementById("updateTime").innerText = `最後自動更新時間（台北）：${data.last_updated}`;
+        const container = document.getElementById("cards");
+        container.innerHTML = data.items.map(item => {
+          const style = badgeStyle[item.sentiment] || badgeStyle["嘴砲觀望"];
+          const tags = (item.sectors || []).map(s =>
+            `<span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md border border-slate-700">#${s}</span>`
+          ).join("");
+
+          return `
+            <article class="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-2xl p-5 transition shadow-lg">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full border ${style}">${item.sentiment}</span>
+                <a href="${item.link}" target="_blank" class="text-xs text-slate-400 hover:text-amber-400 transition">閱讀英文原文 ↗</a>
+              </div>
+              <h2 class="text-lg md:text-xl font-bold text-white mb-2 leading-snug">${item.headline_zh}</h2>
+              <p class="text-sm text-slate-300 mb-4 leading-relaxed">${item.impact_zh}</p>
+              <div class="flex flex-wrap gap-2">${tags}</div>
+            </article>
+          `;
+        }).join("");
+      } catch (e) {
+        document.getElementById("cards").innerHTML = `
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8 text-center text-slate-400 text-sm">
+            雷達剛架設完成！請先到 GitHub 的 Actions 頁面手動按一次「Run workflow」抓取第一批資料。
+          </div>`;
+      }
+    }
+    loadData();
+  </script>
+</body>
+</html>

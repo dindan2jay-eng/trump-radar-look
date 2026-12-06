@@ -1,70 +1,77 @@
 {
-  "last_updated": "2026/12/06 18:43",
+  "last_updated": "2026/12/07 04:38",
   "items": [
     {
-      "headline_zh": "川普媒體急掏2500萬美元補保證金？",
-      "impact_zh": "路透報導DJT傳追加保證金，引發市場對其營運流動性與關聯幣種波動之疑慮。",
+      "headline_zh": "升息在即！川普公然施壓聯準會「給我巨幅降息」",
+      "impact_zh": "直接挑戰央行獨立性，加劇利率政策與金融市場預期的對立與波動。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美債",
+        "美股大盤",
+        "美元外匯"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 18:09:29 GMT"
+    },
+    {
+      "headline_zh": "川普媒體慘遭追繳保證金！緊急挪用2500萬美元救火",
+      "impact_zh": "凸顯川普概念股流動性風險與槓桿隱憂，加深其加密資產部位的不穩定性。",
       "sentiment": "偏空警訊",
       "sectors": [
         "川普概念股",
-        "加密貨幣"
+        "比特幣",
+        "迷因股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
     },
     {
-      "headline_zh": "美媒數據檢驗：關稅政策恐拖累美股",
-      "impact_zh": "Motley Fool分析指關稅推升企業成本，市場憂心通膨反彈壓抑美股評價面。",
+      "headline_zh": "才剛借一週就拉警報！川普媒體加密盟友貸款吃緊",
+      "impact_zh": "連環債務壓力打擊投資人信心，使市場高度質疑川普加密生態系的資金鏈安全。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣",
+        "加密貨幣概念股",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ZHBGWk1PQWJEUW5CdTUtclRzdTZWRHpwcXpjZl9udFZvazZBRXdYY1pJWjkxMXJQdXJmWXhwVVgzR1RxVmI0QnIzcHRuLV9ldU13MzRMc18tV1puT1dORHBILVA0T2cxUU1hMHp6cDEwZzdlMVh4NXNQZw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 16:30:53 GMT"
+    },
+    {
+      "headline_zh": "川普政府認賠退稅破千億！關稅政策面臨巨額反噬",
+      "impact_zh": "巨額退稅衝擊財政收入預期，同時也暴露出先前關稅壁壘引發的法律與政策瑕疵。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "美債",
+        "進出口貿易"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 17:38:50 GMT"
+    },
+    {
+      "headline_zh": "數據打臉！外媒痛批川普關稅重創美股與經濟表現",
+      "impact_zh": "強化市場對保護主義引發停滯性通膨的擔憂，削弱製造業復甦題材的說服力。",
       "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
-        "關稅概念股"
+        "關稅概念股",
+        "跨國製造業"
       ],
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
       "pubDate": "Sun, 06 Dec 2026 09:06:02 GMT"
     },
     {
-      "headline_zh": "耶誕旺季遇關稅！美零售商叫苦連天",
-      "impact_zh": "衛報報導關稅墊高進口成本，市場擔憂零售商獲利承壓並衝擊終端消費意願。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "零售消費",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
-    },
-    {
-      "headline_zh": "洛時評論：政治光環難救加密帝國泡沫",
-      "impact_zh": "洛時專欄指出名人效應引發過度投機，市場關注相關數位資產價格劇烈震盪風險。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDdGZ1ZzMFN1MllXUGl2R1h4eC11QlFLM3VjaFFLNk1nX241YWtwZXplTVpHaXJ5blAtTW80bzlLMzZXUzlHbS1TNk9nYlRwUHV3UExyRVNNUzFMWmo3LU9zdFhVUFFxX3Q2a0RsVFV5dVlWa0xzZ2RZV3ZSZG1KSlRTYzBJS2YtWEVpUHVVSC1CeGIwZVVQdUNpV2lMa25PcmFBZg?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "headline_zh": "非全靠幣圈！川普申報逾20億副業收入",
-      "impact_zh": "ABC報導川普多元資產進帳，市場多視為個人政治話題，對總體資金行情影響中性。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "川普概念股",
-        "房地產"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"
-    },
-    {
-      "headline_zh": "美築貿易壁壘！印度加速拓展多邊版圖",
-      "impact_zh": "DW報導印度趁勢拓展新貿易網絡，帶動市場聚焦全球供應鏈重組與新興市場轉單題材。",
+      "headline_zh": "美股邁向「23/5」交易時代！全天候廝殺引爆流動性變革",
+      "impact_zh": "延長交易時間將徹底改變全球夜盤定價與避險模式，放大重大政治言論引發的震盪。",
       "sentiment": "偏多題材",
       "sectors": [
-        "新興市場",
-        "原物料"
+        "券商交易平台",
+        "金融股",
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 06:55:08 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEZxQU5jeXNzVWJSZmktZ2tLejNKaEhJYUdMcG1mWU9USll5akQ3OHFURVdUcE1FNmhvLWlVQ2hSbFlIMFVleWF1UllpclB1dndldFRQRWVMbHdERXB1OUxPN2FZMk5wcGk0MVpaN0I1Z3M0d0xrdlNuNUl3cGxYTHA0ZE56c3ctVGs2M01ORWMzLUowWXBYSFI4aXA?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 10:00:00 GMT"
     }
   ]
 }

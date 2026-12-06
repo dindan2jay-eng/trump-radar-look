@@ -1,67 +1,71 @@
 {
-  "last_updated": "2026/12/06 16:05",
+  "last_updated": "2026/12/06 17:42",
   "items": [
     {
-      "headline_zh": "川普媒體補繳2500萬鎂保證金！幣圈斷頭潮來了？",
-      "impact_zh": "據路透社報導，川普媒體面臨追繳保證金，引發市場對相關概念股與加密資產流動性緊縮的擔憂。",
+      "headline_zh": "川普媒體驚爆追繳令！急調2500萬美元補破網",
+      "impact_zh": "外媒指出DJT補繳保證金，市場高度警惕加密資產質押風險與流動性壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
+        "川普概念股",
         "比特幣",
-        "美股迷因股"
+        "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
     },
     {
-      "headline_zh": "2億美元融資拉警報！微策略等持幣企業皮皮挫",
-      "impact_zh": "比特幣重挫觸發巨額補倉，Yahoo財經指出市場緊盯將加密貨幣列為儲備的上市企業骨牌效應。",
+      "headline_zh": "比特幣崩跌引爆2億美元追繳！微策略等恐成下一個？",
+      "impact_zh": "外媒分析質押借貸遭追繳，引發市場對企業比特幣儲備策略連鎖斷頭的擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "美股科技股"
+        "加密貨幣概念股",
+        "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUdWb09TQkNWQkx4bHctWnNSRU90amNPNTIxb1kzSGpuY19yY281R2lVWmlfN0NZYi1GQ1RYamhYV2M1Q0lscno1SUFhZXBycWdBbUF4ZGszVS1vWGlEZEM2MU5IYXZhX2Qtcms4NnhrdWlmTGt5RDVJeE5hNDVXaWhaNFZfYW40VnE3RHFScXB0SHlmLVNj?oc=5",
       "pubDate": "Sun, 06 Dec 2026 01:36:00 GMT"
     },
     {
-      "headline_zh": "關稅大刀砍向耶誕旺季！美中小零售商怨聲載道",
-      "impact_zh": "衛報指出關稅成本轉嫁抑制終端消費，適逢年末消費旺季，恐衝擊零售業獲利與通膨預期。",
+      "headline_zh": "關稅救國破功？外媒示警：美股與經濟數據雙雙受挫",
+      "impact_zh": "外媒指出關稅推升通膨並打擊景氣，打擊市場對川普經貿政策提振經濟的預期。",
       "sentiment": "偏空警訊",
       "sectors": [
+        "美股大盤",
         "關稅概念股",
-        "零售消費股"
+        "通膨/美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 09:06:02 GMT"
+    },
+    {
+      "headline_zh": "旺季不旺！川普關稅重擊美零售商，業者嘆純屬虛稅",
+      "impact_zh": "外媒報導關稅增加進口成本與庫存壓力，衝擊中小零售商年底消費旺季獲利。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "零售消費",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
       "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
     },
     {
-      "headline_zh": "關稅極限施壓印度！供應鏈轉移蒙陰影代價高",
-      "impact_zh": "南華早報分析美對印關稅施壓收效甚微且代價沉重，增加跨國供應鏈佈局與新興市場貿易風險。",
+      "headline_zh": "年收22億美元！川普靠房產手錶吉他全方位吸金",
+      "impact_zh": "外媒揭露其非幣圈收益來源廣泛，展現其個人商業帝國在各領域的變現吸金力。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "新興市場",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 09:46:32 GMT"
-    },
-    {
-      "headline_zh": "川普年收22億美元！不靠幣圈靠吉他與地產？",
-      "impact_zh": "ABC報導披露其龐大收益結構，多元資產佈局顯示個人商業利益與政策題材緊密交織。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
+        "川普概念股",
         "房地產",
-        "資產管理"
+        "精品消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"
     },
     {
-      "headline_zh": "全美最大操盤手？社論諷川普一張嘴攪動華爾街",
-      "impact_zh": "專欄稱其言論頻繁劇烈擾動資本市場，投資人需承受白宮政策反覆帶來的超額波動風險。",
+      "headline_zh": "推特操盤手變白宮操盤官？專欄評川普言論牽動大盤",
+      "impact_zh": "外媒專欄指出政策發言常直接引發市場震盪，投資人需密切關注政治言論波動。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股",
+        "美股大盤",
         "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkNMWXRKSE5HN3lyVTlMS2hyR2dVRV9tZURLN1hEdFd1SzFsbVVrZmNPMTRoM1M5OERsYV9aMDVKWWtKQWJ3LVBXSXNkRWUzeHY5RjgzX2tDUDIzalJYVThOQ1lUR3FNZk5veGoxRGpUOEpid3FBT0ktUTZraS0yZG1FaEJsamVPdkdnRGJqSQ?oc=5",

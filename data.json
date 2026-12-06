@@ -1,45 +1,31 @@
 {
-  "last_updated": "2026/12/06 17:42",
+  "last_updated": "2026/12/06 18:43",
   "items": [
     {
-      "headline_zh": "川普媒體驚爆追繳令！急調2500萬美元補破網",
-      "impact_zh": "外媒指出DJT補繳保證金，市場高度警惕加密資產質押風險與流動性壓力。",
+      "headline_zh": "川普媒體急掏2500萬美元補保證金？",
+      "impact_zh": "路透報導DJT傳追加保證金，引發市場對其營運流動性與關聯幣種波動之疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "川普概念股",
-        "比特幣",
-        "美股"
+        "加密貨幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
     },
     {
-      "headline_zh": "比特幣崩跌引爆2億美元追繳！微策略等恐成下一個？",
-      "impact_zh": "外媒分析質押借貸遭追繳，引發市場對企業比特幣儲備策略連鎖斷頭的擔憂。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "加密貨幣概念股",
-        "美股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUdWb09TQkNWQkx4bHctWnNSRU90amNPNTIxb1kzSGpuY19yY281R2lVWmlfN0NZYi1GQ1RYamhYV2M1Q0lscno1SUFhZXBycWdBbUF4ZGszVS1vWGlEZEM2MU5IYXZhX2Qtcms4NnhrdWlmTGt5RDVJeE5hNDVXaWhaNFZfYW40VnE3RHFScXB0SHlmLVNj?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 01:36:00 GMT"
-    },
-    {
-      "headline_zh": "關稅救國破功？外媒示警：美股與經濟數據雙雙受挫",
-      "impact_zh": "外媒指出關稅推升通膨並打擊景氣，打擊市場對川普經貿政策提振經濟的預期。",
+      "headline_zh": "美媒數據檢驗：關稅政策恐拖累美股",
+      "impact_zh": "Motley Fool分析指關稅推升企業成本，市場憂心通膨反彈壓抑美股評價面。",
       "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
-        "關稅概念股",
-        "通膨/美債"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
       "pubDate": "Sun, 06 Dec 2026 09:06:02 GMT"
     },
     {
-      "headline_zh": "旺季不旺！川普關稅重擊美零售商，業者嘆純屬虛稅",
-      "impact_zh": "外媒報導關稅增加進口成本與庫存壓力，衝擊中小零售商年底消費旺季獲利。",
+      "headline_zh": "耶誕旺季遇關稅！美零售商叫苦連天",
+      "impact_zh": "衛報報導關稅墊高進口成本，市場擔憂零售商獲利承壓並衝擊終端消費意願。",
       "sentiment": "偏空警訊",
       "sectors": [
         "零售消費",
@@ -49,27 +35,36 @@
       "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
     },
     {
-      "headline_zh": "年收22億美元！川普靠房產手錶吉他全方位吸金",
-      "impact_zh": "外媒揭露其非幣圈收益來源廣泛，展現其個人商業帝國在各領域的變現吸金力。",
+      "headline_zh": "洛時評論：政治光環難救加密帝國泡沫",
+      "impact_zh": "洛時專欄指出名人效應引發過度投機，市場關注相關數位資產價格劇烈震盪風險。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "加密貨幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDdGZ1ZzMFN1MllXUGl2R1h4eC11QlFLM3VjaFFLNk1nX241YWtwZXplTVpHaXJ5blAtTW80bzlLMzZXUzlHbS1TNk9nYlRwUHV3UExyRVNNUzFMWmo3LU9zdFhVUFFxX3Q2a0RsVFV5dVlWa0xzZ2RZV3ZSZG1KSlRTYzBJS2YtWEVpUHVVSC1CeGIwZVVQdUNpV2lMa25PcmFBZg?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "headline_zh": "非全靠幣圈！川普申報逾20億副業收入",
+      "impact_zh": "ABC報導川普多元資產進帳，市場多視為個人政治話題，對總體資金行情影響中性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "川普概念股",
-        "房地產",
-        "精品消費"
+        "房地產"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"
     },
     {
-      "headline_zh": "推特操盤手變白宮操盤官？專欄評川普言論牽動大盤",
-      "impact_zh": "外媒專欄指出政策發言常直接引發市場震盪，投資人需密切關注政治言論波動。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "美築貿易壁壘！印度加速拓展多邊版圖",
+      "impact_zh": "DW報導印度趁勢拓展新貿易網絡，帶動市場聚焦全球供應鏈重組與新興市場轉單題材。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "美股大盤",
-        "美債"
+        "新興市場",
+        "原物料"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkNMWXRKSE5HN3lyVTlMS2hyR2dVRV9tZURLN1hEdFd1SzFsbVVrZmNPMTRoM1M5OERsYV9aMDVKWWtKQWJ3LVBXSXNkRWUzeHY5RjgzX2tDUDIzalJYVThOQ1lUR3FNZk5veGoxRGpUOEpid3FBT0ktUTZraS0yZG1FaEJsamVPdkdnRGJqSQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 05:02:50 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:55:08 GMT"
     }
   ]
 }

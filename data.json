@@ -1,73 +1,66 @@
 {
-  "last_updated": "2026/12/06 10:00",
+  "last_updated": "2026/12/06 11:45",
   "items": [
     {
-      "headline_zh": "川普媒體被迫補繳2500萬鎂保證金！幣圈追繳令炸裂",
-      "impact_zh": "川普集團槓桿操作面臨斷頭風險，若幣價續跌恐引發拋售潮，重創市場流動性信心。",
+      "headline_zh": "川普媒體驚傳遭追繳保證金！緊急補倉2500萬鎂",
+      "impact_zh": "凸顯川普概念股與加密資產槓桿過高的流動性風險，若幣價續跌恐引發拋售潮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "迷因股/DJT",
-        "加密貨幣交易所"
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
     },
     {
-      "headline_zh": "關稅大棒痛擊旺季！美零售商怒轟：根本平民空頭稅",
-      "impact_zh": "進口關稅成本轉嫁終端消費者，年底假期旺季買氣恐受壓抑，侵蝕零售商獲利表現。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美國零售股",
-        "關稅概念股",
-        "消費性電子"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
-    },
-    {
-      "headline_zh": "比特幣跌到哪再斷頭？川普媒體面臨連環追繳深淵",
-      "impact_zh": "市場高度緊盯清算臨界點，一旦價格摜破防線，恐觸發連鎖保證金追繳與被動拋售。",
+      "headline_zh": "比特幣跌到這就爆倉？川普媒體下一波斷頭價曝光",
+      "impact_zh": "市場緊盯清算防線，若跌破關鍵支撐恐觸發連鎖強制平倉，加劇幣市流動性緊縮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "加密資產",
-        "迷因股/DJT"
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFZCeWh1ZW90QkFBTmNXZjJwMW5qQjY2Und1OF80amd3ZTMwbkM1TTNFNVJSSHk0SVVESGR2YVRwTS15Vy1SVUttT2NvUWdBdXBjbDlFSlVmRVYzcGc2N3UtV1dXOE40SlJQZ0VrRFByYTlFY01rYUpCTnlWYktkZ0VJSnZsVTZQRDIzVjVYczNwZjVmMzhQbDhB?oc=5",
       "pubDate": "Sat, 05 Dec 2026 15:17:44 GMT"
     },
     {
-      "headline_zh": "非典型風暴逼近！川普政策恐腰斬AI科技牛市大浪",
-      "impact_zh": "關稅通膨與貿易封鎖威脅估值過高的科技股，引發市場對AI資本支出循環提早終結的擔憂。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "耶誕檔期變提款機？川普關稅重擊美零售業叫苦",
+      "impact_zh": "節慶進口成本轉嫁困難侵蝕獲利，恐再度推升美國終端通膨並壓抑消費動能。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "美股科技巨頭",
-        "AI晶片/伺服器",
+        "關稅概念股",
         "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1LUJ2YXhZbW1LbnNOTl9uaWVVR2M4R3BSVUgwMnlJVmFUQWhsWkZpdG5SUlhocGpyenNUa0pKOEU2aTdZX1pNN2cyanB3QVE5X054cmpPdVlIYlRlU0xUZXhXU01RM3RjTUg2VFptZGZLRk9iWUktb2p2aF90N0k?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
+    },
+    {
+      "headline_zh": "川普經濟學遇逆風！AI牛市暗藏熄火引爆點",
+      "impact_zh": "政策不確定性與潛在通膨升溫，恐削弱科技巨頭資本支出並使高估值AI股承壓。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm1jLTRVLU9uLVMxaExSNV9zYXg2d1VESlVvVEV6dl9OaHM1cmRJVTRLYVM4aV9McF92eGkwLVRmWHpVMUJhSlNMU1RVS000VlZfalVCejJpYXFUU2VjQkhnQlQ3emRmeEN6Rno0ZFlvNjdDOVpyZUNBa1dWSkxFRHJpV3gzaElNSy1yaDFob004N0o0SVNSem45R3pHVmlvcnhLb0dRWUt3RThJNkxaLXIzXzk0eGZPM3JMQnU5elRKNDR3ajVidg?oc=5",
       "pubDate": "Sat, 05 Dec 2026 09:06:02 GMT"
     },
     {
-      "headline_zh": "極限施壓踢鐵板？川普揮刀印度恐殺敵八百自損一千",
-      "impact_zh": "對印度施加關稅壁壘恐干擾全球去中化供應鏈布局，增加跨國製造業營運成本與不確定性。",
+      "headline_zh": "逼印度讓步反受其害！川普關稅大刀遭疑得不償失",
+      "impact_zh": "對新興市場極限施壓恐打亂全球供應鏈布局，加劇貿易摩擦與地緣經濟風險。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "新興市場/印度",
-        "關稅概念股",
-        "跨國製造業"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
       "pubDate": "Fri, 04 Dec 2026 09:46:32 GMT"
     },
     {
-      "headline_zh": "吉他手錶一把抓！川普狂攬22億鎂，商業版圖惹議",
-      "impact_zh": "卸任期間狂推周邊與資產變現，利益衝突爭議升高政策透明度風險，擾動市場政治敏感度。",
+      "headline_zh": "年撈22億鎂不只靠炒幣！川普連名錶吉他都能割",
+      "impact_zh": "個人品牌變現力驚人但爭議不斷，相關題材炒作多屬投機性質，缺乏基本面支撐。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
-        "加密貨幣"
+        "比特幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"

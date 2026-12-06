@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026/12/06 13:47",
+  "last_updated": "2026/12/06 14:49",
   "items": [
     {
-      "headline_zh": "威脅課300%關稅！三星與海力士皮皮挫",
-      "impact_zh": "半導體高關稅威脅將打亂記憶體供應鏈，引發亞洲科技權值股定價與出貨高度疑慮。",
+      "headline_zh": "川普揚言祭300%關稅 韓系記憶體首當其衝",
+      "impact_zh": "關稅恐重塑全球晶片與伺服器供應鏈，加劇半導體板塊波動並牽動台廠轉單效應。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "半導體",
+        "台積電/半導體",
         "記憶體",
-        "台積電/半導體"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqcjJXdzVDOHE0M2NpUzFYdG8xNlFNbnBHYnU0RXNpSGkyRnZNU1JXaE9MT1hmbm9VVm1UMzQ5Y0tscUM5Ul9BOWRIUThVNnd0QzFRVTNqVQ?oc=5",
       "pubDate": "Sun, 06 Dec 2026 04:45:44 GMT"
     },
     {
-      "headline_zh": "比特幣崩跌！川普媒體遭追繳2億貸款保證金",
-      "impact_zh": "市場擔憂加密資產槓桿斷頭風險擴散至微策略等儲備概念股，引發流動性踩踏連鎖反應。",
+      "headline_zh": "比特幣崩跌引爆追繳令 企業儲備模式陷骨牌效應",
+      "impact_zh": "槓桿持有加密資產的上市公司面臨強制平倉風險，引發幣圈及科技板塊流動性擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "微策略",
-        "加密貨幣概念股"
+        "加密貨幣概念股",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUdWb09TQkNWQkx4bHctWnNSRU90amNPNTIxb1kzSGpuY19yY281R2lVWmlfN0NZYi1GQ1RYamhYV2M1Q0lscno1SUFhZXBycWdBbUF4ZGszVS1vWGlEZEM2MU5IYXZhX2Qtcms4NnhrdWlmTGt5RDVJeE5hNDVXaWhaNFZfYW40VnE3RHFScXB0SHlmLVNj?oc=5",
       "pubDate": "Sun, 06 Dec 2026 01:36:00 GMT"
     },
     {
-      "headline_zh": "川普媒體急搬2500萬美元補倉救火",
-      "impact_zh": "被迫調集巨額現金回補保證金，證實財務承受劇烈波動，重挫川普概念股市場信心。",
+      "headline_zh": "川普媒體急補2500萬鎂保證金 質押槓桿警鈴大作",
+      "impact_zh": "證實川普關聯企業因加密借貸面臨追繳，反映槓桿部位脆弱度並打擊相關題材信心。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "川普概念股",
-        "DJT",
-        "加密貨幣"
+        "加密貨幣概念股",
+        "比特幣",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
       "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
     },
     {
-      "headline_zh": "旺季遇關稅痛擊！美小型零售商哀嚎",
-      "impact_zh": "年底消費旺季成本墊高直接侵蝕利潤，加劇終端消費疲軟與中小企業通膨壓力。",
+      "headline_zh": "旺季關稅重創美零售業 業者哀號形同基層加稅",
+      "impact_zh": "進口成本轉嫁困難恐侵蝕年終消費旺季獲利，推升通膨隱憂並打擊非必需消費品板塊。",
       "sentiment": "偏空警訊",
       "sectors": [
         "零售消費",
@@ -49,27 +49,26 @@
       "pubDate": "Sat, 05 Dec 2026 12:02:00 GMT"
     },
     {
-      "headline_zh": "年撈22億鎂！川普吸金靠地產吉他手錶",
-      "impact_zh": "多元化收入展現品牌變現力，但過度商業化恐使政策獨立性引發道德風險疑慮。",
+      "headline_zh": "川普吸金22億不只靠炒幣 地產吉他手錶通通賺",
+      "impact_zh": "披露川普個人商業版圖高度多元化，市場關注其龐大資產結構是否引發利益衝突監管爭議。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "川普概念股",
         "房地產",
-        "精品手錶"
+        "零售消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSm1NSkxuTEt5UjdMMTVqWjFycExIWmpWZmR3S3FXSVFjRV9OdWJtVG0xQXJNX3d0d2R0NlE4blRhY0dlMWp3UE40R1hCMnpOVS1sd0RoOGxDMElWZFdkR2QzSXF3VFVzSXhjdGEtMlp4RWRNWldldVNYcXlXY01CS0s5VWxzU0xweVRqai14Y0xBbXExSG5lNS1mcWRteUHSAaQBQVVfeXFMTlhQblo4SUtwTU9wNVVDS3hkajk4ME4tdkpoLUlILUd2d0dUTTVBNUx2Ym9CeWUzbzNBYUlST1A2UmgwcmktNGFDdEFHMlpyeXpuMk1yQldEUjU1d2dyOVM2eDI5ekdxR3JyUUdyY1R6dExLMVEyQkQ5dnE3aGZFWHZUUU5LRzVqdzdfVUdnaWEzWExXT0ZZZ3JWRThQb3IyZ2Z5aDk?oc=5",
       "pubDate": "Sat, 05 Dec 2026 11:30:10 GMT"
     },
     {
-      "headline_zh": "川普化身總司令炒手？市場隨其起舞",
-      "impact_zh": "政治言論持續干擾資產定價，迫使華爾街緊盯政策推文，短線市場波動度攀升。",
+      "headline_zh": "總司令變頭號炒股員？市場隨川普發言雲霄飛車",
+      "impact_zh": "評論指政治言論頻繁擾動金融市場預期，迫使機構投資人增加避險配置以因應波動。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美股大盤",
         "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkNMWXRKSE5HN3lyVTlMS2hyR2dVRV9tZURLN1hEdFd1SzFsbVVrZmNPMTRoM1M5OERsYV9aMDVKWWtKQWJ3LVBXSXNkRWUzeHY5RjgzX2tDUDIzalJYVThOQ1lUR3FNZk5veGoxRGpUOEpid3FBT0ktUTZraS0yZG1FaEJsamVPdkdnRGJqSQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 05:02:21 GMT"
+      "pubDate": "Sun, 06 Dec 2026 05:02:50 GMT"
     }
   ]
 }

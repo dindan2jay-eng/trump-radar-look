@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/07 13:02",
+  "last_updated": "2026/12/08 05:47",
   "items": [
     {
-      "headline_zh": "幣價重挫！川普媒體補繳2500萬鎂保證金",
-      "impact_zh": "路透指出川普旗下公司因加密貸追繳資金，引發市場對其財務槓桿與加密曝險疑慮。",
+      "headline_zh": "比特幣崩盤重擊！川普媒體股價面臨嚴峻考驗",
+      "impact_zh": "據外媒報導，加密幣重挫使川普媒體資產縮水，引發市場對概念股估值重新檢視。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "迷因股"
+        "美股迷因股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 22:39:23 GMT"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEV2MkQ4MW9uUy1kbjBsMjJFLWlQZHBRbXlqU0lkX1cwM1ZkZlB2ZzB5emJGUUxDWDdmRDNVb29ONWdFZW85MExwMjNZcWg0Y01iUE54NEtjOWt6d1VvVjlnNV96RFlNWmg3Wjg2UVZKSGRkODBNcUQ3d1FnWEhZQmdCa2gwdjNPSUthSlpnck9tNEJXaFdDMHA2a0FTVXY4?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 17:00:03 GMT"
     },
     {
-      "headline_zh": "馬斯克稱SpaceX股份一週內到位川普帳戶",
-      "impact_zh": "CNBC報導政商利益連結與私人企業登陸新平台進展，牽動航太與科技股市場想像。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "太空航太",
-        "科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zRHpqMDZZQUx1YUJBVUJQMmlJM3ZNRXhhZld5SHJKYk5UdUpZb0NKUFJDOEVGekwyeFFkMFl3dXJoSk1kemVyZnM3bWMxRUFkRVVrVTZqeUJmUW5PcVhYdF9hcWVUZmU5bFh3M1IyTGVYZ3PSAXhBVV95cUxOME5EckhNOGhFVUdkTURsUkpQWWNWNjlickpVLTRTWWVlbjM4QzBLNWtkZ2gwOFhlc1NmcUVaTjNLNWpMWkhuWWRjZFl0bnkxOGZaZy01ajRpZjMxb3ZLR1otb1RNejNha1Y1YXpuWUJMeF9USGFETWs?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 02:20:00 GMT"
-    },
-    {
-      "headline_zh": "痛批房市已死！川普施壓聯準會立刻巨幅降息",
-      "impact_zh": "國會山莊報報導川普施壓貨幣政策，加劇市場對央行獨立性與房市貸款利率波動預期。",
+      "headline_zh": "川普開砲怪聯準會害慘房市，降息施壓成焦點",
+      "impact_zh": "據外媒分析，政治施壓恐干擾貨幣政策獨立性，促使市場評估降息節奏與房市走勢。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "營建房產",
+        "美國房地產",
         "美債"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 00:33:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWFPYmdPNC1FaUxzdWRtV2dfemtMRXg4Sm0yR2UxMjI4YUJkZW9wcnFOZlBYUjhmeEUweHRSOGxCVXFUY2RvRW9WakJicHVBWWZfVEl1R1VNWlZob2R2NzE5NzdyZ2JIX3J6U1laYW83UklBZnFocE5CbG5aenlaVQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT"
     },
     {
-      "headline_zh": "呼應降息喊話！比特幣強彈8%市場看聯準會臉色",
-      "impact_zh": "雅虎財經指出寬鬆預期短線激勵風險資產，但央行實際政策路徑仍牽動後續資金動向。",
-      "sentiment": "偏多題材",
+      "headline_zh": "美財赤破兩兆美元，股市投資人拉響通膨警報",
+      "impact_zh": "據外媒指出，財政擴張擴大赤字規模，引發市場擔憂公債殖利率攀升與通膨回溫風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "美股"
+        "美債",
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkdDZ21wb2VmOXNLcWpOdnNqN2JkVnFiemdNNDFlNmpLb0pRaEM0eHlHb1UyUTRJUHdGR0I1eHZWSHNRUkFwSmoxdUpaeVg0eFU0YjNQb3dZcFZrLVhPTGxTRFNYbnF6TGFwX240TV9NM0QzMktKTnZGNHJnTkxCb2MwYkl1MGkzbDRBVlpfdUJkQXhNbUhDMjVneGs1OXc?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 10:25:02 GMT"
     },
     {
-      "headline_zh": "華爾街日報評川普效應反撲：加密市場迎崩盤？",
-      "impact_zh": "華爾街日報評論指政策狂熱後引發獲利了結與回檔，反映市場對監管鬆綁預期的分歧。",
+      "headline_zh": "華爾街日報示警：川普加密狂潮遭遇崩盤危機",
+      "impact_zh": "據外媒社論評析，政治光環加持的代幣重挫，打擊幣圈散戶信心並引發監管風險。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "金融監管"
+        "加密貨幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 21:16:00 GMT"
+      "pubDate": "Sun, 06 Dec 2026 21:18:12 GMT"
     },
     {
-      "headline_zh": "川普回歸牽動地緣局勢！專家析台灣防衛風險",
-      "impact_zh": "台北時報引述專家分析川普對台防衛策略不確定性，影響外資評估地緣政治與供應鏈溢價。",
+      "headline_zh": "數萬筆股票交易遭盯上！川普操盤爭議引發監督",
+      "impact_zh": "據監督機構揭露，龐大交易紀錄使內線利益衝突升溫，恐促使國會強化交易審查。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "國防軍工"
+        "美股大盤",
+        "法規監管"
       ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YUlRSczJidUtjTDlUTGd2dFVNdWtZZWFNY1ViTWZnc080RXJ4clpUSHl3SG1iOXBvYWhnbFlOWGRxRnUyQVVGOWJRa0ZBNjRpcTRBZXVxRGhiUk9YNTI4MUJicDVmTDYwRm9mWVNKZkdObXVwYXkwZ3JvOVVRQzQ?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUnNja2lJZHAwR1pnYWpCblBERS1CUnZaV283RmJnOTItQWlKMjdJYkhuQjFqMHFrNGJuaUp1a3VSV1FYcVdyZHI2UnJidXY0RmtjZEtJaXVqUzF0Y2dXb2szMXFKRC1ibExsZ1lOdWV4ZDVoVGcxcGkwUDBwaEZWU1g5NlJLeHlldDZWU1kxeWRvRjRFMGwycHR2bkhFQlQxTWJ2YURrejN2bS00ZVpxbnZnQjJ2UXBqMGVDSUVJMGRQNW5ZMGc?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 20:02:27 GMT"
+    },
+    {
+      "headline_zh": "洛時狠批投機失控，川普加密帝國受重創",
+      "impact_zh": "據外媒評論，過度炒作導致虛擬資產迅速蒸發，恐加速主管機關對關聯項目的清理。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "區塊鏈概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDdGZ1ZzMFN1MllXUGl2R1h4eC11QlFLM3VjaFFLNk1nX241YWtwZXplTVpHaXJ5blAtTW80bzlLMzZXUzlHbS1TNk9nYlRwUHV3UExyRVNNUzFMWmo3LU9zdFhVUFFxX3Q2a0RsVFV5dVlWa0xzZ2RZV3ZSZG1KSlRTYzBJS2YtWEVpUHVVSC1CeGIwZVVQdUNpV2lMa25PcmFBZg?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 04:41:00 GMT"
     }
   ]
 }

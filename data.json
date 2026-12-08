@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/09 06:44",
+  "last_updated": "2026/12/09 07:46",
   "items": [
     {
-      "headline_zh": "輝達持股曾慘賠破億？川普與黃仁勳重修舊好",
-      "impact_zh": "據CNBC報導，政要持股波動與政策互動，引發市場對半導體供應鏈及高層政策風向的高度關注。",
+      "headline_zh": "曾因輝達巨虧上億？川普力挺黃仁勳掀波瀾",
+      "impact_zh": "據CNBC報導，川普個人持股牽涉輝達變動，突顯政商言論對半導體龍頭股價的潛在干預風險。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "輝達/半導體",
-        "AI概念股"
+        "台積電/半導體",
+        "美股AI板塊"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
       "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
     },
     {
-      "headline_zh": "SEC終止調查川普加密項目，監管放水引熱議",
-      "impact_zh": "據POGO報導，主管機關結束調查使市場重新評估政策風險，並牽動監管尺度鬆綁之預期。",
+      "headline_zh": "監管急轉彎？SEC終止調查川普加密專案",
+      "impact_zh": "據POGO報導，證監會結束調查引發監管放寬預期，或進一步牽動加密資產合規標準走向。",
       "sentiment": "偏多題材",
       "sectors": [
-        "加密貨幣",
-        "金融科技"
+        "比特幣",
+        "金融監管"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjg2aVdQcEdQSTFSNjBYVDFLd0tDR29SQmUyLXl4NGs4LUJKVW9VeTdPVmNLSWtZaUZldjdrNHhDVU1pbDJLNVRibHFUV2FDVjVkYkJrT3FhMkppWEtBZDlHTVdnTGVqQXBXVnVFQjZ4SlNzNFp6U0J4bVNuRXF2LVdoaG55dHNyYk9nV25VYnJFV2M?oc=5",
       "pubDate": "Tue, 08 Dec 2026 14:00:00 GMT"
     },
     {
-      "headline_zh": "退休金能買比特幣？川普放行加密與私募基金",
-      "impact_zh": "華盛頓郵報報導退休基金投資範圍擬擴大，若正式落地將為加密市場與另類資產帶來流動性預期。",
+      "headline_zh": "退休金大解禁！川普放行加密貨幣與私募基金",
+      "impact_zh": "華盛頓郵報指出新規擬引導長線資金進入另類資產，為加密幣與私募股權帶來潛在資金活水。",
       "sentiment": "偏多題材",
       "sectors": [
-        "加密貨幣",
-        "私募基金/資產管理"
+        "比特幣",
+        "美股金融"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXFxZFNwQjRpUU1Tcmk0UmExQkRIR19CVXJXZ3pScjlyNXlJakdtaHpJV1FNbGhPaWtTSVB6bTN1ZTRHd0h0U0lnRWNPVGpncU9DU29KY1ZBdlZBeHRLYmdsaUJNU3lJd3dPWDZSczhWaWVlcXlHTTc0NVIxQ1Y1WVkzZTJXWkc2bVBqVURXa3d0N3BPUjBKR1FJM29FZVNzSzFrSV9aYkRhU2lW?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 22:32:54 GMT"
+      "pubDate": "Tue, 08 Dec 2026 23:13:17 GMT"
     },
     {
-      "headline_zh": "川普唱衰房市已死，營建巨頭財報光速打臉",
-      "impact_zh": "巴隆周刊指出建商營收數據維持穩健，市場對政治言論引發的房市崩盤擔憂迅速降溫。",
+      "headline_zh": "川普大廈插旗河內！越南關稅政策成焦點",
+      "impact_zh": "富比士分析川普家族在越投資與貿易政策互動，引發市場對東南亞關稅豁免空間的廣泛推測。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "營建股",
-        "房地產"
+        "關稅概念股",
+        "東南亞供應鏈"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOUY4TmhEd2FkNzZURmJzbEVNa3BfSlBEMHlBdTVMMDNqSmhVN0RKaVpGU1hTYlNoRkJKNGNodTY4bzc2LTl3bnBZdjlzQ05EeWhOcW5wVV9tNjBSY0luZENoRU4zaWZFNk1nYmFGRHAxZEMzZFdBYVFYRTN2Z0tkMER1OTZGVm9zbUE4V0FkclJILXlIaFc0MEhadzEtaG1xSFUxVHk1R2QwOGkwZHp6UDBGMFRydC1yR3Z4dzB0TFo?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 18:15:01 GMT"
+    },
+    {
+      "headline_zh": "川普喊房市已死！豪宅建商財報卻狠打臉",
+      "impact_zh": "巴隆周刊指建商業績穩健與其悲觀論調形成對比，顯示高利率環境下房屋剛需依然有撐。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股營建股",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcV8zN1hlNnhyVlVWT3BXcG5NTjRDLUx0N2hWOC1YMm9IOEdBbUpvcFl2WlE4ZXhNTFcySUEtaTktQlozbEZRWDVPbDBVc3ltbmlheWUwY1d2anNaV3lHak9fSVRfaTBQVm52X0pJNkR3djJqZnFuT212VDJoVlhmUFhR?oc=5",
       "pubDate": "Tue, 08 Dec 2026 18:04:00 GMT"
     },
     {
-      "headline_zh": "關稅威脅沒人理？華爾街對川普叫陣漸趨鈍化",
-      "impact_zh": "經濟學人分析指出投資人對口頭關稅威脅反應鈍化，資金更著眼於具體執行細節而非言論波動。",
+      "headline_zh": "關稅威脅不管用了？市場對川普發話漸顯鈍化",
+      "impact_zh": "經濟學人分析市場對貿易戰恐嚇產生免疫，短線恐慌情緒收斂，但具體政策仍需持續驗證。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "關稅概念股",
-        "美股大盤"
+        "全球航運"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
       "pubDate": "Mon, 07 Dec 2026 21:49:59 GMT"
-    },
-    {
-      "headline_zh": "美股賺錢幣圈賠？川普身價因加密與社群大縮水",
-      "impact_zh": "Yahoo Finance報導相關投資失利，突顯投機性迷因幣與特定社群平台資產的高波動風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "社群媒體概念股",
-        "加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 20:00:51 GMT"
     }
   ]
 }

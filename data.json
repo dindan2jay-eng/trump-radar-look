@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026/12/08 05:47",
+  "last_updated": "2026/12/09 01:46",
   "items": [
     {
-      "headline_zh": "比特幣崩盤重擊！川普媒體股價面臨嚴峻考驗",
-      "impact_zh": "據外媒報導，加密幣重挫使川普媒體資產縮水，引發市場對概念股估值重新檢視。",
+      "headline_zh": "傳慘賠億元才挺老黃？川普輝達持股掀利益質疑",
+      "impact_zh": "凸顯政策發言與其私人資產高度連動，恐引發晶片板塊政策道德風險與持股評價震盪。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "美股ETF"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
+    },
+    {
+      "headline_zh": "關稅威脅喊到爛！華爾街集體免疫開啟「靜音模式」",
+      "impact_zh": "市場對頻繁的貿易制裁口水戰逐漸鈍化，關稅風險溢價收窄，資金重回企業基本面獲利表現。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "關稅概念股",
+        "全球航運"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 21:49:59 GMT"
+    },
+    {
+      "headline_zh": "川普唱衰房市已死，營建巨頭財報光速打臉",
+      "impact_zh": "政治言論與產業實際營運脫鉤，顯示即便處於高利率環境，剛性購屋需求仍在支撐地產股業績。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股房地產",
+        "營建股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcV8zN1hlNnhyVlVWT3BXcG5NTjRDLUx0N2hWOC1YMm9IOEdBbUpvcFl2WlE4ZXhNTFcySUEtaTktQlozbEZRWDVPbDBVc3ltbmlheWUwY1d2anNaV3lHak9fSVRfaTBQVm52X0pJNkR3djJqZnFuT212VDJoVlhmUFhR?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 13:47:00 GMT"
+    },
+    {
+      "headline_zh": "輝達止跌大混戰！川普發文力挺，晶片族群急反彈",
+      "impact_zh": "官方喊話短暫提振AI龍頭多頭信心，但連跌趨勢與估值修正壓力未除，資金追價態度謹慎。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "台積電/半導體",
+        "AI伺服器"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 15:42:44 GMT"
+    },
+    {
+      "headline_zh": "SEC光速撤查！川普家族加密幣項目疑雲未解先解套",
+      "impact_zh": "監管機構對特定政治關聯項目的執法降溫，短期降低相關生態系監管風險，但治理質疑仍在。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "比特幣",
+        "Web3/DeFi"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjg2aVdQcEdQSTFSNjBYVDFLd0tDR29SQmUyLXl4NGs4LUJKVW9VeTdPVmNLSWtZaUZldjdrNHhDVU1pbDJLNVRibHFUV2FDVjVkYkJrT3FhMkppWEtBZDlHTVdnTGVqQXBXVnVFQjZ4SlNzNFp6U0J4bVNuRXF2LVdoaG55dHNyYk9nV25VYnJFV2M?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "headline_zh": "貪婪葬送加密版圖？外媒痛批川普發幣淪收割鬧劇",
+      "impact_zh": "輿論與市場對名人發幣亂象提出嚴厲質疑，恐導致政治概念幣與投機型加密資產面臨估值重挫。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "美股迷因股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEV2MkQ4MW9uUy1kbjBsMjJFLWlQZHBRbXlqU0lkX1cwM1ZkZlB2ZzB5emJGUUxDWDdmRDNVb29ONWdFZW85MExwMjNZcWg0Y01iUE54NEtjOWt6d1VvVjlnNV96RFlNWmg3Wjg2UVZKSGRkODBNcUQ3d1FnWEhZQmdCa2gwdjNPSUthSlpnck9tNEJXaFdDMHA2a0FTVXY4?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 17:00:03 GMT"
-    },
-    {
-      "headline_zh": "川普開砲怪聯準會害慘房市，降息施壓成焦點",
-      "impact_zh": "據外媒分析，政治施壓恐干擾貨幣政策獨立性，促使市場評估降息節奏與房市走勢。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美國房地產",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWFPYmdPNC1FaUxzdWRtV2dfemtMRXg4Sm0yR2UxMjI4YUJkZW9wcnFOZlBYUjhmeEUweHRSOGxCVXFUY2RvRW9WakJicHVBWWZfVEl1R1VNWlZob2R2NzE5NzdyZ2JIX3J6U1laYW83UklBZnFocE5CbG5aenlaVQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT"
-    },
-    {
-      "headline_zh": "美財赤破兩兆美元，股市投資人拉響通膨警報",
-      "impact_zh": "據外媒指出，財政擴張擴大赤字規模，引發市場擔憂公債殖利率攀升與通膨回溫風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美債",
-        "美股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkdDZ21wb2VmOXNLcWpOdnNqN2JkVnFiemdNNDFlNmpLb0pRaEM0eHlHb1UyUTRJUHdGR0I1eHZWSHNRUkFwSmoxdUpaeVg0eFU0YjNQb3dZcFZrLVhPTGxTRFNYbnF6TGFwX240TV9NM0QzMktKTnZGNHJnTkxCb2MwYkl1MGkzbDRBVlpfdUJkQXhNbUhDMjVneGs1OXc?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 10:25:02 GMT"
-    },
-    {
-      "headline_zh": "華爾街日報示警：川普加密狂潮遭遇崩盤危機",
-      "impact_zh": "據外媒社論評析，政治光環加持的代幣重挫，打擊幣圈散戶信心並引發監管風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 21:18:12 GMT"
-    },
-    {
-      "headline_zh": "數萬筆股票交易遭盯上！川普操盤爭議引發監督",
-      "impact_zh": "據監督機構揭露，龐大交易紀錄使內線利益衝突升溫，恐促使國會強化交易審查。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股大盤",
-        "法規監管"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUnNja2lJZHAwR1pnYWpCblBERS1CUnZaV283RmJnOTItQWlKMjdJYkhuQjFqMHFrNGJuaUp1a3VSV1FYcVdyZHI2UnJidXY0RmtjZEtJaXVqUzF0Y2dXb2szMXFKRC1ibExsZ1lOdWV4ZDVoVGcxcGkwUDBwaEZWU1g5NlJLeHlldDZWU1kxeWRvRjRFMGwycHR2bkhFQlQxTWJ2YURrejN2bS00ZVpxbnZnQjJ2UXBqMGVDSUVJMGRQNW5ZMGc?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 20:02:27 GMT"
-    },
-    {
-      "headline_zh": "洛時狠批投機失控，川普加密帝國受重創",
-      "impact_zh": "據外媒評論，過度炒作導致虛擬資產迅速蒸發，恐加速主管機關對關聯項目的清理。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "加密貨幣",
-        "區塊鏈概念股"
+        "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDdGZ1ZzMFN1MllXUGl2R1h4eC11QlFLM3VjaFFLNk1nX241YWtwZXplTVpHaXJ5blAtTW80bzlLMzZXUzlHbS1TNk9nYlRwUHV3UExyRVNNUzFMWmo3LU9zdFhVUFFxX3Q2a0RsVFV5dVlWa0xzZ2RZV3ZSZG1KSlRTYzBJS2YtWEVpUHVVSC1CeGIwZVVQdUNpV2lMa25PcmFBZg?oc=5",
       "pubDate": "Mon, 07 Dec 2026 04:41:00 GMT"

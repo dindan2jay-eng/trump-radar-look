@@ -1,69 +1,74 @@
 {
-  "last_updated": "2026/12/10 00:28",
+  "last_updated": "2026/12/10 02:10",
   "items": [
     {
-      "headline_zh": "傳川普曾面臨輝達持股重虧，拉拔黃仁勳引發關注",
-      "impact_zh": "外媒揭露輝達關聯部位變動與政策互動，引發市場對科技監管與AI半導體政策連動的高度關注。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "輝達/AI半導體",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
-    },
-    {
-      "headline_zh": "退休金擬開放加密幣與私募，長線活水掀市場波瀾",
-      "impact_zh": "外媒指出美方擬放寬退休金配置替代資產，有望為加密貨幣與私募基金市場注入長期機構活水。",
+      "headline_zh": "川普放行加密貨幣與私募基金進入401k",
+      "impact_zh": "依《華盛頓郵報》報導，退休金投資管道拓寬，長線或帶來數千億美元潛在資金流向另類資產。",
       "sentiment": "偏多題材",
       "sectors": [
-        "比特幣/加密貨幣",
-        "私募基金",
-        "美股金融"
+        "比特幣",
+        "美股金融",
+        "私募基金"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXFxZFNwQjRpUU1Tcmk0UmExQkRIR19CVXJXZ3pScjlyNXlJakdtaHpJV1FNbGhPaWtTSVB6bTN1ZTRHd0h0U0lnRWNPVGpncU9DU29KY1ZBdlZBeHRLYmdsaUJNU3lJd3dPWDZSczhWaWVlcXlHTTc0NVIxQ1Y1WVkzZTJXWkc2bVBqVURXa3d0N3BPUjBKR1FJM29FZVNzSzFrSV9aYkRhU2lW?oc=5",
       "pubDate": "Wed, 09 Dec 2026 00:31:17 GMT"
     },
     {
-      "headline_zh": "關稅恐嚇邊際效應遞減？美股市場對威脅逐漸脫敏",
-      "impact_zh": "分析指出投資人對關稅放話漸現疲態，市場定價更重實質基本面，貿易言論造成的短期干擾減弱。",
+      "headline_zh": "關稅政策強硬到底：白宮表態絕不對選民妥協",
+      "impact_zh": "據進步政策研究所分析，貿易政策鷹派立場未鬆動，供應鏈重組及通膨黏著壓力或將持續壓抑外貿股。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "全球航運",
+        "製造業"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW5lZmtKU1RKbzlvU0U3Y2dBWS1yTjZmczZzSkh1NG1MdUtSaVBBaFhIY2F6dlNQdnBUZGp2QlZyeld0dTVJdEFYcXFHOFN2U1RTQTlDWEZwMnVJWFVsaXBkdTByczEwdmExbk9hZVN0MzNrOHQ3R0g4Y0dVYXJvZnpvclRBdnZvUXdGbXdBX1RfN085c1ZQRzllQWdMTzJ6UU1kWWNGbw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 17:42:15 GMT"
+    },
+    {
+      "headline_zh": "市場對關稅威脅漸趨鈍化，投資人充耳不聞",
+      "impact_zh": "根據《經濟學人》報導，資金對口頭關稅恐嚇產生抗藥性，焦點轉回企業基本面與實質執行進度。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "全球股市",
+        "美股大盤",
+        "全球外貿",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
       "pubDate": "Mon, 07 Dec 2026 21:49:59 GMT"
     },
     {
-      "headline_zh": "美加貿易爭端露曙光，供應鏈關稅風險現降溫契機",
-      "impact_zh": "美加重大貿易分歧據報迎來突破，若實質落地將減輕北美製造業與跨境汽車供應鏈的關稅壓力。",
+      "headline_zh": "川普面臨輝達連動損失逾億美元後助黃仁勳復位",
+      "impact_zh": "CNBC報導指出政治角力與科技持股出現交集，使半導體龍頭動向與政策監管關聯更受市場聚焦。",
       "sentiment": "偏多題材",
       "sectors": [
-        "北美製造業",
-        "汽車供應鏈"
+        "台積電/半導體",
+        "AI概念股",
+        "美股科技"
       ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:58:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
     },
     {
-      "headline_zh": "越南火速批准川普大廈案，關稅談判背後利益引熱議",
-      "impact_zh": "越南在關稅磋商期間快速放行重大地產案，市場正審視雙邊經貿政策是否存在實質讓步與轉圜。",
+      "headline_zh": "關稅談判之際，越南加速核准近10億川普大樓案",
+      "impact_zh": "據NBC新聞報導，政商利益與雙邊經貿談判重疊，可能左右美越雙邊關稅稅率與供應鏈轉單預期。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "越南供應鏈",
+        "東南亞概念股",
+        "不動產",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
       "pubDate": "Wed, 09 Dec 2026 03:11:00 GMT"
     },
     {
-      "headline_zh": "川普持股兩樣情：傳統股走揚但幣圈與社群蒸發百億",
-      "impact_zh": "外媒評估其加密資產與社群持股重挫，反映政策概念股與虛擬資產波動加劇，引發市場風險警戒。",
+      "headline_zh": "加密貨幣與社群媒體持股失利，川普帳面蒸發30億",
+      "impact_zh": "Yahoo Finance報導顯示川普概念資產大幅回檔，警示高波動投機股及相關衍生標的潛在修正風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣",
-        "社群平台股"
+        "迷因股",
+        "比特幣",
+        "社群媒體"
       ],
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 11:03:43 GMT"

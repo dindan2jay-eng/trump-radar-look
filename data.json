@@ -1,76 +1,72 @@
 {
-  "last_updated": "2026/12/09 16:56",
+  "last_updated": "2026/12/10 00:28",
   "items": [
     {
-      "headline_zh": "退撫金買幣開綠燈！退休老本放行加密與私募",
-      "impact_zh": "開放高風險資產納入退休基金，有望為幣圈與私募市場注入數千億美元長線資金。",
-      "sentiment": "偏多題材",
+      "headline_zh": "傳川普曾面臨輝達持股重虧，拉拔黃仁勳引發關注",
+      "impact_zh": "外媒揭露輝達關聯部位變動與政策互動，引發市場對科技監管與AI半導體政策連動的高度關注。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "加密貨幣",
-        "私募基金",
-        "美股資產管理"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXFxZFNwQjRpUU1Tcmk0UmExQkRIR19CVXJXZ3pScjlyNXlJakdtaHpJV1FNbGhPaWtTSVB6bTN1ZTRHd0h0U0lnRWNPVGpncU9DU29KY1ZBdlZBeHRLYmdsaUJNU3lJd3dPWDZSczhWaWVlcXlHTTc0NVIxQ1Y1WVkzZTJXWkc2bVBqVURXa3d0N3BPUjBKR1FJM29FZVNzSzFrSV9aYkRhU2lW?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:31:17 GMT"
-    },
-    {
-      "headline_zh": "輝達虧1億秒解套？川普被爆靠挺黃仁勳救持股",
-      "impact_zh": "川普私人持股與科技巨頭決策牽扯，凸顯半導體政策與白宮核心利益的高度連動。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "台積電/半導體",
-        "AI概念股",
+        "輝達/AI半導體",
         "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
       "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
     },
     {
-      "headline_zh": "關稅大棒配飯店？越南火速放行川普大樓案",
-      "impact_zh": "地緣政治談判夾帶家族商業利益，越南此舉意在爭取關稅豁免或取得雙邊貿易讓步。",
+      "headline_zh": "退休金擬開放加密幣與私募，長線活水掀市場波瀾",
+      "impact_zh": "外媒指出美方擬放寬退休金配置替代資產，有望為加密貨幣與私募基金市場注入長期機構活水。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "比特幣/加密貨幣",
+        "私募基金",
+        "美股金融"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXFxZFNwQjRpUU1Tcmk0UmExQkRIR19CVXJXZ3pScjlyNXlJakdtaHpJV1FNbGhPaWtTSVB6bTN1ZTRHd0h0U0lnRWNPVGpncU9DU29KY1ZBdlZBeHRLYmdsaUJNU3lJd3dPWDZSczhWaWVlcXlHTTc0NVIxQ1Y1WVkzZTJXWkc2bVBqVURXa3d0N3BPUjBKR1FJM29FZVNzSzFrSV9aYkRhU2lW?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 00:31:17 GMT"
+    },
+    {
+      "headline_zh": "關稅恐嚇邊際效應遞減？美股市場對威脅逐漸脫敏",
+      "impact_zh": "分析指出投資人對關稅放話漸現疲態，市場定價更重實質基本面，貿易言論造成的短期干擾減弱。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "關稅概念股",
-        "越南概念股",
-        "房地產"
+        "全球股市",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 21:49:59 GMT"
+    },
+    {
+      "headline_zh": "美加貿易爭端露曙光，供應鏈關稅風險現降溫契機",
+      "impact_zh": "美加重大貿易分歧據報迎來突破，若實質落地將減輕北美製造業與跨境汽車供應鏈的關稅壓力。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "北美製造業",
+        "汽車供應鏈"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 00:58:00 GMT"
+    },
+    {
+      "headline_zh": "越南火速批准川普大廈案，關稅談判背後利益引熱議",
+      "impact_zh": "越南在關稅磋商期間快速放行重大地產案，市場正審視雙邊經貿政策是否存在實質讓步與轉圜。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "越南供應鏈",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
       "pubDate": "Wed, 09 Dec 2026 03:11:00 GMT"
     },
     {
-      "headline_zh": "美加貿易露曙光！核心關稅僵局有望破冰",
-      "impact_zh": "美加邊境貿易摩擦現緩解跡象，有助穩定北美汽車、能源與農產品供應鏈信心。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "關稅概念股",
-        "北美汽車鏈",
-        "原物料/能源"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 23:37:00 GMT"
-    },
-    {
-      "headline_zh": "川普自家人沒事！SEC終止調查世界自由金融",
-      "impact_zh": "監管機構放棄對川普關聯加密項目的調查，凸顯幣圈監管全面轉向鬆綁態勢。",
-      "sentiment": "偏多題材",
+      "headline_zh": "川普持股兩樣情：傳統股走揚但幣圈與社群蒸發百億",
+      "impact_zh": "外媒評估其加密資產與社群持股重挫，反映政策概念股與虛擬資產波動加劇，引發市場風險警戒。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "加密貨幣",
-        "DeFi板塊"
+        "社群平台股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjg2aVdQcEdQSTFSNjBYVDFLd0tDR29SQmUyLXl4NGs4LUJKVW9VeTdPVmNLSWtZaUZldjdrNHhDVU1pbDJLNVRibHFUV2FDVjVkYkJrT3FhMkppWEtBZDlHTVdnTGVqQXBXVnVFQjZ4SlNzNFp6U0J4bVNuRXF2LVdoaG55dHNyYk9nV25VYnJFV2M?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "headline_zh": "市場麻痺！經濟學人指投資人已無視關稅威脅",
-      "impact_zh": "市場定價逐步消化關稅嘴砲，恐慌情緒遞減，但仍需提防政策突然落地的回馬槍。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "全球航運",
-        "出口概念股",
-        "美股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 21:49:59 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 11:03:43 GMT"
     }
   ]
 }

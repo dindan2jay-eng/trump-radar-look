@@ -1,71 +1,68 @@
 {
-  "last_updated": "2026/12/10 05:55",
+  "last_updated": "2026/12/10 06:56",
   "items": [
     {
-      "headline_zh": "救輝達也是救自己？外媒爆川普曾面臨億元虧損",
-      "impact_zh": "CNBC報導川普曾涉入相關事件，市場密切關注白宮政策與科技權值股之間的連動效應。",
-      "sentiment": "偏多題材",
+      "headline_zh": "關稅暫緩當天偷買晶片股？親信精準抄底遭抓包",
+      "impact_zh": "CBS報導官員涉嫌精準交易，引發對晶片股內線交易審查風險，短線恐壓抑半導體板塊情緒。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "AI概念股",
-        "美股半導體"
+        "台積電/半導體",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PUnBTcmVKYVh2QXZVUk1oOEtTRTRoUHctTVNsc2FzblRMcXo3MnNZYWE0cDFaN3h4VlNUd3FtS2k3bldCTmhnakMxODZBdFh2OTFhbkloMV9ERUtRQlh4ZXpMX0txMHBiSEpBdzRITHdzSlpCb0N1bjRn?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:38:09 GMT"
+    },
+    {
+      "headline_zh": "救黃仁勳先自救？川普遭爆曾陷輝達巨額虧損",
+      "impact_zh": "CNBC披露川普持股牽動科技政策，市場關注白宮與晶片巨頭利益關係及後續政策轉折。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "AI概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
       "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
     },
     {
-      "headline_zh": "關稅大刀不妥協！智庫曝川普政權堅持強硬到底",
-      "impact_zh": "智庫指出關稅政策幾無退讓空間，引發市場對通膨重燃及供應鏈成本劇增的擔憂。",
+      "headline_zh": "選民抗議也沒用！川普政府放話關稅絕不妥協",
+      "impact_zh": "PPI報告指出關稅壁壘恐長期化，通膨與供應鏈中斷疑慮再起，衝擊跨國製造業獲利預期。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "全球航運"
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW5lZmtKU1RKbzlvU0U3Y2dBWS1yTjZmczZzSkh1NG1MdUtSaVBBaFhIY2F6dlNQdnBUZGp2QlZyeld0dTVJdEFYcXFHOFN2U1RTQTlDWEZwMnVJWFVsaXBkdTByczEwdmExbk9hZVN0MzNrOHQ3R0g4Y0dVYXJvZnpvclRBdnZvUXdGbXdBX1RfN085c1ZQRzllQWdMTzJ6UU1kWWNGbw?oc=5",
       "pubDate": "Wed, 09 Dec 2026 17:42:15 GMT"
     },
     {
-      "headline_zh": "退休金買幣成真？川普擬放行401(k)入幣市",
-      "impact_zh": "美媒報導退休金可能納入加密資產，有望帶動萬億級長線資金，但實際執行仍存監管門檻。",
+      "headline_zh": "退休金能買比特幣了！川普開大門但藏隱形代價",
+      "impact_zh": "Inc.指出退休金開放加密資產可注入長線資金，但監管限制與劇烈波動仍讓機構保持觀望。",
       "sentiment": "偏多題材",
       "sectors": [
-        "比特幣",
-        "資產管理"
+        "比特幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc25laURlWTl5cVAyNW8zOVlnYVRNODlxT2ZUUVd5eTYxU3o4a0NXY2ROWDBQellLdFpUdnJBSExJOG81Zi1Za05VOFpZNkNoNFZLZ2hSeE9OMzA3NzJ0emdOZVFEQWcyMVUyUnV4aG9PYVBpWmZPU0o0dzJvLV9yMFdQelgxLVQwakhreVZ1TXhNSkxlY1FtTVJVNGpSa1NRc2MxenZGRFdYUjRrSXJqRGNiS3I4S0U?oc=5",
       "pubDate": "Wed, 09 Dec 2026 16:54:51 GMT"
     },
     {
-      "headline_zh": "房地產聖杯來了！11兆美元退休金市場傳解封",
-      "impact_zh": "產業刊物稱政策若鬆綁退休基金配置，將替美國大型商用房地產市場注入龐大活水。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "房地產REITs",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFNFR3NFOWVNNHhTMDBGOExaM0lpQU9pdWJzNG92NFh2V2Q5SS00UmliVGt3RzMxdGw5OXIyM2FKcnpjbGJLOUNoUTg3WUNENTRPSnQ5d3lTX1pfSWt4NjFIY1plWVBwSDlqQWFHWUxDU3Zwb05JT1FOZ3lDQm0yWllNdE5fdUkyRHhJ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "headline_zh": "關稅談判籌碼？越南火速批准9.2億川普大樓",
-      "impact_zh": "NBC報導越南加速核准建案，市場關注此舉能否成為東南亞供應鏈減免關稅的政治籌碼。",
+      "headline_zh": "真理社交跨足券商與AI！川普媒體宣布大擴張",
+      "impact_zh": "路透報導川普媒體欲轉型跨界金融與AI應用，題材熱度高但實際變現能力仍待市場檢驗。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "東南亞概念股",
-        "關稅概念股"
+        "AI概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 03:11:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 18:12:55 GMT"
     },
     {
-      "headline_zh": "股價崩跌七成！川普媒體傳急補2500萬加密貸款",
-      "impact_zh": "獨立報揭露DJT面臨貸款追繳壓力，引發投資人對該迷因股現金流與財務健全度的質疑。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "股市賺飽虛幣賠光！川普個人資產蒸發30億美元",
+      "impact_zh": "Yahoo Finance指出川普持股與虛幣損益分歧，反映迷因資產劇烈修正對個人與相關概念股的壓力。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "川普概念股",
-        "加密貨幣"
+        "比特幣"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtURjFvZHlIN1k2WHFuT3FjRTlHNENtQWxmY0xKdEFrQVA5T2dMTFRKVlhyUW41SWJybC0yVExlaWc3TlJRbnVyT0R1ekVpQUZjR0lRbXhsVENMUzJ3YXF2aHlvLUhzRmRjUVhITmgxOXBlTUR0MXNCc1RWejhZN01DSWJGRllFaFhQVVlHMkYwdmNyMDByNFRXbmo2bVNqV2ctdy1NeVQxY1E?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:10:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 11:03:43 GMT"
     }
   ]
 }

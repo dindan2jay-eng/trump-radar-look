@@ -1,10 +1,21 @@
 {
-  "last_updated": "2026/12/10 06:56",
+  "last_updated": "2026/12/10 07:48",
   "items": [
     {
-      "headline_zh": "關稅暫緩當天偷買晶片股？親信精準抄底遭抓包",
-      "impact_zh": "CBS報導官員涉嫌精準交易，引發對晶片股內線交易審查風險，短線恐壓抑半導體板塊情緒。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "CNBC爆川普曾面臨輝達持股虧損",
+      "impact_zh": "據CNBC報導，該消息引發市場對政界決策與半導體巨頭關聯之廣泛討論。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "美股科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
+    },
+    {
+      "headline_zh": "關稅暫緩當天官員押注晶片股遭質疑",
+      "impact_zh": "CBS報導凸顯政策時點與官員個人投資重疊，市場聚焦政策是否干預產業。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
         "關稅概念股"
@@ -13,19 +24,8 @@
       "pubDate": "Wed, 09 Dec 2026 22:38:09 GMT"
     },
     {
-      "headline_zh": "救黃仁勳先自救？川普遭爆曾陷輝達巨額虧損",
-      "impact_zh": "CNBC披露川普持股牽動科技政策，市場關注白宮與晶片巨頭利益關係及後續政策轉折。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "AI概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 11:00:01 GMT"
-    },
-    {
-      "headline_zh": "選民抗議也沒用！川普政府放話關稅絕不妥協",
-      "impact_zh": "PPI報告指出關稅壁壘恐長期化，通膨與供應鏈中斷疑慮再起，衝擊跨國製造業獲利預期。",
+      "headline_zh": "智庫指川普團隊對關稅展現強硬立場",
+      "impact_zh": "PPI指出行政團隊無妥協意圖，市場憂慮貿易保護推升進口通膨與供應鏈成本。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
@@ -35,34 +35,37 @@
       "pubDate": "Wed, 09 Dec 2026 17:42:15 GMT"
     },
     {
-      "headline_zh": "退休金能買比特幣了！川普開大門但藏隱形代價",
-      "impact_zh": "Inc.指出退休金開放加密資產可注入長線資金，但監管限制與劇烈波動仍讓機構保持觀望。",
+      "headline_zh": "川普媒體放話跨足券商與AI代理",
+      "impact_zh": "路透社報導管理層提出擴張規劃，社群與零售金融概念引發投機資金關注。",
       "sentiment": "偏多題材",
       "sectors": [
-        "比特幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc25laURlWTl5cVAyNW8zOVlnYVRNODlxT2ZUUVd5eTYxU3o4a0NXY2ROWDBQellLdFpUdnJBSExJOG81Zi1Za05VOFpZNkNoNFZLZ2hSeE9OMzA3NzJ0emdOZVFEQWcyMVUyUnV4aG9PYVBpWmZPU0o0dzJvLV9yMFdQelgxLVQwakhreVZ1TXhNSkxlY1FtTVJVNGpSa1NRc2MxenZGRFdYUjRrSXJqRGNiS3I4S0U?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:54:51 GMT"
-    },
-    {
-      "headline_zh": "真理社交跨足券商與AI！川普媒體宣布大擴張",
-      "impact_zh": "路透報導川普媒體欲轉型跨界金融與AI應用，題材熱度高但實際變現能力仍待市場檢驗。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "AI概念股"
+        "AI/雲端運算",
+        "金融科技"
       ],
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
       "pubDate": "Wed, 09 Dec 2026 18:12:55 GMT"
     },
     {
-      "headline_zh": "股市賺飽虛幣賠光！川普個人資產蒸發30億美元",
-      "impact_zh": "Yahoo Finance指出川普持股與虛幣損益分歧，反映迷因資產劇烈修正對個人與相關概念股的壓力。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "外媒評川普持股上漲但加密投資蒸發",
+      "impact_zh": "Yahoo Finance指出加密市場回檔壓抑帳面價值，反映數位資產高波動風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣"
+        "比特幣",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 11:03:43 GMT"
+    },
+    {
+      "headline_zh": "美眾院否決限制公職人員炒股法案",
+      "impact_zh": "彭博報導法案受阻，使政界內線資訊與交易透明度議題再度成為市場話題。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股大盤",
+        "金融法規"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORXpiZ1hJREhjTzRGNmZlYm0tVmd6ZGJPR1lfQWVCUlhTMVM3QlZXSkNmbTB5ZUJ2ckg2RHBvTDN5REFJYUNZSUdnMVp4RFBBMUs2UnM4eHl0ZFgxMnJhX1Y5VU9aUnk1QW9hOHZLZENVdG9Sallyc1ZqUENlZGFzX3FOU19OejNZNTRRZzBEWW1QSzE5X0Z1bDcxUlVoSkJ0ZnhJdXJIajZpVU1nMzZ3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:44:12 GMT"
     }
   ]
 }

@@ -1,56 +1,53 @@
 {
-  "last_updated": "2026/12/11 06:03",
+  "last_updated": "2026/12/11 07:58",
   "items": [
     {
-      "headline_zh": "美股大跌怪FED發瘋！川普轟高利率政策搞砸市場",
-      "impact_zh": "據國會山莊報報導，川普砲轟高利率政策，加劇市場對白宮干預貨幣決策及利率走向的不確定性。",
+      "headline_zh": "美股重挫怪聯準會？川普痛批利率政策「太瘋狂」",
+      "impact_zh": "據外媒報導，川普將跌勢歸咎聯準會，加劇市場對央行獨立性及降息步調的疑慮。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
         "美債",
-        "金融業"
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
       "pubDate": "Thu, 10 Dec 2026 20:48:00 GMT"
     },
     {
-      "headline_zh": "嫌新主席太軟？川普怨華許不敢正面對決理事會",
-      "impact_zh": "據CNBC報導，川普公開施壓聯準會主席，引起市場對貨幣政策獨立性與降息節奏的高度關注。",
+      "headline_zh": "關稅大棒踢鐵板？共和黨內部動搖引發政策變數",
+      "impact_zh": "ABC指出黨內對全面關稅浮現雜音，貿易戰政策若在國會受阻，將影響進出口成本預期。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美債",
-        "外匯市場",
-        "銀行股"
+        "關稅概念股",
+        "跨國航運"
       ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YWG4xUXVlYnhPZ0gta0FKTUhhWDM4VlFENUl3dTlaejJNUDUtUmxLUnI5dnRIWVV6MVZrZC1rYlc0eDloOVFNa3JhbEk3ZGswdEdDVXZJcmZjRFdpcjlISjMySGp3S2t5bzZYdWlyRUdCMlY3aFNTcjlTY0k0d9IBgwFBVV95cUxONktVdDdBM2lhNUZMZW1KYUVVUjRvVVVkWHRWVVZxNHIwZ29IY1FuMlB3dmRmaWN2VjdaVk16dGZiRUNqR2VRajljODBFSzdiVU5rXzh3UTVnUTRqUGdDaXM0Ny1lLXp0c3BUcVp0SG1YM1hPVVQ5Szh6Vl9IZnQ4b1NCRQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 14:24:38 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWpiaWFfMlFaRm0wbWdQNGRyY0g3WmdublpxREhkS0FnSkZIQk5lbDV6cFhjblM2a2RrLVVyNUdqaWNIVFBKcWJPODIyNXdoeVRrR2ViZVNmcmIxd0lFTWNPbXJ3Mzh4WGVESkdYZlk3eDBXdXNaU3hoUTd4ZlhWUFJqNWFpX2hCaDNJelRVdm9MeWx0aG1NZmtxd2dJWWdfc1M5Q1dYSHNZc3hrS0NLWHBVcWlySGhF0gG-AUFVX3lxTE9mOFgxejN3S3J1WVA5ZFFZdHhCYnJUall5aGktMkdPamFLUmRGNTdwdjZtbnlkS21DRGpzcW1FcHpEYU8wTFpYbU1zaXFhcXJwS0xPYzF5QmRLLVI4b1h1QzBkbHNndkF6LW9CNlhiRjhUdllWR3dFOGhwUV9qUGZqNTQ0NWNBSXFCOHNxY3VUSkM3aG5TQUlqMnYyVUV3VnhrWG95MmYxSGZBc29QY3N1Y1E1RTdxeW5YUUQxZHc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 11:46:58 GMT"
     },
     {
-      "headline_zh": "不忍了！中歐等多國聯手反擊川普最新關稅大棒",
-      "impact_zh": "據ABC報導，主要貿易夥伴展開報復，加劇全球供應鏈摩擦，可能衝擊跨國出口與製造業獲利。",
+      "headline_zh": "AI基建仰賴全球供應鏈，恐刺破川普關稅算盤",
+      "impact_zh": "智庫分析AI硬體鏈高度全球化，激進關稅恐反噬科技巨頭基建支出與獲利表現。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "航運物流",
-        "跨國製造業"
+        "AI伺服器",
+        "台積電/半導體"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTJwU0R5ZUU5WTEtWFZZc3R4dDUwSDFRYXd0U3dUM2hpTWJkZ2hTbk82ejZvWGJvRmUtRkdTVTBaYUxSeVlXRm83dTFvR1o5bERQN2VUaHBUTENoYkRpS0xHTDVUaHh1WDlNUGhybXQyTVRxNno5UGh1VU1CcGtzRmhTNWsyd2MtMk5LM2Izbm1FVkxwZFhFdXhB0gGfAUFVX3lxTFBkNlBmVGlaMG5Pb3pYdXR4WGRjYXh4cVp6UnU2dy1MTjhpZkc1bHhFZ0R1SzlYSTJCTm1TN3dJTW5EUm8yUkh2WTRsVE1od1ZOcDJ4N3JfWFF3cEhBeVJKeDlOWFdtLTNuckMwdDRYU1FwWFpsd1VURlhqODhuRlB3OUVmYVM4NnZDN0JISF9iWHpQQldrcGRXdFRRLTl5aw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 10:29:10 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT"
     },
     {
-      "headline_zh": "政策剛停就偷買？川普親信精準抄底晶片股引非議",
-      "impact_zh": "據CBS報導，高層在關稅暫停當日買進半導體基金，引發內線質疑，也凸顯政策對晶片族群的極端影響。",
-      "sentiment": "偏多題材",
+      "headline_zh": "比特幣回檔拖累！川普媒體股價再探歷史新低",
+      "impact_zh": "富比世指出川普概念股隨加密資產走跌破底，市場資金避險情緒升溫致投機溢價收縮。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "科技股"
+        "比特幣",
+        "迷因股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PUnBTcmVKYVh2QXZVUk1oOEtTRTRoUHctTVNsc2FzblRMcXo3MnNZYWE0cDFaN3h4VlNUd3FtS2k3bldCTmhnakMxODZBdFh2OTFhbkloMV9ERUtRQlh4ZXpMX0txMHBiSEpBdzRITHdzSlpCb0N1bjRn?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 22:38:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlZwVlJueVJGVWxnSmxQcTJlYVNDMHJHa2gwYjRkTzhHMmJuYUdnS1dqSGdVeWdGUXU2Z0N4UmwtekF0RGh5TTdlS2lEZ3FFdVJheTNrbWV4cENhanEtVk1acUsxQnVDbmJVYTFXN2k2MEpPUFIwOWxkYi1KZzFvbTJkQkJKZXZPQUY3RVJCekFiQmVYQUZJcVBwWWR5UEZtZzVXOWY3SUFGM2lXXzdjRm1KTQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 19:27:51 GMT"
     },
     {
-      "headline_zh": "招牌失靈？川普加密版圖受挫拖垮十億美元獨角獸",
-      "impact_zh": "彭博報導指出，川普家族加密項目遭遇瓶頸，波及合作金融科技商，為相關概念股增添監管與營運變數。",
+      "headline_zh": "川普加密版圖生變，十億美元級金融科技商遭殃",
+      "impact_zh": "彭博報導相關業務波及金融科技夥伴，反映政治概念加持項目在監管與流動性上的波動。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
@@ -60,13 +57,12 @@
       "pubDate": "Thu, 10 Dec 2026 13:17:19 GMT"
     },
     {
-      "headline_zh": "繞過川普重稅！莫迪急奔歐加簽定超大貿易協定",
-      "impact_zh": "半島電視台報導，印度尋求與歐加結盟以規避美方關稅，牽動新興市場資金與非美供應鏈板塊位移。",
+      "headline_zh": "避川普關稅風暴！印度莫迪急奔歐加談大型協定",
+      "impact_zh": "半島電視台報導各國加速結盟抗衡關稅壁壘，可能推升非美區域貿易與轉單題材。",
       "sentiment": "偏多題材",
       "sectors": [
-        "新興市場",
         "關稅概念股",
-        "跨國貿易"
+        "跨國航運"
       ],
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
       "pubDate": "Thu, 10 Dec 2026 05:13:56 GMT"

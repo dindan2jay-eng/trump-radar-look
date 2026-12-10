@@ -1,71 +1,72 @@
 {
-  "last_updated": "2026/12/10 10:50",
+  "last_updated": "2026/12/10 12:33",
   "items": [
     {
-      "headline_zh": "關稅一喊停就抄底晶片？親信神操作引爆內線質疑",
-      "impact_zh": "高層官員精準進場引發內線交易疑慮，半導體政策外溢效應加劇板塊波動。",
+      "headline_zh": "關稅暫緩當天偷買晶片基金？心腹精準操作引內線疑慮",
+      "impact_zh": "據CBS報導，高層精準買入半導體資產引發道德爭議，可能促使政策透明度監管升級。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美股ETF"
+        "政策監管概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PUnBTcmVKYVh2QXZVUk1oOEtTRTRoUHctTVNsc2FzblRMcXo3MnNZYWE0cDFaN3h4VlNUd3FtS2k3bldCTmhnakMxODZBdFh2OTFhbkloMV9ERUtRQlh4ZXpMX0txMHBiSEpBdzRITHdzSlpCb0N1bjRn?oc=5",
       "pubDate": "Wed, 09 Dec 2026 22:38:00 GMT"
     },
     {
-      "headline_zh": "川普持股大漲但幣圈大虧，身家蒸發30億美元",
-      "impact_zh": "傳媒與加密資產大幅回檔拖累川普個人財富，市場持續重估川普概念股支撐力道。",
+      "headline_zh": "川普持股漲但加密幣巨虧！社群與幣圈拖累百億身家",
+      "impact_zh": "據外媒報導，川普旗下資產波動劇烈，凸顯迷因股與虛擬資產估值回調的潛在市場風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
+        "比特幣/加密貨幣",
         "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXpMVzZGcHRsMzhfZC1JbDU0aWNZSUthSGVzT0ZQUXZ2WWxxSHlMN0YzT213cXYwOFVCZnFlYVdyOUFXOFl6QlNHSnp1NHpwNDFEVTFmbDM4OGJkaHBqUHBQVy0zdkFSQkZ5Q0dHd2g3ZW9MQ21fb0x3RkN6bEwyNDhITDhVRVhNVFNJdHpmUlBtQk5WZ3phYjRWbTJGVFg3aExQdFNKbjV5TGRTemo2OVZoVUVEeGQwR0pCc2FDRk9uVDNKRXJfb1p5dlBiNUMyVHVFLWRNWGdkQQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 11:03:43 GMT"
     },
     {
-      "headline_zh": "美眾院通過禁令，防總統與議員靠內線炒股",
-      "impact_zh": "限制公職人員股票交易案推進，加深政策受惠股不確定性，促使資金走向合規防禦板塊。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股大盤",
-        "政策受惠股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EVmFlTS15NVNVMm1qaG9JM0l3elpRZFhvYm1OUTc0MkRlTDNFV2c4X3ByMG0wemxwZjRkcVNlWkR2aTZZNUd5UFR2cVJVdXNCVWl1dGpsRnY3MVh5UTZCb24xSU5zMkJYVkpmRW10eG54LXpBcU43S0cxSQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:19:17 GMT"
-    },
-    {
-      "headline_zh": "白宮放話關稅絕不退讓，通膨幽靈再度逼近",
-      "impact_zh": "強硬關稅立場恐增加通膨黏性與供應鏈成本，市場對降息節奏與商品通膨維持戒心。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW5lZmtKU1RKbzlvU0U3Y2dBWS1yTjZmczZzSkh1NG1MdUtSaVBBaFhIY2F6dlNQdnBUZGp2QlZyeld0dTVJdEFYcXFHOFN2U1RTQTlDWEZwMnVJWFVsaXBkdTByczEwdmExbk9hZVN0MzNrOHQ3R0g4Y0dVYXJvZnpvclRBdnZvUXdGbXdBX1RfN085c1ZQRzllQWdMTzJ6UU1kWWNGbw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 17:42:15 GMT"
-    },
-    {
-      "headline_zh": "莫迪巧借川普關稅戰，印度化身供應鏈大贏家",
-      "impact_zh": "美印經貿談判轉向具體協議，加速電子製造業供應鏈多元化，牽動新興市場資金配置。",
+      "headline_zh": "川普打貿易戰反成印度的補藥？莫迪趁亂狂撈轉單商機",
+      "impact_zh": "據CNBC報導，印度積極承接去美中關稅轉單，或將加速推動全球電子與製造供應鏈南移。",
       "sentiment": "偏多題材",
       "sectors": [
-        "全球供應鏈",
-        "新興市場"
+        "新興市場/印度",
+        "全球供應鏈"
       ],
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
       "pubDate": "Thu, 10 Dec 2026 00:10:00 GMT"
     },
     {
-      "headline_zh": "川普與輝達利益牽扯受矚目，AI龍頭成政治焦點",
-      "impact_zh": "報導檢視政商關係與AI產業政策連動性，出口管制變數將持續牽動半導體評價水位。",
+      "headline_zh": "川普團隊放話關稅絕不妥協！通膨警報恐再次全面拉響",
+      "impact_zh": "智庫分析指出，強硬關稅立場將推升進口成本與通膨預期，加深降息預期落空之市場焦慮。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "美債",
+        "通膨/原物料"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW5lZmtKU1RKbzlvU0U3Y2dBWS1yTjZmczZzSkh1NG1MdUtSaVBBaFhIY2F6dlNQdnBUZGp2QlZyeld0dTVJdEFYcXFHOFN2U1RTQTlDWEZwMnVJWFVsaXBkdTByczEwdmExbk9hZVN0MzNrOHQ3R0g4Y0dVYXJvZnpvclRBdnZvUXdGbXdBX1RfN085c1ZQRzllQWdMTzJ6UU1kWWNGbw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 17:42:15 GMT"
+    },
+    {
+      "headline_zh": "美眾院通過禁炒股法案！連川普一起禁，國會股神不靈了",
+      "impact_zh": "據CNN報導，法案若成立將限縮政治內部人交易，短期可能影響特定依賴政策紅利的個股熱度。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "美股大盤"
+        "美股大盤",
+        "政策監管概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2g2RE1hZ0hFWlA2NFZTT0Myc3Zpa3o2bjd0LWd5QWlCdmtWTmRhR2oydTdob2tPYTdEbFh5dkZfQXZVYU9zemdkcDdCUkNBUV80dko4QlRwbTNMbDlsUUYxdmg4N3F1RDU3SkR6VFBoajBna0pnQkJmVk8xUFNNVWNjWG52OUd0T2s0VzlKVVVOSWdiZDB5ZHI5cnlwbHVrRlVIQXFXUEI?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:25:38 GMT"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EVmFlTS15NVNVMm1qaG9JM0l3elpRZFhvYm1OUTc0MkRlTDNFV2c4X3ByMG0wemxwZjRkcVNlWkR2aTZZNUd5UFR2cVJVdXNCVWl1dGpsRnY3MVh5UTZCb24xSU5zMkJYVkpmRW10eG54LXpBcU43S0cxSQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 23:19:17 GMT"
+    },
+    {
+      "headline_zh": "川普比特幣難題浮現！政治承諾撞牆引發監管反彈",
+      "impact_zh": "媒體分析指出，虛擬資產政策面臨國會審查與洗錢防制挑戰，可能牽動加密貨幣後續法規走向。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "比特幣",
+        "金融監管"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:58:18 GMT"
     }
   ]
 }

@@ -1,10 +1,43 @@
 {
-  "last_updated": "2026/12/12 05:52",
+  "last_updated": "2026/12/12 07:52",
   "items": [
     {
-      "headline_zh": "Yahoo報導川普轟Fed利率政策瘋狂甩鍋暴跌",
-      "impact_zh": "Yahoo報導指出川普抨擊聯準會，引發市場對央行獨立性及後續貨幣政策走向的關注與波動。",
+      "headline_zh": "路透：聯準會華勒直接刪除川普降息信號",
+      "impact_zh": "路透指出官員力保央行獨立性，市場重新評估政策干預風險與利率走向。",
       "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美債",
+        "金融股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 20:01:14 GMT"
+    },
+    {
+      "headline_zh": "紐時：民主黨擬修法限制貿易戰並廢川普關稅",
+      "impact_zh": "紐時報導國會博弈可能緩和貿易摩擦，但法案能否過關尚具高度政策不確定性。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "關稅概念股",
+        "全球航運"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 18:29:47 GMT"
+    },
+    {
+      "headline_zh": "半島電視台：莫迪出訪歐加簽貿易協議避關稅",
+      "impact_zh": "半島電視台報導各國加速結盟抗衡關稅壁壘，影響全球供應鏈版圖與新興市場金流。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "新興市場",
+        "原物料"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 05:13:56 GMT"
+    },
+    {
+      "headline_zh": "雅虎財經：川普痛批聯準會利率政策瘋狂致暴跌",
+      "impact_zh": "雅虎財經指出政治砲火加劇市場對降息預期與通膨反彈的擔憂，波動率指數升高。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
         "美債"
@@ -13,59 +46,26 @@
       "pubDate": "Fri, 11 Dec 2026 09:32:36 GMT"
     },
     {
-      "headline_zh": "富比士爆Anthropic高層贈股川普兒童帳戶",
-      "impact_zh": "富比士報導AI新創股權贈與帳戶，牽動科技反托拉斯審查與政商關係聯想，引發AI板塊熱議。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "人工智慧",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVF9EMDM0ZmZGVFZjUUdxZjJVTGdjOU9hZ3JRUW9rV1htZ3l4NDVIS2tIU3Nadk0xQjJLb1F5RnNTUkt5X3JXdUFBU1pVUk1YU0VQaUMyZUZVTDlFVUNWRHVrOWRKU2JlX01qbV85V2pBcEJHSHFrNTBIaTI4dmV2TEJvTFY3SU9UMnExYlVGT29qUnM1akJiNWl5T0pxQ25mTkZQQ2x0SGZBSTNOSUZhVENRNXZqRG9CWEJZWFBCc011dw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 15:56:00 GMT"
-    },
-    {
-      "headline_zh": "Mining網稱押注川普關稅轉彎鋁價跌",
-      "impact_zh": "報導指出市場押注關稅政策可能轉向，壓低美國買家金屬成本，帶動原物料供應鏈重新定價。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "原物料/金屬",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 15:08:00 GMT"
-    },
-    {
-      "headline_zh": "CBS質疑川普指責聯準會害慘股市說法",
-      "impact_zh": "CBS分析川普歸咎央行的合理性，凸顯市場在經濟數據與政治口水間重新評估利率路徑風險。",
+      "headline_zh": "獨立報：川普斥升息扼殺股市引發賣壓擴大",
+      "impact_zh": "獨立報引述川普指責緊縮政策重挫股市，反映出資金成本高企對高估值資產的壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
-        "總體經濟"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 18:17:28 GMT"
-    },
-    {
-      "headline_zh": "英媒報川普痛批升息殺死股市引震盪",
-      "impact_zh": "獨立報稱川普抨擊升息扼殺市場，加劇降息預期與通膨升溫拉鋸，投資人避險情緒隨之升溫。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美股大盤",
-        "避險資產"
+        "科技股",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUVlSlJubGNQNjJHbWJXQUUzTXpoZnpKeHZ4bmR3XzdHM05CUFJLb0t3eWh3UWIzWkUyVmZwSno3ZDhFN2lqMVZKRmowb1p5RDRnSW0xb1dUaVRRX3l3UUphS1VCbi1ESXV1ZGRoeld2bDRUNG1QdWczdWlpMklSMXRnbTlCQWJ6R2hGQTRqSUdLVWFudjBjeTR3YWp2dFhlVHlxTVJTdFAwUXhCQkZZM216UjE1Y2dmNXc?oc=5",
       "pubDate": "Fri, 11 Dec 2026 10:14:00 GMT"
     },
     {
-      "headline_zh": "專欄評川普影響力小於市場經濟基本面",
-      "impact_zh": "該專欄分析指出政治言論對市場實質干預有限，提醒投資人回歸總經基本面，降低政策雜音干擾。",
+      "headline_zh": "CBS：川普將股市下挫歸咎聯準會掀專家論戰",
+      "impact_zh": "CBS分析市場修正究竟源於貨幣緊縮或經濟基本面轉弱，促使避險情緒升溫。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "總體經濟",
-        "美股大盤"
+        "美債",
+        "美元指數"
       ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jeEc1LW0wcWRQcEg1ZDh1OElKQmJRZllHdFhQc1dpUFZJR0Q3UGhKV3RzZC1FY0hCUk9VNUgzdVRHWGl5dzNGRnlSNDZxU2U5cmJSdXNxSnM0S3Q1VFotcmF6V1pNSS1ZLTRpc19BNzd5a2k0S0ZmOQ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 17:20:42 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 18:17:28 GMT"
     }
   ]
 }

@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/11 13:22",
+  "last_updated": "2026/12/11 21:06",
   "items": [
     {
-      "headline_zh": "美股大跌甩鍋！川普痛批聯準會利率政策「太瘋狂」",
-      "impact_zh": "公開施壓聯準會降息，引發市場對央行獨立性及未來貨幣寬鬆步調的揣測。",
+      "headline_zh": "美股大跌甩鍋！川普痛批聯準會利率政策太瘋狂",
+      "impact_zh": "Yahoo Finance報導，川普公開施壓聯準會，引發市場對貨幣政策獨立性與降息路徑的擔憂。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美股大盤",
         "美債"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 20:48:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:32:36 GMT"
     },
     {
-      "headline_zh": "AI熱潮席捲全球，關稅重拳恐反噬美國科技布局",
-      "impact_zh": "高關稅提高AI硬體與晶片供應鏈成本，智庫示警恐削弱美科技業競爭力。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "AI伺服器",
-        "台積電/半導體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "headline_zh": "一邊自誇經濟繁榮一邊示警，川普真實焦慮引關注",
-      "impact_zh": "矛盾言論加深市場對總體經濟前景的疑慮，凸顯潛在下行風險。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股大盤",
-        "景氣循環股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1iRQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 20:45:00 GMT"
-    },
-    {
-      "headline_zh": "川普家族加密項目遭起底：發幣兼抵押借貸模式曝光",
-      "impact_zh": "揭露政商關聯項目的運作風險，牽動投資人對DeFi監管與合法性質疑。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "比特幣",
-        "Web3/DeFi"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFBmdjBfa0ZkNmJ5OUVZcW00WUQ1RjdxbzNNZ0JGSU5OdDdBOGxvTW9Uc1lJakxXNld5dTh1S0dzN0VSNFFFZEJXVGIyRkJBRkpucmtNRkl6YWVMVDZqSWp6dll2RUZIQUxJLVpQZV9IZGhaSjBZR0tTbmlhOTlENXQ1dGU4SWZ6X3ZUUWU3NTVUZjk0a2JHUHZzR2dvLTZwWlhQNnZ4ZldXQk1SeUowOG0wNG5pckhaR3ZxSzVVaE5pOWY3QkNOTnFSNA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 18:01:59 GMT"
-    },
-    {
-      "headline_zh": "智庫直指進口關稅政策失敗，恐加劇通膨與貿易摩擦",
-      "impact_zh": "關稅未能縮減逆差反轉嫁成本，強化市場對通膨回升與貿易壁壘的擔憂。",
+      "headline_zh": "智庫開砲：川普進口關稅政策已全面宣告失敗",
+      "impact_zh": "AEI智庫研究指出關稅推升通膨與供應鏈成本，市場關注後續貿易壁壘是否調整或擴大補貼。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "航運/物流"
+        "跨國航運"
       ],
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMkdXdTFpQlZBWTZvM0pFdlFKb18tbnhUeXpYV1AwbE1naG5jSWNncmc0aVIycHd6U1phSThpOVJ5MXZuMGlEY3h2V1J4aXBJWkhFT1VVVFFFTWxFUU83TEllVEI0ZUJRb1Foa1JRR0JzalE?oc=5",
       "pubDate": "Thu, 10 Dec 2026 19:32:03 GMT"
     },
     {
-      "headline_zh": "川普加密帝國風波擴大，十億美元獨角獸受牽連爆雷",
-      "impact_zh": "關聯金融機構估值受挫，引發市場對特定加密生態系資產流動性的疑慮。",
+      "headline_zh": "AI軍備競賽成本暴增，直接打臉川普關稅大計",
+      "impact_zh": "Lowy Institute分析，AI硬體重度依賴全球分工，高額關稅恐削弱美企科技競爭力與資本支出。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣",
-        "金融科技"
+        "台積電/半導體",
+        "AI伺服器"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPME94aDMyNGU0SFRsN19PU21FdFg5UWFXZGFlYmh5M19xc09iWDVmZHE4MnRzYnBTOGgwc3hmQUx6YVdnbDFyZmhHUlVYUnFKNTRRT3E4S3EwRC1BWGR4Q3NoQzFaNVFyQ1piQlJWWXZacVcxZUpseE1lLVpHSE9iZm9ZcHNuLVo0bS1oMmRuVWR6RmVKYVZlWkhQNEpaTWYzQ3NhVGNNdEJoMFJqbEI4?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 13:17:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "headline_zh": "解密川普家族加密平台：賣幣借貸運作模式曝光",
+      "impact_zh": "CoinDesk揭露其平台操作細節，涉及政商關係與監管透明度，引發幣圈合規風險討論。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "比特幣",
+        "DeFi概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFBmdjBfa0ZkNmJ5OUVZcW00WUQ1RjdxbzNNZ0JGSU5OdDdBOGxvTW9Uc1lJakxXNld5dTh1S0dzN0VSNFFFZEJXVGIyRkJBRkpucmtNRkl6YWVMVDZqSWp6dll2RUZIQUxJLVpQZV9IZGhaSjBZR0tTbmlhOTlENXQ1dGU4SWZ6X3ZUUWU3NTVUZjk0a2JHUHZzR2dvLTZwWlhQNnZ4ZldXQk1SeUowOG0wNG5pckhaR3ZxSzVVaE5pOWY3QkNOTnFSNA?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 18:01:59 GMT"
+    },
+    {
+      "headline_zh": "防川普關稅大刀，印度莫迪親赴歐加急簽貿易協議",
+      "impact_zh": "半島電視台報導，地緣政治重組加速，非美經濟體正組建貿易同盟以避開潛在關稅衝擊。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "新興市場",
+        "原物料"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 05:13:56 GMT"
+    },
+    {
+      "headline_zh": "嘴硬經濟好卻頻發警告，外媒指川普內部焦慮加劇",
+      "impact_zh": "Politico報導，白宮言行矛盾顯示對就業與通膨指標感到擔憂，增添市場政策不確定性。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股大盤",
+        "美元指數"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQkNwNmVrSGlzclB5eWVxZkhRaHE4NDJ6UnRnUmVxUkI2TGxjaTVmY1lFYjd4Z0JUSUpJeTNVdnNDWXBmNmFzbVkxQVc2UEViUjN0U3MxZWVIYWxWSXNPbUJIejVlZ0IxM1hONmQ5clprRWtLUmVXMzhUSjBMVWU5U3FTUThhdmxVLXR4aS1pRQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 20:45:00 GMT"
     }
   ]
 }

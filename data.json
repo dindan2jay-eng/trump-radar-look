@@ -1,45 +1,33 @@
 {
-  "last_updated": "2026/12/13 02:47",
+  "last_updated": "2026/12/13 04:08",
   "items": [
     {
-      "headline_zh": "川普媒體梭哈比特幣！核能合併案前最後豪賭",
-      "impact_zh": "川普媒體大舉佈局加密資產與能源重整，引發幣圈及相關投機買盤高度關注與波動。",
+      "headline_zh": "川普媒體押寶比特幣，核能合併前夕豪賭數位資產",
+      "impact_zh": "據IBD報導，川普旗下媒體大舉建倉比特幣，引發市場對特定概念股與加密資產連動的高度關注。",
       "sentiment": "偏多題材",
       "sectors": [
         "比特幣",
-        "川普概念股",
-        "能源"
+        "綠能核電",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
     },
     {
-      "headline_zh": "歷史警告：川普政策與AI狂歡2027恐迎來幻滅",
-      "impact_zh": "機構示警AI估值過高及川普經濟學後座力，引發市場對高科技股長期續航力之疑慮。",
+      "headline_zh": "歷史規律響警訊！川普經濟與AI狂潮2027恐迎修正",
+      "impact_zh": "據Motley Fool引述歷史數據，寬鬆預期與AI題材推升的估值可能在未來面臨週期性回檔壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
+        "AI概念股",
         "台積電/半導體",
-        "美股大盤",
-        "AI概念股"
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
     },
     {
-      "headline_zh": "沃爾瑪遭索賠29億美元！川普關稅退稅引爆官司",
-      "impact_zh": "關稅退稅爭議演變成大型零售商法律訴訟，零售巨頭供應鏈成本與利潤面臨不確定性。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "美股大盤",
-        "零售消費"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 15:35:00 GMT"
-    },
-    {
-      "headline_zh": "美股崩盤怪聯準會？川普痛批利率政策「太瘋狂」",
-      "impact_zh": "川普將股市下挫歸咎於貨幣緊縮，凸顯白宮與聯準會角力，牽動市場對降息時程預期。",
+      "headline_zh": "美股回檔怪央行！川普痛批聯準會利率政策瘋狂",
+      "impact_zh": "據The Hill報導，川普將股市下挫歸咎於聯準會利率水準，凸顯貨幣政策面臨潛在政治干預變數。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美債",
@@ -50,28 +38,38 @@
       "pubDate": "Thu, 10 Dec 2026 20:48:00 GMT"
     },
     {
-      "headline_zh": "智庫痛批川普進口關稅徹底失敗，通膨警報再響",
-      "impact_zh": "智庫直指關稅政策未能振興製造業反加劇物價壓力，衝擊全球貿易鏈與跨國企業獲利。",
+      "headline_zh": "沃爾瑪面臨29億美元川普關稅退稅新訴訟",
+      "impact_zh": "據Newsweek報導，關稅退款爭端演變成巨額訴訟，直接反映貿易政策對大型零售商獲利與供應鏈衝擊。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "美股大盤",
-        "航運貿易"
+        "零售消費",
+        "關稅概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMkdXdTFpQlZBWTZvM0pFdlFKb18tbnhUeXpYV1AwbE1naG5jSWNncmc0aVIycHd6U1phSThpOVJ5MXZuMGlEY3h2V1J4aXBJWkhFT1VVVFFFTWxFUU83TEllVEI0ZUJRb1Foa1JRR0JzalE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 19:32:03 GMT"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 15:35:00 GMT"
     },
     {
-      "headline_zh": "AI需求撞上貿易壁壘！外媒評川普關稅難擋算力潮",
-      "impact_zh": "AI基建高度仰賴全球供應鏈，關稅壁壘或推升算力建置成本，影響半導體及雲端廠資本支出。",
+      "headline_zh": "押注川普關稅急轉彎，美國鋁材買家成本大幅滑落",
+      "impact_zh": "據Mining.com報導，市場押注貿易政策可能鬆綁，帶動工業原物料報價走低，有利製造業成本調節。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "原物料",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 04:13:53 GMT"
+    },
+    {
+      "headline_zh": "7.5兆美元減稅盛宴難續？外力恐引發美股動盪",
+      "impact_zh": "據Nasdaq報導，減稅政策帶來的萬億資本紅利可能遭遇外部利空衝擊，促使法人重估美股估值與財政赤字。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "關稅概念股",
-        "AI概念股"
+        "美股大盤",
+        "美債",
+        "金融股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1hmdDVVUnl5ZGRCYko4U0RCWjRjYUl3MzU2ZWJiMkdaa2I4Y0gwQmdsTG45OEtuOEFpMUZqcGhVeDlpdTkxZzIzRFRmVkNEMWo5TGJHX2VTMXBILVM2UW5WU1dTRlpTWDRKT3J4ajVXM25QQ0oxdG9xNEpubXRFeFlaUWJuYm95aWZFTXRrRTJIUWtNSkZpVDVKZDRENUN4TnVhRmxxQTJCRVBuZFEteWdBZkc?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 14:22:00 GMT"
     }
   ]
 }

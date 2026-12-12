@@ -1,72 +1,77 @@
 {
-  "last_updated": "2026/12/13 01:51",
+  "last_updated": "2026/12/13 02:47",
   "items": [
     {
-      "headline_zh": "川普媒體押注比特幣！核能併購案前夕豪賭",
-      "impact_zh": "川普概念股結合加密貨幣與核能題材，引發投機資金高度關注與波動放大。",
+      "headline_zh": "川普媒體梭哈比特幣！核能合併案前最後豪賭",
+      "impact_zh": "川普媒體大舉佈局加密資產與能源重整，引發幣圈及相關投機買盤高度關注與波動。",
       "sentiment": "偏多題材",
       "sectors": [
         "比特幣",
-        "核能概念股",
-        "川普概念股"
+        "川普概念股",
+        "能源"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
     },
     {
-      "headline_zh": "歷史警訊響起！川普經濟與AI狂潮恐在後年撞牆",
-      "impact_zh": "外媒分析指出歷史週期顯示當前過度樂觀，可能埋下AI科技股估值修正隱憂。",
+      "headline_zh": "歷史警告：川普政策與AI狂歡2027恐迎來幻滅",
+      "impact_zh": "機構示警AI估值過高及川普經濟學後座力，引發市場對高科技股長期續航力之疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "AI/伺服器",
-        "美股大盤"
+        "台積電/半導體",
+        "美股大盤",
+        "AI概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
     },
     {
-      "headline_zh": "沃爾瑪遭索賠29億美元！川普關稅退款官司引爆",
-      "impact_zh": "零售龍頭面臨高額關稅退稅訴訟，若判決不利恐衝擊獲利並波及跨國供應鏈。",
+      "headline_zh": "沃爾瑪遭索賠29億美元！川普關稅退稅引爆官司",
+      "impact_zh": "關稅退稅爭議演變成大型零售商法律訴訟，零售巨頭供應鏈成本與利潤面臨不確定性。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "零售巨頭",
-        "關稅概念股"
+        "關稅概念股",
+        "美股大盤",
+        "零售消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
       "pubDate": "Sat, 12 Dec 2026 15:35:00 GMT"
     },
     {
-      "headline_zh": "股市重挫怪聯準會！川普怒轟降息太慢太瘋狂",
-      "impact_zh": "川普再度公開施壓央行政策，但市場普遍視為政治卸責言論，實質利率路徑未變。",
+      "headline_zh": "美股崩盤怪聯準會？川普痛批利率政策「太瘋狂」",
+      "impact_zh": "川普將股市下挫歸咎於貨幣緊縮，凸顯白宮與聯準會角力，牽動市場對降息時程預期。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美債",
-        "美股大盤"
+        "美股大盤",
+        "金融股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
       "pubDate": "Thu, 10 Dec 2026 20:48:00 GMT"
     },
     {
-      "headline_zh": "川普減稅點燃7.5兆行情！潛在變數恐成斷電黑天鵝",
-      "impact_zh": "減稅紅利雖強力支撐美股，但後續財政赤字與未明催化劑可能逆轉資金派對。",
+      "headline_zh": "智庫痛批川普進口關稅徹底失敗，通膨警報再響",
+      "impact_zh": "智庫直指關稅政策未能振興製造業反加劇物價壓力，衝擊全球貿易鏈與跨國企業獲利。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
-        "金融股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1hmdDVVUnl5ZGRCYko4U0RCWjRjYUl3MzU2ZWJiMkdaa2I4Y0gwQmdsTG45OEtuOEFpMUZqcGhVeDlpdTkxZzIzRFRmVkNEMWo5TGJHX2VTMXBILVM2UW5WU1dTRlpTWDRKT3J4ajVXM25QQ0oxdG9xNEpubXRFeFlaUWJuYm95aWZFTXRrRTJIUWtNSkZpVDVKZDRENUN4TnVhRmxxQTJCRVBuZFEteWdBZkc?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 14:22:00 GMT"
-    },
-    {
-      "headline_zh": "美智庫直批關稅政策失靈！保護主義未達預期成效",
-      "impact_zh": "AEI研究評估進口關稅推升通膨並打擊製造業競爭力，增加總體經濟政策不確定性。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
         "關稅概念股",
-        "傳統製造業"
+        "美股大盤",
+        "航運貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMkdXdTFpQlZBWTZvM0pFdlFKb18tbnhUeXpYV1AwbE1naG5jSWNncmc0aVIycHd6U1phSThpOVJ5MXZuMGlEY3h2V1J4aXBJWkhFT1VVVFFFTWxFUU83TEllVEI0ZUJRb1Foa1JRR0JzalE?oc=5",
       "pubDate": "Thu, 10 Dec 2026 19:32:03 GMT"
+    },
+    {
+      "headline_zh": "AI需求撞上貿易壁壘！外媒評川普關稅難擋算力潮",
+      "impact_zh": "AI基建高度仰賴全球供應鏈，關稅壁壘或推升算力建置成本，影響半導體及雲端廠資本支出。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "關稅概念股",
+        "AI概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT"
     }
   ]
 }

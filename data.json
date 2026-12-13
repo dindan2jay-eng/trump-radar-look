@@ -1,70 +1,69 @@
 {
-  "last_updated": "2026/12/13 20:51",
+  "last_updated": "2026/12/13 22:16",
   "items": [
     {
-      "headline_zh": "川普擬於G20簽越南經貿協定 供應鏈轉向再受矚",
-      "impact_zh": "雙邊協議有助緩解高額關稅疑慮，促使資金與製造業產能加速往東南亞聚集。",
-      "sentiment": "偏多題材",
+      "headline_zh": "美股跌又怪聯準會！川普日常甩鍋鮑爾",
+      "impact_zh": "美股回檔引發川普再次砲轟央行利率政策，加劇市場對貨幣獨立性與降息節奏的政治不確定性疑慮。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "東南亞供應鏈",
-        "電子代工",
-        "關稅概念股"
+        "美債",
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 18:17:28 GMT"
     },
     {
-      "headline_zh": "沃爾瑪遭索賠29億美元關稅退款 零售巨頭獲利承壓",
-      "impact_zh": "鉅額關稅退款訴訟引發市場對美股大型零售商獲利與現金流穩定性的擔憂。",
+      "headline_zh": "關稅退款打官司！沃爾瑪挨告追討880億",
+      "impact_zh": "零售龍頭面臨巨額關稅退款訴訟，凸顯關稅政策在企業供應鏈與終端定價上的長期法律糾紛與成本隱憂。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股零售",
+        "零售消費",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
       "pubDate": "Sat, 12 Dec 2026 15:35:00 GMT"
     },
     {
-      "headline_zh": "歷史規律敲警鐘！美股AI狂潮與川普政策恐迎週期回檔",
-      "impact_zh": "市場擔憂高估值AI板塊在經濟週期更迭與財政政策不確定性下出現估值修正。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普簽署美越貿易協議！東南亞供應鏈鬆口氣",
+      "impact_zh": "美越敲定經貿協議，緩解市場對轉口貿易遭無差別加徵關稅的恐慌，有助東南亞代工供應鏈穩定。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "台積電/半導體",
-        "AI概念股",
-        "美股大盤"
+        "代工製造",
+        "越南概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
     },
     {
-      "headline_zh": "川普媒體押注比特幣與核能併購 概念炒作波動加劇",
-      "impact_zh": "政治關聯股跨界押注加密資產與新興能源，短期帶動話題但基本面投機性偏高。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川普媒體押重寶！梭哈比特幣拚核能併購",
+      "impact_zh": "DJT結合比特幣資產儲備與核能概念題材，投機話題性拉滿，牽動迷因股與幣圈資金敏感神經。",
+      "sentiment": "偏多題材",
       "sectors": [
         "比特幣",
-        "綠能/核能"
+        "核能概念股",
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
     },
     {
-      "headline_zh": "對抗關稅威脅！加拿大火速結盟印度重組外貿陣容",
-      "impact_zh": "非美貿易夥伴加速結盟分散地緣風險，恐弱化美國關稅壁壘對全球貿易的控制力。",
+      "headline_zh": "川普關稅逼急盟友！加拿大轉頭擁抱印度市場",
+      "impact_zh": "美國強硬貿易保護主義促使傳統盟友另闢外銷出路，加速全球貿易同盟重組，美國出口優勢或受排擠。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "跨國貿易",
+        "原物料"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "headline_zh": "G20定調回歸基本面！川普經貿大棒暫時收斂",
+      "impact_zh": "川普在峰會轉向務實基調，減緩市場對全球貿易戰立即升級的恐懼，短期多頭情緒獲得喘息空間。",
       "sentiment": "偏多題材",
       "sectors": [
         "全球航運",
-        "原物料"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 01:53:10 GMT"
-    },
-    {
-      "headline_zh": "川普定調G20回歸基本面 多邊經貿博弈難料",
-      "impact_zh": "美國聚焦雙邊談判與強硬立場，預示多邊峰會成果有限，匯率與貿易變數提升。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "外匯市場",
-        "美債"
+        "跨國科技"
       ],
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUdmcUcteDFiVHlxcEpYbEpLaDI0Y3RCOEwxcjh2d0hHNXdDUkp5Q3JWNUlWdWR6UzVCUlZTRlhCWVF4NmhyaU1DSXZFNTNmUFZDc1NURjRINlpKQVBxTEhFdnFkdzh4UkY5YXl5TmN1MFMzWklibHVjdm0xbjFSSTZ6aDlKZWN4R3lqZnFuRHQ0VGZkcWZyN0ZYeTjSAaIBQVVfeXFMT0hSQS1uSWEzTG1xWGJCNTI1WGVoUWVzbWM4ZzhFNnEtbjZ4b3kybzlxYy1feDBhRndXMzRTZUN6TldxcHNFNWF1YnViQ2dBY0FoWFR1N29WdXpPc0tRTHNRRGFOSjhLckpUMTEyZEJQelRsZlJGa08tRE5yX2k1Y0k1MnRqVzJkVGx1S2hlOVZGODNmWTYxZ3ViR2gwY3Zud3p3?oc=5",
       "pubDate": "Sun, 13 Dec 2026 10:35:04 GMT"

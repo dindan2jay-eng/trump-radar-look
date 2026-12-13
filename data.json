@@ -1,75 +1,72 @@
 {
-  "last_updated": "2026/12/14 06:52",
+  "last_updated": "2026/12/14 07:45",
   "items": [
     {
-      "headline_zh": "比特幣暴跌引爆追繳！川普媒體傳遭催補保證金",
-      "impact_zh": "據Mashable引述報告，幣價波動重創槓桿部位，或加劇川普概念股流動性風險與拋售壓力。",
+      "headline_zh": "比特幣暴跌引爆保證金追繳！川普媒體傳補繳2500萬",
+      "impact_zh": "外媒報導DJT因比特幣下挫面臨資金追繳壓力，引發市場對其財務槓桿與加密曝險的擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
         "川普概念股",
-        "美股"
+        "比特幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
       "pubDate": "Sun, 13 Dec 2026 13:49:56 GMT"
     },
     {
-      "headline_zh": "蓋完大樓簽貿易協定？川普將在自家度假村簽約",
-      "impact_zh": "據Yahoo Finance報導，美越經貿關係與私人資產引發利益衝突爭議，供應鏈外移板塊受矚目。",
+      "headline_zh": "壓注比特幣又併核能！川普媒體跨界豪賭引關注",
+      "impact_zh": "報導指出DJT在核能併購案前重押加密資產，激進多角化策略使投資人重新評估其營運風險。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "關稅概念股",
-        "東協供應鏈"
+        "核能/綠能",
+        "川普概念股",
+        "比特幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
+    },
+    {
+      "headline_zh": "自家度假村簽越南貿易協議！川普商政界線惹議",
+      "impact_zh": "美越貿易談判伴隨川普集團建案引發利益衝突爭議，供應鏈重組與關稅豁免動向成焦點。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "越南供應鏈",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakVoeDFqSWZlRDY3OVg0alYweFVYYWVPd2Vrb0dwbWkxZzVWdHZheGlLZHRjNlp3MEpvLXhFVXFZTTU1REtwc1d2Y3V6U0JGUVViV29qSTcwNkxQZGFuVWhuZjNZaVZCMkxtNExPRXNaYTZFVjZGU2Zjd0JqUTQwYzVmcVlGTVdLR3JsMm1md1hjanF6VVA1TTVR?oc=5",
       "pubDate": "Sun, 13 Dec 2026 22:30:00 GMT"
     },
     {
-      "headline_zh": "防川普關稅重拳！加拿大結盟印度另闢生路",
-      "impact_zh": "據SCMP報導，北美與南亞加強貿易以分散美國保護主義衝擊，牽動全球跨國供應鏈板塊走勢。",
+      "headline_zh": "川普關稅大刀逼人！加拿大急簽印度貿易協議避險",
+      "impact_zh": "面臨美國潛在關稅威脅，多國加速繞開美國構建雙邊經貿協定，恐使北美供應鏈出現重整。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "關稅概念股",
-        "原物料",
-        "新興市場"
+        "航運/物流"
       ],
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
       "pubDate": "Sun, 13 Dec 2026 01:53:10 GMT"
     },
     {
-      "headline_zh": "幣圈失利政治受挫？川普家族急轉向新戰場",
-      "impact_zh": "據WSJ報導，川普家族在加密幣與政治受阻後轉戰新領域，相關業務板塊之資金動向受關注。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "比特幣",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "headline_zh": "歷史敲警鐘！美股AI狂歡或在2027迎來震撼教育",
-      "impact_zh": "據The Motley Fool分析，政策週期與AI估值過熱可能面臨修正，科技權值股受市場聚焦。",
+      "headline_zh": "美媒警示川普經濟學碰壁？AI牛市2027恐面臨清算",
+      "impact_zh": "分析指出高通膨與關稅政策若疊加AI資本支出泡沫破滅，恐引發美股長期估值修正風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "AI概念股",
-        "美股"
+        "美股大盤",
+        "AI/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
     },
     {
-      "headline_zh": "押注比特幣合體核能！川普媒體跨界豪賭",
-      "impact_zh": "據IBD報導，川普媒體在併購前重押比特幣與核能，多重題材或牽動能源板塊與迷因資產波動。",
-      "sentiment": "偏多題材",
+      "headline_zh": "加密政壇逆風夾擊！華爾街日報指川普轉向新戰場",
+      "impact_zh": "報導指出川普家族面對加密資產回檔正調整商業布局，相關投資轉向引發市場資金動向關注。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "核能/綠能",
-        "比特幣",
-        "川普概念股"
+        "川普概念股",
+        "比特幣"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 GMT"
     }
   ]
 }

@@ -1,71 +1,74 @@
 {
-  "last_updated": "2026/12/13 15:35",
+  "last_updated": "2026/12/13 17:29",
   "items": [
     {
-      "headline_zh": "跌爛就怪鮑爾！川普痛批聯準會正在謀殺股市",
-      "impact_zh": "加大施壓Fed降息的政治輿論，恐加劇市場對央行獨立性及利率路徑的預期分歧。",
+      "headline_zh": "川普傳媒歐印比特幣，還想玩核能併購？",
+      "impact_zh": "迷因股DJT押寶加密幣與核電，投機情緒升溫，波動劇烈需留意流動性風險。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "比特幣",
+        "迷因股",
+        "核能概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
+    },
+    {
+      "headline_zh": "棒子打完給蘿蔔？川普將與越南簽貿易協定",
+      "impact_zh": "降低東南亞轉運關稅不確定性，有利在越設廠之代工供應鏈緩解重稅壓力。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "代工供應鏈",
+        "東南亞概念股",
+        "傳產紡織"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
+    },
+    {
+      "headline_zh": "美股一跌就甩鍋！川普痛批聯準會謀殺市場",
+      "impact_zh": "政治施壓降息恐引發市場對央行獨立性與二次通膨擔憂，美債與股市波動加劇。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
         "美債",
+        "美股大盤",
         "金融股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUZPQzNiTURYcERUMmRkVDVqak9jTGxKQ1h5aTc0MTJIczBfYWU2QnFyeENubkRfZFYybnY1RHktaHdmT1RXTlFTWGp4OENpUlN0OU82M21YZ2NDVGIwNW10MldsUm5uOGFBQ3FHcWpEbkNrSFIxVFgwNEUtbWppWVUtVndFRW80a0lWX1hpWmx0UXBiNkgzbmp2TUEwd01lTXc?oc=5",
       "pubDate": "Sun, 13 Dec 2026 01:21:58 GMT"
     },
     {
-      "headline_zh": "全押了！川普媒體賭身家爆買比特幣再併核能",
-      "impact_zh": "概念股高度掛鉤加密幣與核電題材，投機資金可能帶動迷因股與幣圈短期波動。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "比特幣",
-        "核能概念股",
-        "迷因股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
-    },
-    {
-      "headline_zh": "不打了？川普將在G20與越南簽署新貿易協定",
-      "impact_zh": "舒緩東南亞供應鏈轉移遭關稅封殺的疑慮，對台廠越南轉投資供應鏈具政策定錨效果。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "越南概念股",
-        "代工供應鏈"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
-    },
-    {
-      "headline_zh": "防川普關稅屠刀！加拿大火速結盟印度突圍",
-      "impact_zh": "凸顯各國加速繞過美國重構經貿網，全球關稅壁壘引發的貿易移轉效應持續擴大。",
+      "headline_zh": "關稅大棒逼反盟友！加拿大轉頭攜手印度",
+      "impact_zh": "美國貿易壁壘加速非美經濟體重組經貿圈，恐削弱美商在全球供應鏈主導力。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "跨國航運"
+        "原物料",
+        "跨國貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
       "pubDate": "Sun, 13 Dec 2026 01:53:10 GMT"
     },
     {
-      "headline_zh": "狂歡到頭了？歷史警示川普經濟與AI恐迎斷崖",
-      "impact_zh": "市場開始反思高關稅疊加AI資本支出過熱的週期風險，高估值科技股承壓。",
+      "headline_zh": "川普經濟碰上AI泡沫？警惕市場面臨夢醒時分",
+      "impact_zh": "質疑高估值科技股能否支撐寬鬆預期，若獲利未跟上恐引發高估值族群回檔修正。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "AI伺服器",
         "台積電/半導體",
+        "AI伺服器",
         "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
     },
     {
-      "headline_zh": "敗家還是被割？富比士揭艾瑞克川普慘賠十億",
-      "impact_zh": "川普家族商業操盤與地產槓桿引發審視，關聯企業治理風險再度成為公眾焦點。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "坑爹還是被市場坑？艾瑞克川普慘賠十億鎂",
+      "impact_zh": "凸顯家族企業與政治光環連動資產的極端脆弱性，削弱川普概念資產溢價。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "地產類股",
-        "迷因股"
+        "迷因股",
+        "川普概念股",
+        "地產建築"
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjg0b2dyRVg4ZVNNQ2h2czVZNnBtUHpsOTF5LXBPVHZ0cUI4c3pDWTZ6b0ZrV3VOTW1BOTdUZUhMVHN4T1NvTjhaMWFCcWZuWnZ6NENyVk53Ti1lYTQzRW5tNW9YX01uOFExMjc2c2dpbnVVOEc4V09FNm9WbUZHUV81R3ctbFBoa3Mw?oc=5",
       "pubDate": "Fri, 11 Dec 2026 22:00:00 GMT"

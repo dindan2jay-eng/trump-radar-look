@@ -1,69 +1,71 @@
 {
-  "last_updated": "2026/12/13 22:16",
+  "last_updated": "2026/12/13 23:52",
   "items": [
     {
-      "headline_zh": "美股跌又怪聯準會！川普日常甩鍋鮑爾",
-      "impact_zh": "美股回檔引發川普再次砲轟央行利率政策，加劇市場對貨幣獨立性與降息節奏的政治不確定性疑慮。",
+      "headline_zh": "美股大跌怪聯準會？川普甩鍋砲火再起",
+      "impact_zh": "川普公開將股市下跌歸咎於聯準會政策，引發市場對貨幣獨立性與後續降息路徑的政治干預擔憂。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美債",
-        "美股大盤"
+        "美股大盤",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
       "pubDate": "Fri, 11 Dec 2026 18:17:28 GMT"
     },
     {
-      "headline_zh": "關稅退款打官司！沃爾瑪挨告追討880億",
-      "impact_zh": "零售龍頭面臨巨額關稅退款訴訟，凸顯關稅政策在企業供應鏈與終端定價上的長期法律糾紛與成本隱憂。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "零售消費",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 15:35:00 GMT"
-    },
-    {
-      "headline_zh": "川普簽署美越貿易協議！東南亞供應鏈鬆口氣",
-      "impact_zh": "美越敲定經貿協議，緩解市場對轉口貿易遭無差別加徵關稅的恐慌，有助東南亞代工供應鏈穩定。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "代工製造",
-        "越南概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
-    },
-    {
-      "headline_zh": "川普媒體押重寶！梭哈比特幣拚核能併購",
-      "impact_zh": "DJT結合比特幣資產儲備與核能概念題材，投機話題性拉滿，牽動迷因股與幣圈資金敏感神經。",
+      "headline_zh": "川普媒體豪賭比特幣！緊抓核能併購利多",
+      "impact_zh": "川普媒體在併購案前重押比特幣，高度綑綁加密資產與能源概念，引發投機資金關注與股價波動。",
       "sentiment": "偏多題材",
       "sectors": [
         "比特幣",
-        "核能概念股",
-        "川普概念股"
+        "綠能核能",
+        "迷因股/川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 13:18:00 GMT"
     },
     {
-      "headline_zh": "川普關稅逼急盟友！加拿大轉頭擁抱印度市場",
-      "impact_zh": "美國強硬貿易保護主義促使傳統盟友另闢外銷出路，加速全球貿易同盟重組，美國出口優勢或受排擠。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川普G20簽越南貿易協定，供應鏈受矚目",
+      "impact_zh": "美越敲定新貿易協議，有助於降低東南亞關稅不確定性，並牽動跨國製造業供應鏈板塊位移。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "跨國貿易",
-        "原物料"
+        "代工供應鏈",
+        "傳產製造",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 20:00:32 GMT"
+    },
+    {
+      "headline_zh": "關稅大棒逼急盟友！加拿大聯手印度自保",
+      "impact_zh": "川普關稅威脅促使加拿大繞道與印度深化貿易合作，凸顯北美貿易協定面臨重構壓力與地緣貿易風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "原物料",
+        "國際航運",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
       "pubDate": "Sat, 12 Dec 2026 19:00:00 GMT"
     },
     {
-      "headline_zh": "G20定調回歸基本面！川普經貿大棒暫時收斂",
-      "impact_zh": "川普在峰會轉向務實基調，減緩市場對全球貿易戰立即升級的恐懼，短期多頭情緒獲得喘息空間。",
-      "sentiment": "偏多題材",
+      "headline_zh": "通膨紅利變毒藥？川普式生活補貼恐推升物價",
+      "impact_zh": "社保年金調升雖短暫刺激消費，但也可能強化黏性通膨預期，限制聯準會貨幣寬鬆空間。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "全球航運",
-        "跨國科技"
+        "美債",
+        "民生消費"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcFFONDJpMmFya3ZCRkI2WER1QW84SDI4dUU4UTViYmMyQVpEQ3paN01LN2RoaTRCbXdUVVVra0daTHpkdFpHRnVRdUlqcHdnNUtPVExsVG9mdFhFdHRvUU5PQkloN3pwZHkyWGpYVEtvNGlJT1dGVzJ2ZFdPTVhhSW44andPQWVndjRsV0VuREhvM3VZeWFsSnJiRElpLWx6VThhc0txcUlkbXY1Qzl5VTRHcjA4N0RkTE1rV2JhcDdUeVA0Mm1iczAxbFl1X3FJMHc?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 14:01:01 GMT"
+    },
+    {
+      "headline_zh": "G20重返基本盤！川普外交轉向衝擊全球協作",
+      "impact_zh": "川普於多邊峰會採取保守戰略，全球氣候與數位稅合作恐生變數，增加跨國監管成本與不確定性。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "跨國科技巨頭",
+        "全球ESG概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUdmcUcteDFiVHlxcEpYbEpLaDI0Y3RCOEwxcjh2d0hHNXdDUkp5Q3JWNUlWdWR6UzVCUlZTRlhCWVF4NmhyaU1DSXZFNTNmUFZDc1NURjRINlpKQVBxTEhFdnFkdzh4UkY5YXl5TmN1MFMzWklibHVjdm0xbjFSSTZ6aDlKZWN4R3lqZnFuRHQ0VGZkcWZyN0ZYeTjSAaIBQVVfeXFMT0hSQS1uSWEzTG1xWGJCNTI1WGVoUWVzbWM4ZzhFNnEtbjZ4b3kybzlxYy1feDBhRndXMzRTZUN6TldxcHNFNWF1YnViQ2dBY0FoWFR1N29WdXpPc0tRTHNRRGFOSjhLckpUMTEyZEJQelRsZlJGa08tRE5yX2k1Y0k1MnRqVzJkVGx1S2hlOVZGODNmWTYxZ3ViR2gwY3Zud3p3?oc=5",
       "pubDate": "Sun, 13 Dec 2026 10:35:04 GMT"

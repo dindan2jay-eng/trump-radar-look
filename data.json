@@ -1,74 +1,68 @@
 {
-  "last_updated": "2026/12/14 12:35",
+  "last_updated": "2026/12/14 14:53",
   "items": [
     {
-      "headline_zh": "賭川普關稅急轉彎？美鋁價重挫",
-      "impact_zh": "礦業週刊指出，市場押注關稅政策可能轉向，促使美國鋁採購成本顯著下滑。",
+      "headline_zh": "關稅轉彎押注升溫 美國買家鋁成本降",
+      "impact_zh": "市場預期川普關稅政策可能轉向，壓低工業原物料採購成本，舒緩下游製造成本壓力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "原物料",
-        "金屬",
-        "關稅概念股"
+        "關稅概念股",
+        "金屬原物料"
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
       "pubDate": "Mon, 14 Dec 2026 02:36:00 GMT"
     },
     {
-      "headline_zh": "幣圈失利後川普家族轉向新戰場",
-      "impact_zh": "華爾街日報報導，川普家族因應幣圈與政治逆風轉向新市場，引發資金布局關注。",
+      "headline_zh": "加密幣與政壇遇冷 川普家族轉向新市場",
+      "impact_zh": "WSJ報導川普商業佈局調整，引發市場對其關聯概念資產未來流動性與重心的討論。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "比特幣",
-        "新興市場",
-        "川普概念股"
+        "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 18:00:58 GMT"
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 GMT"
     },
     {
-      "headline_zh": "川普赴G20峰會力求挽回話語權",
-      "impact_zh": "路透社分析，川普尋求在G20突破外交與經濟僵局，多邊貿易協定進展牽動全球股市。",
+      "headline_zh": "川普自家庭園簽美越貿易協議 引利益質疑",
+      "impact_zh": "美越貿易往來動態影響東南亞供應鏈布局，同時政商利益爭議再度成為市場焦點。",
+      "sectors": [
+        "關稅概念股",
+        "東南亞供應鏈"
+      ],
       "sentiment": "嘴砲觀望",
-      "sectors": [
-        "總體經濟",
-        "國際貿易",
-        "美股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 01:55:15 GMT"
-    },
-    {
-      "headline_zh": "豪宅換協議？美越簽訂貿易新約",
-      "impact_zh": "雅虎財經報導，川普與越南簽署貿易協議，對東南亞供應鏈及關稅風險帶來緩和效益。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "供應鏈轉移",
-        "東南亞概念股",
-        "國際貿易"
-      ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakVoeDFqSWZlRDY3OVg0alYweFVYYWVPd2Vrb0dwbWkxZzVWdHZheGlLZHRjNlp3MEpvLXhFVXFZTTU1REtwc1d2Y3V6U0JGUVViV29qSTcwNkxQZGFuVWhuZjNZaVZCMkxtNExPRXNaYTZFVjZGU2Zjd0JqUTQwYzVmcVlGTVdLR3JsMm1md1hjanF6VVA1TTVR?oc=5",
       "pubDate": "Sun, 13 Dec 2026 22:30:00 GMT"
     },
     {
-      "headline_zh": "比特幣急跌引爆川普媒體追繳令",
-      "impact_zh": "Mashable報導，受加密幣回檔影響，川普媒體傳遭追繳2500萬美元保證金，流動性承壓。",
+      "headline_zh": "路透直擊：弱勢川普赴G20峰會尋求勝局",
+      "impact_zh": "G20多邊外交與經濟協商存在不確定性，全球貿易與地緣政治局勢牽動美債及國際市場波動。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美債",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 04:35:00 GMT"
+    },
+    {
+      "headline_zh": "比特幣重挫 川普媒體面臨2500萬追繳保證金",
+      "impact_zh": "外媒報導虛擬資產回檔引發持股槓桿追繳風險，直接衝擊川普媒體科技集團流動性疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "川普概念股",
-        "美股"
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
       "pubDate": "Sun, 13 Dec 2026 13:49:56 GMT"
     },
     {
-      "headline_zh": "美勞工部開綠燈：退休金可買加密幣",
-      "impact_zh": "NPR指出新規擬開放退休基金投資加密貨幣與私募股權，長線可能迎來機構巨額活水。",
+      "headline_zh": "美勞工部擬放行 401(k)可納加密幣與私募",
+      "impact_zh": "若退休金資金獲准進入加密貨幣與私募市場，長期可望為替代資產帶來龐大機構資金活水。",
       "sentiment": "偏多題材",
       "sectors": [
         "比特幣",
-        "私募股權",
-        "資產管理"
+        "美股金融"
       ],
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGdZbkxrendka2RUeDRGb0wzc3F4bThYTC1PVXRsYU9ZYjNtTU5meEFOa1Y5X2ZXR19YSndrNkNoRzVnSzR1cGNwTHZOczFDTDlXZXFqR0cteXQzd0FoT3lXaFBMWFlxWUZvUlZkbGxYS3JKLUVxMUo1c01SVDhuX0ZHT3lzbHg2eWpWc0FOWEhmbV9RYWo3a1pmSUxWZVNmMmFIUlFTSFp6RDF1bVlGclBuWmNxSXVHdjV1RVZjd3BRcGk5?oc=5",
       "pubDate": "Sun, 13 Dec 2026 12:15:50 GMT"

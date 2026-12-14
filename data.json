@@ -1,77 +1,74 @@
 {
-  "last_updated": "2026/12/15 03:07",
+  "last_updated": "2026/12/15 05:03",
   "items": [
     {
-      "headline_zh": "美國大富豪偷溜！資金大撤退不陪川普玩？",
-      "impact_zh": "富豪大戶獲利了結轉向防禦資產，引發美股流動性與高檔估值修正疑慮。",
+      "headline_zh": "傳川普擬推代表作關稅 外媒關注貿易戰升級",
+      "impact_zh": "富比士報導指出，市場關注長期關稅若確立，恐加劇供應鏈重組成本並推升通膨風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "原物料",
+        "航運/物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 14:44:13 GMT"
+    },
+    {
+      "headline_zh": "美富豪傳悄然減碼股市 資金動向引發市場關注",
+      "impact_zh": "雅虎財經報導超富階層轉移資金，反映部分資金對高估值與政策不確定性的防禦心態。",
       "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
-        "避險資產",
-        "美債"
+        "美債",
+        "避險資產"
       ],
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
       "pubDate": "Mon, 14 Dec 2026 13:15:00 GMT"
     },
     {
-      "headline_zh": "賭川普關稅會轉彎！美鋁採購成本急墜",
-      "impact_zh": "市場押注關稅政策可能放水或髮夾彎，緩解原物料通膨壓力並牽動期貨走勢。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "原物料/金屬",
-        "工業製造",
-        "通膨概念"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 02:36:00 GMT"
-    },
-    {
-      "headline_zh": "社群炒成核融合！川普媒體併購案過關",
-      "impact_zh": "迷因股借殼跨界新能源題材，雖充滿話題性但實質商用進程仍具高度不確定性。",
+      "headline_zh": "川普媒體股東准併核融合 跨界題材熱議",
+      "impact_zh": "紐約時報指出，DJT跨界核融合引發市場對迷因股轉型效益與估值合理性的廣泛檢視。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "迷因股/DJT",
-        "綠能/核能",
-        "小型科技股"
+        "川普概念股",
+        "清潔能源"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
       "pubDate": "Mon, 14 Dec 2026 17:35:33 GMT"
     },
     {
-      "headline_zh": "關稅退款爆官司！沃爾瑪恐吐出29億美元",
-      "impact_zh": "零售巨頭面臨鉅額關稅退稅法律糾紛，若敗訴將直接衝擊獲利率與進口供應鏈。",
+      "headline_zh": "泰晤士報指川普家族加密版圖受挫 估值劇降",
+      "impact_zh": "報導稱其家族加密資產嚴重縮水，促使市場重新評估政治名人概念代幣之高波動風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "零售消費",
-        "關稅概念股",
-        "美股大盤"
+        "比特幣",
+        "區塊鏈概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjZndjhzRzRBdzRJcHVNcDl0NjltcGZlaEgzMlc4YjUxd0JuamEyNVY1dGdGblltMlhBeDBYRXpHNS1UeW55TEh4VkpSTGZzMU5Mdm9vdENGMkNnMmVva0JrX2x0cUxySDBFZ29pbmZROS1DcjR3TExKN1N3a0ZsMUtOMlZabmozNWVSVjF5UTFDc1RQX0NjeEFzbTRaUGF5dnZRZDVRcnl6ZnpzbUJ2YnpNX1hBVHAwdDExVTJzdTE?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 15:34:29 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 19:35:09 GMT"
     },
     {
-      "headline_zh": "又喊快成了！川普稱美印貿易協議超接近",
-      "impact_zh": "若美印敲定貿易框架將重塑供應鏈版圖，但在文本簽署前市場多視為談判喊話。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "AI巨頭創辦人傳承諾注資 科技政經聯動受矚",
+      "impact_zh": "外媒報導Anthropic高層巨額資金動向，引發市場對後續AI監管與政策傾斜的推測。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "新興市場/印度",
-        "全球供應鏈",
-        "航運/貿易"
+        "AI/人工智慧",
+        "科技股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odGFxLUkxbWxLR0V2cjRnN2NpTG1JajNqM3E4S2ZQNVNPcXhyOU9wdzVIV3MtMzNCQnZRN0RQQnVUeHhLZGtCRVdlTmVfSmFwZDBjd3pkMWFNeEQ3aW04UDVUb1Q1OEtYd25SbE9nc0dlLWhvdVIxOVlyUjVWZ9IBgwFBVV95cUxPNnI4b2I2SWpBQUJLRVg0RnRsR2M4MWl3RWdja1Z3TEtNQkVTcVlwdzducXZMRDFZakl2MVJnalNfZ2tmUlp6QmxkMEJxMDhDYWpkWVlMeFA1VUprV1Q1dDZYV1FRQThxSkhnb25wblhuUnpqREw4cjRNNzBadDM4RU1idw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 06:27:40 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXhWQUQ2ZFRiUFA4YkZwS3N1TzVMOEstc1poN0NmbFBFVHlSYjNRaTZhQ3VjNnBWVUdJSGRkRFZHQU1vUEVDbHN1aUZSbE5ZWkpoYXk1dGN4Q19YaHFmaEhDdWlsS3gwZ3BaZFNNNEtIQS0xRG5aenA4LS1JMVRILTJWVko5cERxY1E?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 17:30:21 GMT"
     },
     {
-      "headline_zh": "關稅變招牌遺產？外媒質疑恐成通膨元兇",
-      "impact_zh": "關稅措施若走向長期化，將使跨國貿易成本結構性墊高，加劇通膨與降息受阻疑慮。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "押注川普關稅轉向 美國鋁採購成本顯著滑落",
+      "impact_zh": "採礦週刊指出，市場預期關稅政策或有轉圜，使原料成本走跌，有助緩解製造業壓力。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "關稅概念股",
-        "跨國貿易",
-        "美債"
+        "基本金屬",
+        "工業製造",
+        "關稅概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:44:13 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:36:00 GMT"
     }
   ]
 }

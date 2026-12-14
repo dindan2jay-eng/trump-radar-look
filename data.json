@@ -1,77 +1,77 @@
 {
-  "last_updated": "2026/12/14 08:56",
+  "last_updated": "2026/12/14 12:35",
   "items": [
     {
-      "headline_zh": "比特幣崩跌引爆追繳！川普媒體驚傳2500萬美元追繳令",
-      "impact_zh": "外媒報導川普媒體面臨保證金追繳，凸顯企業重押加密貨幣帶來的流動性風險與股價波動。",
+      "headline_zh": "賭川普關稅急轉彎？美鋁價重挫",
+      "impact_zh": "礦業週刊指出，市場押注關稅政策可能轉向，促使美國鋁採購成本顯著下滑。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "原物料",
+        "金屬",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 02:36:00 GMT"
+    },
+    {
+      "headline_zh": "幣圈失利後川普家族轉向新戰場",
+      "impact_zh": "華爾街日報報導，川普家族因應幣圈與政治逆風轉向新市場，引發資金布局關注。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "比特幣",
+        "新興市場",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 18:00:58 GMT"
+    },
+    {
+      "headline_zh": "川普赴G20峰會力求挽回話語權",
+      "impact_zh": "路透社分析，川普尋求在G20突破外交與經濟僵局，多邊貿易協定進展牽動全球股市。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "總體經濟",
+        "國際貿易",
+        "美股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 01:55:15 GMT"
+    },
+    {
+      "headline_zh": "豪宅換協議？美越簽訂貿易新約",
+      "impact_zh": "雅虎財經報導，川普與越南簽署貿易協議，對東南亞供應鏈及關稅風險帶來緩和效益。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "供應鏈轉移",
+        "東南亞概念股",
+        "國際貿易"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakVoeDFqSWZlRDY3OVg0alYweFVYYWVPd2Vrb0dwbWkxZzVWdHZheGlLZHRjNlp3MEpvLXhFVXFZTTU1REtwc1d2Y3V6U0JGUVViV29qSTcwNkxQZGFuVWhuZjNZaVZCMkxtNExPRXNaYTZFVjZGU2Zjd0JqUTQwYzVmcVlGTVdLR3JsMm1md1hjanF6VVA1TTVR?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 22:30:00 GMT"
+    },
+    {
+      "headline_zh": "比特幣急跌引爆川普媒體追繳令",
+      "impact_zh": "Mashable報導，受加密幣回檔影響，川普媒體傳遭追繳2500萬美元保證金，流動性承壓。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "社群媒體概念股",
+        "川普概念股",
         "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
       "pubDate": "Sun, 13 Dec 2026 13:49:56 GMT"
     },
     {
-      "headline_zh": "自家莊園簽越南協定！前腳剛立案9億美元川普大樓",
-      "impact_zh": "美越敲定經貿合作有望穩固供應鏈移轉效益，但政商利益重疊引發法規與政策延續性討論。",
+      "headline_zh": "美勞工部開綠燈：退休金可買加密幣",
+      "impact_zh": "NPR指出新規擬開放退休基金投資加密貨幣與私募股權，長線可能迎來機構巨額活水。",
       "sentiment": "偏多題材",
       "sectors": [
-        "越南供應鏈",
-        "關稅概念股",
-        "東南亞製造"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakVoeDFqSWZlRDY3OVg0alYweFVYYWVPd2Vrb0dwbWkxZzVWdHZheGlLZHRjNlp3MEpvLXhFVXFZTTU1REtwc1d2Y3V6U0JGUVViV29qSTcwNkxQZGFuVWhuZjNZaVZCMkxtNExPRXNaYTZFVjZGU2Zjd0JqUTQwYzVmcVlGTVdLR3JsMm1md1hjanF6VVA1TTVR?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 22:30:00 GMT"
-    },
-    {
-      "headline_zh": "歷史規律示警！川普經濟學與AI熱潮2027恐臨震撼",
-      "impact_zh": "機構分析歷史週期示警，指出高通膨與關稅累積效應恐在未來壓抑高估值科技股成長動能。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "AI概念股",
-        "美股大盤",
-        "半導體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 09:04:02 GMT"
-    },
-    {
-      "headline_zh": "幣圈政壇接連碰壁！川普家族傳轉戰新賽道另闢財源",
-      "impact_zh": "外媒指出川普家族事業正調整策略，轉向新興市場，引發資金對相關題材的政策性揣測。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
         "比特幣",
-        "新創科技",
-        "美股題材股"
+        "私募股權",
+        "資產管理"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "headline_zh": "川普關稅大棒逼人！加拿大急簽印度、暗通中國重組供應鏈",
-      "impact_zh": "因應美方關稅威脅，多國加速建立替代經貿聯盟，或將重塑農工原料與全球物流版圖。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "關稅概念股",
-        "原物料/農業",
-        "全球航運"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 01:53:10 GMT"
-    },
-    {
-      "headline_zh": "迷因幣狂想曲：TRUMP幣若追平柴犬市值能翻幾倍？",
-      "impact_zh": "財經媒體評估迷因幣市值天花板，反映散戶對政治概念代幣的投機熱度與極端波動特性。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "比特幣",
-        "迷因幣",
-        "虛擬資產"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGJlTndpWHROTlViUXpDOHZNeTc4dVdtcWF6LWZhVnZGaWRGamhzT1hNTjZtWHJtSzFudVpxNkdmcVRSb1Y3ZWVDQjY2cVpIYmNfVUVIaHlxTm5taFVoelNhbU0yRHRKa09vRVVuZTNKZ2lOeUN1Yms0M0lZZ3lMQllBc1dNcTZsc1NFVEg4WUNTZWZzdk1sN3ZOTnQ0cHkwLTJHMEtYNWN1YlpoM00tOVJYa1hBVXZvQlN4T1ZzSDZ2QjZSNnpkMg?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 22:59:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGdZbkxrendka2RUeDRGb0wzc3F4bThYTC1PVXRsYU9ZYjNtTU5meEFOa1Y5X2ZXR19YSndrNkNoRzVnSzR1cGNwTHZOczFDTDlXZXFqR0cteXQzd0FoT3lXaFBMWFlxWUZvUlZkbGxYS3JKLUVxMUo1c01SVDhuX0ZHT3lzbHg2eWpWc0FOWEhmbV9RYWo3a1pmSUxWZVNmMmFIUlFTSFp6RDF1bVlGclBuWmNxSXVHdjV1RVZjd3BRcGk5?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 12:15:50 GMT"
     }
   ]
 }

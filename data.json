@@ -1,75 +1,71 @@
 {
-  "last_updated": "2026/12/15 07:00",
+  "last_updated": "2026/12/15 08:58",
   "items": [
     {
-      "headline_zh": "美國超級富豪偷跳船！資金悄悄撤離美股",
-      "impact_zh": "頂級大戶資金轉移至防禦或替代資產，恐削弱市場流動性並加劇美股高檔震盪風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美股大盤",
-        "避險資產",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 13:15:00 GMT"
-    },
-    {
-      "headline_zh": "蒸發十億美元！川普家族加密帝國驚傳重挫",
-      "impact_zh": "政治光環概念幣泡沫降溫，引發投機資金快速退潮，加劇加密貨幣市場短期拋售壓力。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 19:35:09 GMT"
-    },
-    {
-      "headline_zh": "社群變綠能？川普媒體股東同意併核融合公司",
-      "impact_zh": "迷因股藉由前瞻綠能題材借殼變身，投機話題性十足，帶動核融合與潔淨能源概念熱度。",
+      "headline_zh": "川普自稱自由市場派！暗示晶片可賣中國？",
+      "impact_zh": "依C-SPAN報導，川普言論可能放寬對中晶片出口限制，牽動全球半導體供應鏈板塊震盪。",
       "sentiment": "偏多題材",
       "sectors": [
-        "核能/核融合",
-        "迷因股",
-        "新能源"
+        "台積電/半導體",
+        "美股科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORktGQjh5dDhDUFZ4VlJvcE4wVTdCdm9BYzRXS1dROElEQXRJUFpoSVZfdmdOWnZnZVp6cEMybkRzVEdOQ3ZxMVZ3cWFhMHdfVGtqMDRHWFdSQ05oTnRoVm1TUEtQUVQ1bnJRUV9tdFlsbnFzbjlGZ0xTcGtlaV9raUktMkVrSDR3S0xWdVJSbjhkZXR3aUtkVTBaUnpJQUg0WmFWczNWY0RaeXRYNnVqNEVSSTc0eHNpMVFKUzhQWWRGbDcyRHB4NllXY29na29haklMMmx3TnFOYndT?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 22:50:22 GMT"
+    },
+    {
+      "headline_zh": "美印簽署五千億美元協議，外包代工迎轉單",
+      "impact_zh": "路透社指出川普簽署美印巨額協議，預期加速供應鏈移轉並重構美亞貿易金流。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "印度概念股",
+        "全球供應鏈"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 23:27:21 GMT"
+    },
+    {
+      "headline_zh": "川普媒體併核融合，社群平台跨界玩綠能",
+      "impact_zh": "紐約時報報導川普媒體股東通過合併案，迷因股題材轉向清潔能源，引發投機資金關注。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "核能/綠能",
+        "美股迷因股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
       "pubDate": "Mon, 14 Dec 2026 22:29:21 GMT"
     },
     {
-      "headline_zh": "AI巨頭輸誠？Anthropic創辦人砸24億",
-      "impact_zh": "AI指標企業向政治勢力靠攏，市場密切關注未來白宮對人工智慧監管政策的鬆緊動向。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "人工智慧",
-        "大型科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXhWQUQ2ZFRiUFA4YkZwS3N1TzVMOEstc1poN0NmbFBFVHlSYjNRaTZhQ3VjNnBWVUdJSGRkRFZHQU1vUEVDbHN1aUZSbE5ZWkpoYXk1dGN4Q19YaHFmaEhDdWlsS3gwZ3BaZFNNNEtIQS0xRG5aenA4LS1JMVRILTJWVko5cERxY1E?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 17:30:21 GMT"
-    },
-    {
-      "headline_zh": "川習會前農民急了！大豆業求免關稅重創",
-      "impact_zh": "美中談判前夕農業團體施壓減稅，凸顯關稅反噬本土出口，談判結果將牽動大宗商品行情。",
+      "headline_zh": "川普次子虛擬幣蒸發10億美元，家族項目受挫",
+      "impact_zh": "雅虎財經報導艾瑞克·川普加密投資重創八成身家，打擊市場對川普家族相關幣圈項目的信心。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "大宗農產品",
-        "航運物流",
-        "關稅概念股"
+        "比特幣",
+        "加密貨幣概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYzdGTmduQ1hlZ29yVFRPMDlCX296c2FyTW9XVnNIaHpwQjVrNkRpMVhVQjNmWExmTnA0d3ppWHNBWEhWYzE0T3h2b3RESy1ZTGlDS2xvaDB2M19vOVhfR2ZoQ3YtUmREMkxRZDlfc05qamxLQy1tQ2w0eUhPZVpkcTV2TWpmRXlvY01FVmRTSDJLd1JKR2xYTFdoeWRHUEhKUUJxTTAxdXo?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 21:45:47 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRXWkVKNEstNlRvU09taXVSVFhqWEVKTTNlRU1Gd3RZbzZUZmJaUkt0Y1E1RU9zRnhZUVN3XzdGQktKMVI1TlF6YXpBZEw0Y25LTEtlNEs4dU1LQkE1ZlpjSGlVeTNWQ0dEcWl4bVFMN19Ca3AteHVUSWFGLXBnd0xCbnBOLUVyRXVaQVhEdGNwN1VYM3c?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 21:37:16 GMT"
     },
     {
-      "headline_zh": "終極關稅成定局？川普打造長期貿易壁壘",
-      "impact_zh": "若將關稅制度化為永久政策，全球供應鏈成本將持續拉高，增加長期通膨與貿易摩擦變數。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "習近平盧拉聯手反關稅，G20貿易戰火升溫",
+      "impact_zh": "NewsCord彙整指出中巴兩國在G20強烈反對美方關稅，新興市場與全球貿易緊張恐加劇。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "全球供應鏈",
-        "台積電/半導體"
+        "航運/原物料"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:44:13 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZktZcFV4V2lnS0N1dGNab0ppUDNZNWg4RnpNZmR4X1JoYkpkRXNmcEVyTHY0dG1SRzI4V0NtS0JHcjBhR3gyd0QxS3pleXdGWXVJeGU0OGFzcmZjcno3eGxrVGpRVVlNcm5iQXl3aVljWTdtZ1RqeEZmdUJpTXNQUS02eUY0SlhjVGpSbHBsR0VOVjNOdWZrZ25PbW8yVEhQa0pUREtlSlpPbWpraFZaaldISnJLaFY0dEJ2SlBoMElVbC1HZXB4dWh3?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 23:26:07 GMT"
+    },
+    {
+      "headline_zh": "川普自詡經濟奇蹟，歸功減稅關稅大砍法規",
+      "impact_zh": "據NBC 6報導，川普強調製造業回流免關稅策略，市場關注減稅延續性與通膨再起風險。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股大盤",
+        "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWdpODVOTHlRVlVVejd1SDJ0MG4yRzdWLW8tV25GZGFHbjJYUlRNOWlWOTd2bzVjY2dkNVdHM1JHWEE0MzRMLWktb0lwOHRzNHR0ZW1xMGFuNHhrN05LNy0xUU51MGVMb0RSR21YVjlRdHB4QVdWSnJ0V0JQYzRJSmNDZ3VsX0dycnB4NEpoSW9OYXhYdnRKOEV6SDRUWVpiby1MZVRQVjJ5UkM1OTk2NEd2eTdRUjBVdDF0SmRMaXhnaHd6WFJ4WlNrbVFFU3JwZVlLMFQtWVlhVEtFUV9lWQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 22:23:55 GMT"
     }
   ]
 }

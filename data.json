@@ -1,71 +1,77 @@
 {
-  "last_updated": "2026/12/15 08:58",
+  "last_updated": "2026/12/15 12:22",
   "items": [
     {
-      "headline_zh": "川普自稱自由市場派！暗示晶片可賣中國？",
-      "impact_zh": "依C-SPAN報導，川普言論可能放寬對中晶片出口限制，牽動全球半導體供應鏈板塊震盪。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "台積電/半導體",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORktGQjh5dDhDUFZ4VlJvcE4wVTdCdm9BYzRXS1dROElEQXRJUFpoSVZfdmdOWnZnZVp6cEMybkRzVEdOQ3ZxMVZ3cWFhMHdfVGtqMDRHWFdSQ05oTnRoVm1TUEtQUVQ1bnJRUV9tdFlsbnFzbjlGZ0xTcGtlaV9raUktMkVrSDR3S0xWdVJSbjhkZXR3aUtkVTBaUnpJQUg0WmFWczNWY0RaeXRYNnVqNEVSSTc0eHNpMVFKUzhQWWRGbDcyRHB4NllXY29na29haklMMmx3TnFOYndT?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 22:50:22 GMT"
-    },
-    {
-      "headline_zh": "美印簽署五千億美元協議，外包代工迎轉單",
-      "impact_zh": "路透社指出川普簽署美印巨額協議，預期加速供應鏈移轉並重構美亞貿易金流。",
+      "headline_zh": "簽美印大單喊五千億！聯印抗中紅利來了？",
+      "impact_zh": "美印深化經貿合作，供應鏈移轉加速，有望提振印度基建與特定出口產業動能。",
       "sentiment": "偏多題材",
       "sectors": [
         "印度概念股",
-        "全球供應鏈"
+        "跨國供應鏈",
+        "航運/貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 23:27:21 GMT"
+      "pubDate": "Tue, 15 Dec 2026 04:13:02 GMT"
     },
     {
-      "headline_zh": "川普媒體併核融合，社群平台跨界玩綠能",
-      "impact_zh": "紐約時報報導川普媒體股東通過合併案，迷因股題材轉向清潔能源，引發投機資金關注。",
-      "sentiment": "偏多題材",
+      "headline_zh": "社群變核融合！川普媒體股東無腦借殼買單",
+      "impact_zh": "迷因股DJT跨界核融合引發炒作，商業化進程不明，投機資金短期波動恐劇烈放大。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "核能/綠能",
+        "DJT概念股",
         "美股迷因股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
       "pubDate": "Mon, 14 Dec 2026 22:29:21 GMT"
     },
     {
-      "headline_zh": "川普次子虛擬幣蒸發10億美元，家族項目受挫",
-      "impact_zh": "雅虎財經報導艾瑞克·川普加密投資重創八成身家，打擊市場對川普家族相關幣圈項目的信心。",
+      "headline_zh": "割韭菜割到自己？艾瑞克川普加密幣蒸發300億",
+      "impact_zh": "川普家族加密項目暴跌引發信心危機，凸顯相關迷因幣流動性枯竭與治理風險。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "加密貨幣概念股"
+        "加密貨幣概念股",
+        "Web3投機板塊"
       ],
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRXWkVKNEstNlRvU09taXVSVFhqWEVKTTNlRU1Gd3RZbzZUZmJaUkt0Y1E1RU9zRnhZUVN3XzdGQktKMVI1TlF6YXpBZEw0Y25LTEtlNEs4dU1LQkE1ZlpjSGlVeTNWQ0dEcWl4bVFMN19Ca3AteHVUSWFGLXBnd0xCbnBOLUVyRXVaQVhEdGNwN1VYM3c?oc=5",
       "pubDate": "Mon, 14 Dec 2026 21:37:16 GMT"
     },
     {
-      "headline_zh": "習近平盧拉聯手反關稅，G20貿易戰火升溫",
-      "impact_zh": "NewsCord彙整指出中巴兩國在G20強烈反對美方關稅，新興市場與全球貿易緊張恐加劇。",
+      "headline_zh": "關稅當傳家寶？外媒曝川普全面壁壘即將定案",
+      "impact_zh": "全球關稅若永久化將推升通膨並打亂跨國供應鏈，製造業利潤與出口貿易承壓。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "航運/原物料"
+        "出口製造業",
+        "航運類股",
+        "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 14:44:13 GMT"
+    },
+    {
+      "headline_zh": "習近平聯手魯拉G20硬碰硬！全球貿易大亂鬥",
+      "impact_zh": "金磚要角聯手抵制單邊關稅，地緣經貿對抗升高，新興市場匯率與貿易成本添變數。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "新興市場基金",
+        "原物料/大宗商品",
+        "中概股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZktZcFV4V2lnS0N1dGNab0ppUDNZNWg4RnpNZmR4X1JoYkpkRXNmcEVyTHY0dG1SRzI4V0NtS0JHcjBhR3gyd0QxS3pleXdGWXVJeGU0OGFzcmZjcno3eGxrVGpRVVlNcm5iQXl3aVljWTdtZ1RqeEZmdUJpTXNQUS02eUY0SlhjVGpSbHBsR0VOVjNOdWZrZ25PbW8yVEhQa0pUREtlSlpPbWpraFZaaldISnJLaFY0dEJ2SlBoMElVbC1HZXB4dWh3?oc=5",
       "pubDate": "Mon, 14 Dec 2026 23:26:07 GMT"
     },
     {
-      "headline_zh": "川普自詡經濟奇蹟，歸功減稅關稅大砍法規",
-      "impact_zh": "據NBC 6報導，川普強調製造業回流免關稅策略，市場關注減稅延續性與通膨再起風險。",
+      "headline_zh": "全球領袖不忍了！G20集體圍剿川普鬆綁與關稅",
+      "impact_zh": "多國抗拒美國鬆綁金融環境與關稅策略，跨國政策分歧擴大，恐推升全球政策不確定性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
-        "美債"
+        "全球金融股",
+        "外匯市場",
+        "跨國權值股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWdpODVOTHlRVlVVejd1SDJ0MG4yRzdWLW8tV25GZGFHbjJYUlRNOWlWOTd2bzVjY2dkNVdHM1JHWEE0MzRMLWktb0lwOHRzNHR0ZW1xMGFuNHhrN05LNy0xUU51MGVMb0RSR21YVjlRdHB4QVdWSnJ0V0JQYzRJSmNDZ3VsX0dycnB4NEpoSW9OYXhYdnRKOEV6SDRUWVpiby1MZVRQVjJ5UkM1OTk2NEd2eTdRUjBVdDF0SmRMaXhnaHd6WFJ4WlNrbVFFU3JwZVlLMFQtWVlhVEtFUV9lWQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 22:23:55 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDFsZXdKX1ROYVFqTW5mTjVCNjdwZC1waC1fek1YY3c2c2ZCblVNM2s3TGR1OGxYUGcta2EtR01KZGtQeXZaYndTa2hoSVNyeHFGMzBzc2x0TFd5clc0OHNjRXVUOW1lVk10LU1ZdlphQWVOMjY0TE5wTjZid3N0d2dhY3Y?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 23:42:05 GMT"
     }
   ]
 }

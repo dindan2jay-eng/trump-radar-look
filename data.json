@@ -1,76 +1,73 @@
 {
-  "last_updated": "2026/12/15 14:28",
+  "last_updated": "2026/12/15 22:40",
   "items": [
     {
-      "headline_zh": "美印簽署貿易協議，目標2030年雙邊衝五千億",
-      "impact_zh": "美印擴大經貿往來，有助供應鏈多元化及印太投資布局，帶動跨國製造與貿易市場預期。",
+      "headline_zh": "美中休戰倒數！川普習近平G20過招",
+      "impact_zh": "貿易戰停火協議將屆，雙方談判牽動關稅與全球供應鏈走向，引發市場觀望。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "關稅概念股",
+        "美股大盤",
+        "航運與供應鏈"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:49:54 GMT"
+    },
+    {
+      "headline_zh": "印度狂吞5000億美貨！美印貿易大突破",
+      "impact_zh": "巨額採購承諾若落實，將實質提振美國商品出口，帶動能源與軍工供應鏈。",
       "sentiment": "偏多題材",
       "sectors": [
-        "新興市場",
-        "跨國製造",
-        "航運/物流"
+        "美國製造/出口",
+        "軍工概念股",
+        "能源產業"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 04:25:22 GMT"
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEZTM3o2ZVpzLXNMOTVLZHJLZDl0RGk1UGVBUmlEWFR2Q2E3N3NUWGpnR2RncEgyc1dhYXcwX2JsZjlhQTFyWGlnNE1rSy02RGJmQzJ1X2ljbTRBeXdPdFFZNDM5UGlNWXNWN2hRX2E1V2NDamZwel91REdCZFVCa21hTHc1Z21nSm81TUJYMWp6WEJBZG1qbjRVUWgtVzdfRDB1dG5ROW5xNUlCMHBZQ3cwNUd5QdIBuwFBVV95cUxOa2pkdEZqQ0JUdHVyWEgyUWJ1QWFGdE51Y2tKUTRseHFORVM4N2FrZG1xN2E5Y2JUZzk5dEtaUi1MeE9oMjZrMW5GU2VtQWhlZ2Z6SWNZWXp5Y2NBeUFyS3E3WU1fV3VTaTlmOUhTYkt1SVhlTlVoQ1B5VEJrZlVQcUF5RWpVLXdUOGQ0QzhWM3c1VzMzdmhnZEtnOHlDZEFiTlJCUWRqa0ZQNlhDYkNrVW9aMllEcnJaTkxz?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 11:29:10 GMT"
     },
     {
-      "headline_zh": "川普自稱自由市場派，對向中國賣晶片態度鬆動",
-      "impact_zh": "若美方對中晶片出口管制出現彈性，將牽動全球半導體供應鏈營收結構與地緣政治風險評估。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "科技股",
-        "美中概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORktGQjh5dDhDUFZ4VlJvcE4wVTdCdm9BYzRXS1dROElEQXRJUFpoSVZfdmdOWnZnZVp6cEMybkRzVEdOQ3ZxMVZ3cWFhMHdfVGtqMDRHWFdSQ05oTnRoVm1TUEtQUVQ1bnJRUV9tdFlsbnFzbjlGZ0xTcGtlaV9raUktMkVrSDR3S0xWdVJSbjhkZXR3aUtkVTBaUnpJQUg0WmFWczNWY0RaeXRYNnVqNEVSSTc0eHNpMVFKUzhQWWRGbDcyRHB4NllXY29na29haklMMmx3TnFOYndT?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 22:50:22 GMT"
-    },
-    {
-      "headline_zh": "川普媒體股東放行，逆勢併購缺錢核融合新創",
-      "impact_zh": "社群媒體巨頭跨界潔淨能源，核融合題材受市場關注，但高資本支出使財務體質面臨檢驗。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "綠能/核能",
-        "迷因股",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2JfN04xZjlJQ1hDZHVhVVNoZnhBc01ZcDF4Ukg0OUdadXhvMTVzMU5ZWGZsOVRsUk1pT3YzQzJvTERINDhrZzVGdy1ISWwyMDh3TnBIMVNJX0F5bTRHUVE0bm1iZ3h6Q1pVWkdTZzRQbFRfZnBRVXIxZWo3Y0tHWU1FbHd6OTJraGFHYk15WVfSAZYBQVVfeXFMUGdTVkxEYXFITGpYb3JnWGRLUWN0TWEwTnFVRGRkamg1Sl9QTVFjajFhekVvY2JoSWtOTGNlOXpaMy1PV1NFYkRHdFJuTmpldGRqMDJaUm5abi1nVGhxcy1INy0ycmZZSDdMSU1uOEVneThHVS1EenN6QmdKNXBZaWl2WEVlSGFqR0pRWG1vUUlFSGJMZHFB?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 23:06:22 GMT"
-    },
-    {
-      "headline_zh": "加密幣帝國崩盤，艾瑞克川普身家蒸發十億美元",
-      "impact_zh": "指標家族虛擬資產巨額縮水，打擊市場對名流發行代幣與高風險加密項目的流動性與信心。",
+      "headline_zh": "二公子炒幣慘賠300億！身家蒸發八成",
+      "impact_zh": "家族幣圈項目重挫打擊相關概念幣流動性與信心，市場投機情緒顯著降溫。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "比特幣/加密貨幣",
+        "迷因幣概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRXWkVKNEstNlRvU09taXVSVFhqWEVKTTNlRU1Gd3RZbzZUZmJaUkt0Y1E1RU9zRnhZUVN3XzdGQktKMVI1TlF6YXpBZEw0Y25LTEtlNEs4dU1LQkE1ZlpjSGlVeTNWQ0dEcWl4bVFMN19Ca3AteHVUSWFGLXBnd0xCbnBOLUVyRXVaQVhEdGNwN1VYM3c?oc=5",
       "pubDate": "Mon, 14 Dec 2026 21:37:16 GMT"
     },
     {
-      "headline_zh": "外媒關注川普關稅新政，保護主義政策恐固化",
-      "impact_zh": "關稅政策若長期常態化，恐推升通膨壓力與供應鏈轉移成本，牽動全球貿易走勢及美債殖利率。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "美債",
-        "原物料"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:44:13 GMT"
-    },
-    {
-      "headline_zh": "美於G20簽署越印貿易協議，重構印太供應鏈",
-      "impact_zh": "美國加速結盟東南亞與南亞市場，促使製造業加速脫鉤轉移，直接影響傳產與電子代工重鎮布局。",
+      "headline_zh": "社群玩到核融合？川普媒體奇葩併購過關",
+      "impact_zh": "非本業大幅跨界引發投機炒作，潔淨能源概念短線吸引散戶資金進駐。",
       "sentiment": "偏多題材",
       "sectors": [
-        "東協概念股",
-        "代工製造",
-        "航運/物流"
+        "核能/潔淨能源",
+        "DJT概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNUEdXaTJ4bWxuVlBFckVzanFucEgxdlRuQTZSMmhWUVg4RTF5QWFvQ1VKNGNnM09GcTBITlBodkpFSHh3ZDFTazhkdG8yVy1NRVRfVlExdXdiODQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 04:05:57 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 17:35:33 GMT"
+    },
+    {
+      "headline_zh": "先封殺再偷買？川普網安大將涉AI利益衝突",
+      "impact_zh": "監管高層遭質疑利益衝突，恐為大型AI模型監管政策與政府訂單增添變數。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "AI/人工智慧",
+        "國防科技"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 11:00:01 GMT"
+    },
+    {
+      "headline_zh": "川普才剛吹噓關稅，新加坡急拉東協固樁",
+      "impact_zh": "面對美方單邊關稅喊話，東南亞加速區域貿易整合，供應鏈重組壓力加劇。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "東南亞供應鏈",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2tHWlBNWnBtbDZUUW9yVFJPY3h2NU1XejFoZVJjaEhaTHlRcjR3WnRnZ215bXdKMHlOM01PczVNUUthLXJLdjVMNl9mQko2cHFkaUZtY09EN0ZnSFhjZlF6cktGcVVYcDNabmlQeFlXeHExaDJRb1RYWjA0VFd2YTN2N3R2Z1pyLVdVNUVUb1J2YXgyT19QVXpaMmZRajJqT0J4LUFScUw0SjFOdDBHQVZtcHQ5TFlVdXkwWmFSSXdHd9IBwgFBVV95cUxQVE11aV92N0FBVUNkVVN1Wmx5MkpaRWlILTk5Nm15Z3RkaTBmNlo1VS1Kdk5lRmV6TnZvYUR4N2d1LUlaZklWNmwtNGlieVhuMzV6anZlS1BOczZTNXY1LW9aZGp5RVAyQjFNdHh5YUx2M080UDJhV214VUMtV1UzZnNZc3pwM29rNDJyN1Zra0F6RHp0dzdXWHYydFhGbm9ibUxIVFBQV3lNYUl1TmpmUXFCVGZoVFNmMGJaaTlDMGJuZw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 09:30:10 GMT"
     }
   ]
 }

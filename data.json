@@ -1,73 +1,73 @@
 {
-  "last_updated": "2026/12/15 22:40",
+  "last_updated": "2026/12/16 09:52",
   "items": [
     {
-      "headline_zh": "美中休戰倒數！川普習近平G20過招",
-      "impact_zh": "貿易戰停火協議將屆，雙方談判牽動關稅與全球供應鏈走向，引發市場觀望。",
+      "headline_zh": "美政府退還千億關稅 企業現金流迎甘霖",
+      "impact_zh": "ABC指出美府發放千億退稅，緩解進口商成本壓力，有助提升企業短線流動性。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "進出口貿易",
+        "零售業",
+        "美股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 11:55:42 GMT"
+    },
+    {
+      "headline_zh": "美印越關稅談判落幕 供應鏈重組添定心丸",
+      "impact_zh": "據外媒報導，美印越敲定關稅協議，降低跨國製造與外移關稅不確定性風險。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "跨國製造",
+        "電子代工",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdG9yM09iMXM1Y0hieUhJZDBUdmpEM3V2ajBJcnZFLTJGTHUydXhnNkFaMEFxLVVCU21UNTRLS294UXJaV29yQVlhR2U2NEpieEQ2ZUh2dXJ1Z1E1czMwcTZaMU8xR1BFa01yRUE4OWNsZENXSWZaVW5HbHNIenRSa3NQRXNTc0Y2SzZjc1BkM3BzcUhWWWJQcmNiX19KMUtZ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 15:35:55 GMT"
+    },
+    {
+      "headline_zh": "網路主管涉內線疑雲 AI監管掀利益衝突",
+      "impact_zh": "CNBC披露官員涉利益衝突，市場關注是否影響後續AI產業管制與國防標案。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "關稅概念股",
-        "美股大盤",
-        "航運與供應鏈"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:49:54 GMT"
-    },
-    {
-      "headline_zh": "印度狂吞5000億美貨！美印貿易大突破",
-      "impact_zh": "巨額採購承諾若落實，將實質提振美國商品出口，帶動能源與軍工供應鏈。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "美國製造/出口",
-        "軍工概念股",
-        "能源產業"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEZTM3o2ZVpzLXNMOTVLZHJLZDl0RGk1UGVBUmlEWFR2Q2E3N3NUWGpnR2RncEgyc1dhYXcwX2JsZjlhQTFyWGlnNE1rSy02RGJmQzJ1X2ljbTRBeXdPdFFZNDM5UGlNWXNWN2hRX2E1V2NDamZwel91REdCZFVCa21hTHc1Z21nSm81TUJYMWp6WEJBZG1qbjRVUWgtVzdfRDB1dG5ROW5xNUlCMHBZQ3cwNUd5QdIBuwFBVV95cUxOa2pkdEZqQ0JUdHVyWEgyUWJ1QWFGdE51Y2tKUTRseHFORVM4N2FrZG1xN2E5Y2JUZzk5dEtaUi1MeE9oMjZrMW5GU2VtQWhlZ2Z6SWNZWXp5Y2NBeUFyS3E3WU1fV3VTaTlmOUhTYkt1SVhlTlVoQ1B5VEJrZlVQcUF5RWpVLXdUOGQ0QzhWM3c1VzMzdmhnZEtnOHlDZEFiTlJCUWRqa0ZQNlhDYkNrVW9aMllEcnJaTkxz?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 11:29:10 GMT"
-    },
-    {
-      "headline_zh": "二公子炒幣慘賠300億！身家蒸發八成",
-      "impact_zh": "家族幣圈項目重挫打擊相關概念幣流動性與信心，市場投機情緒顯著降溫。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣/加密貨幣",
-        "迷因幣概念"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzRXWkVKNEstNlRvU09taXVSVFhqWEVKTTNlRU1Gd3RZbzZUZmJaUkt0Y1E1RU9zRnhZUVN3XzdGQktKMVI1TlF6YXpBZEw0Y25LTEtlNEs4dU1LQkE1ZlpjSGlVeTNWQ0dEcWl4bVFMN19Ca3AteHVUSWFGLXBnd0xCbnBOLUVyRXVaQVhEdGNwN1VYM3c?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 21:37:16 GMT"
-    },
-    {
-      "headline_zh": "社群玩到核融合？川普媒體奇葩併購過關",
-      "impact_zh": "非本業大幅跨界引發投機炒作，潔淨能源概念短線吸引散戶資金進駐。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "核能/潔淨能源",
-        "DJT概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 17:35:33 GMT"
-    },
-    {
-      "headline_zh": "先封殺再偷買？川普網安大將涉AI利益衝突",
-      "impact_zh": "監管高層遭質疑利益衝突，恐為大型AI模型監管政策與政府訂單增添變數。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "AI/人工智慧",
+        "AI人工智慧",
         "國防科技"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
       "pubDate": "Tue, 15 Dec 2026 11:00:01 GMT"
     },
     {
-      "headline_zh": "川普才剛吹噓關稅，新加坡急拉東協固樁",
-      "impact_zh": "面對美方單邊關稅喊話，東南亞加速區域貿易整合，供應鏈重組壓力加劇。",
+      "headline_zh": "G20各國各走各路 國際經貿同盟裂痕擴大",
+      "impact_zh": "路透指出各國領袖與美政策分歧，恐阻礙多邊經貿合作，增添全球經貿摩擦風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "國際貿易",
+        "外匯市場"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 00:05:33 GMT"
+    },
+    {
+      "headline_zh": "美股回檔怪選舉？政治口水難掩估值壓力",
+      "impact_zh": "CBS報導川普將股市下跌歸咎選舉，反映政治博弈升溫，恐干擾短線市場情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "東南亞供應鏈",
-        "關稅概念股"
+        "美股大盤",
+        "恐慌指數VIX"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2tHWlBNWnBtbDZUUW9yVFJPY3h2NU1XejFoZVJjaEhaTHlRcjR3WnRnZ215bXdKMHlOM01PczVNUUthLXJLdjVMNl9mQko2cHFkaUZtY09EN0ZnSFhjZlF6cktGcVVYcDNabmlQeFlXeHExaDJRb1RYWjA0VFd2YTN2N3R2Z1pyLVdVNUVUb1J2YXgyT19QVXpaMmZRajJqT0J4LUFScUw0SjFOdDBHQVZtcHQ5TFlVdXkwWmFSSXdHd9IBwgFBVV95cUxQVE11aV92N0FBVUNkVVN1Wmx5MkpaRWlILTk5Nm15Z3RkaTBmNlo1VS1Kdk5lRmV6TnZvYUR4N2d1LUlaZklWNmwtNGlieVhuMzV6anZlS1BOczZTNXY1LW9aZGp5RVAyQjFNdHh5YUx2M080UDJhV214VUMtV1UzZnNZc3pwM29rNDJyN1Zra0F6RHp0dzdXWHYydFhGbm9ibUxIVFBQV3lNYUl1TmpmUXFCVGZoVFNmMGJaaTlDMGJuZw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 09:30:10 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHY1S2xfck5kaHhCRV9kcFRyV0lzT1R1SUFQb0Rsb2ZTLVBOSVJPQ1h6dFR2aFNpOXRGWl9qV1NrZTFVdTRUbVVKVkp2QTJqay1wSEZWLXphZTk2TDdkdXZPZG92a0JCVFg0bHhnMWV2SlNVVXJOOGRuWTg3WVp0MUJSTHFEZDJDZTdVYnBMR2JHMWMyT0ZjVkRRTVQ2MGxQY2lYQWJMVDZ6dnA2cEI2QlZvLWpucVJqa0x4Ri1iWWN3UVhON2c?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 01:34:00 GMT"
+    },
+    {
+      "headline_zh": "雙州領銜提告預測市場新規 監管陷法律混戰",
+      "impact_zh": "Reason報導多州提告聯邦監管規範，涉及預測市場與金融衍生工具的適法性問題。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "預測市場",
+        "Fintech/加密貨幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTJqQm9RODBkQWx6bTgyTWxpaHUyVXFLZ2s5UnR3WnNSc1I1R2lMeWdOVzVIM2xaNGZuZmVRcUZ5a2Y1ZWhTTjJJWHdPWVpmdEZQUjZfeVgwNEptc2ZVbUtVeHM4MlpVZElVN0pfNTIzejhlSVNYWE9hcU5ybkd0b2RzdWNOWFBhcjE0amJoVWQ1MzlpR25aZWdBWm5iREZESU5DV0ZQMkhZd2pfdGs5ZjdOcEwyV1pGNGk4bEFJV0NOVVFiUmo0a2Nn?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 21:55:23 GMT"
     }
   ]
 }

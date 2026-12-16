@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/17 00:22",
+  "last_updated": "2026/12/17 03:28",
   "items": [
     {
-      "headline_zh": "幣圈退潮！川普家族加密資產蒸發數十億",
-      "impact_zh": "CNBC指出其家族加密資產大幅縮水，市場緊盯政策風向與加密貨幣波動風險。",
+      "headline_zh": "割完韭菜換自己被割？川普家族幣圈財富大縮水",
+      "impact_zh": "川普家族相關虛擬資產估值崩跌，市場對政治人物發行加密幣之投機狂熱與監管疑慮同步降溫。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣/加密貨幣",
-        "區塊鏈概念股"
+        "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "G20川習會談晶片台灣，陸方說法掀波瀾",
-      "impact_zh": "NBC報導中方透露之閉門對話，台海情勢與半導體供應鏈政策引發法人高度關注。",
+      "headline_zh": "傳川普向習近平示好晶片？台股半導體心驚膽跳",
+      "impact_zh": "中方宣稱美方承諾提供晶片並敲打台灣，引發市場對美對台科技政策轉向與地緣風險之擔憂。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
+        "美中科技戰"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 16:42:00 GMT"
+    },
+    {
+      "headline_zh": "川普開金口挺AI！輝達投資人爽收定心丸",
+      "impact_zh": "政策面利多消息推動市場對輝達晶片需求展望，帶動美股AI科技股投資情緒回暖。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "輝達/AI概念股",
+        "美股科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYktYd0VMZndYSzlOdDhNTWZUdTQzQUIzbkF4bEYxdlc2ZVZjclhfVTRvSzJvMVN2MkJ1N1BfV09aSE5HcUxvMm9ybndVdHFNNUhPa05LR19RVG5aM2JwX1ZEMkFrOXEtSmFTY280OGl4SWxITm8tT2hzZmtaRlNLQ01Wc1hZQUd6dDhqVUQ2OU93cWFuUjVudmNxM0F5OFQtcUE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 16:52:00 GMT"
+    },
+    {
+      "headline_zh": "關稅震撼彈消退！美元指數強勢收復失土",
+      "impact_zh": "關稅衝擊逐步被市場定價消化，美元匯價逼近回補先前跌幅，非美貨幣面臨貶值壓力。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "美元指數/外匯",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 17:00:12 GMT"
+    },
+    {
+      "headline_zh": "怕被當談判籌碼！智庫促川普勿凍結對台軍售",
+      "impact_zh": "美保守派智庫警示川習交易恐延宕對台軍售，引發國防軍工與台海地緣避險板塊波動。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "國防軍工",
         "地緣政治概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:00:22 GMT"
+    },
+    {
+      "headline_zh": "川習晚宴晶片羅生門，台海科技戰成談判肉票",
+      "impact_zh": "外媒拆解習川閉門談判內容，市場高度觀望白宮正式澄清，半導體供應鏈重估政策風險。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "半導體供應鏈",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0thTTc3Mk1QZEJVOWpmSE04ZXdRVllSUUhya2lwNTIzbXludlBtMDdxbU9rLTJaX1BWWnJPMDRTbEd6TXQ4Nmw4cE9GVHZPNlc0M0JoY2dKTjNOQ3hFWkgwRGtKMzg4WndRaDhQWlZWNDBialAwUG5KZ3Q4d1I4N2ptN0dKRGhZeXZzZ3FpZDBrQVE?oc=5",
       "pubDate": "Wed, 16 Dec 2026 14:19:19 GMT"
-    },
-    {
-      "headline_zh": "陸稱川普不支持台灣，地緣風險再成焦點",
-      "impact_zh": "外媒引述中方說法引發外交疑慮，市場憂心台海地緣變數牽動科技供應鏈信心。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "軍工概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGlVdlk1N28zQTZMX2lDa3pEN3lfR2k4ZlRLRXc5STNqaWdJd0NrRWhVeFpNdVBXcm9aanNHdGF3WFRBRUFzeTE5UzFRa3VXdFV2Y0t5dmpuS2JtMFVXaGs4bVcwQkFXb3VIZTBHYTdPUXdMdjh6RFNzSkFsWTc1ZDFvWV9iNWtydkhrYTZLMjVmeFdNYmtfWWJkRFlEZDVGRUE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 09:11:45 GMT"
-    },
-    {
-      "headline_zh": "川普晶片放話國會買單？美對中政策現變數",
-      "impact_zh": "南華早報探討美新國會對晶片禁令的態度，政策角力可能影響科技股出口規範。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmtwSHl3M0dOOTNQaFc5SzE2TGhxT0NEd19vZDdrTXRDMktWenF2dnZyMzhILVZhZlIyRmRfV3JGd0dfVmkwdHUtM0VBcnp3Vng0VWc3R0pBWVcwOFVqYjhxTVVadVNoSVhxeERUYWtseldRWHJ2bHdTeW5yUmtDWjlyV05mQ09ZLW9yYk81Y29PTmJMN0tVdjhSQ2Vja1hGa3VIZHFZdjE0V0xjNjZUbF9LWXlUVVlmZkphYVJtb9IBvwFBVV95cUxQLWRtNDlGZU82LU41QjVManZ2aWVGZVM2dV9pREhsTFJpcUk5dzNRZW1wYVpfdEFQV2dRRF9vTmxvdTRGLUpPQS1pN20tUng0cWtNaFhmSk5qcFQwblo4dUhUdTRtZFZHNGFKcU9VZU1PN0Z6WGR0NnVDNFVfUE93WXhvQ3BHcTE4X1JzTU96TktOUzRqNHhVbFJNVWJLZE9VU0I0NGU4ek9hZWF5MzFLU3kwNXdqaTVvY2dob25fRQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 14:00:09 GMT"
-    },
-    {
-      "headline_zh": "關稅退款訴訟連環爆，企業成本變數大增",
-      "impact_zh": "彭博報導進口商對關稅展開法律訴訟，涉及巨額退款爭端，增添供應鏈營運成本變數。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "航運/物流"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9BTHNLSEFCdk9UU0RqLVdrZGZIX2tFaFdnSVk0U3JKU25uTWxyNF9aQy1xaGtZTU9udXdNdmJZaTdZMnFOQWtha1J2UzBGQ1FudW9wamZaazNKbC11Q0dpSmJvVXNKLUFILWlWOVNSUHd4d0szYUw5MHhIWTNob0FFSzdPQ0JxVmxrcnBBQmxZNGNPcmZJc0luTC04Ym9ReG9uWnlOQkt5YXRsMi1CSmYzTWc5cDM1LXZocnYwOWYzdWM3cWdHWA?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:00:10 GMT"
-    },
-    {
-      "headline_zh": "家族帳面虧損40億美元，川普加密操作惹議",
-      "impact_zh": "國際財經時報稱其家族仍藉交易套現獲利，加密資產高波動性與監管問題再受熱議。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣/加密貨幣",
-        "金融科技"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTltbGZSaDBnTjJ5UXhxSFF2T3VoMXNjYS1lbmRTdHFsYU1PUHpsV0JwX1kzR1RzQTRfSVN5elFIUXg2bWY5Zmx4N3lGbVhaS1duN29pTEx1SFZIcnpnT1F6c2RjX3ZmQW5SOTBHTHZ3RXZRTVlVZUdaOURhXzlMMVBQem4?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 14:59:30 GMT"
     }
   ]
 }

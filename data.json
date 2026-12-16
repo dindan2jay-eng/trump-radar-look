@@ -1,76 +1,71 @@
 {
-  "last_updated": "2026/12/16 11:30",
+  "last_updated": "2026/12/16 15:47",
   "items": [
     {
-      "headline_zh": "美政府發千億關稅退稅 企業現金流迎及時雨",
-      "impact_zh": "ABC新聞指出此舉大幅減輕進口商負擔，有助於企業回沖獲利並緩解短期通膨壓力。",
-      "sentiment": "偏多題材",
+      "headline_zh": "北京稱川普允諾晶片並重申對台立場",
+      "impact_zh": "南華早報引述中方稱晶片或放寬，市場關注科技禁令與地緣變化，但美方尚未證實。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "進口貿易",
-        "零售消費",
-        "關稅概念股"
+        "台積電/半導體",
+        "地緣政治概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 11:55:42 GMT"
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1pLc0hwS0tYRnBHd1JzYmNjWUFsSWswX014RC1QV2gxRF8xY2J0MkdwcVBJbVUyUzVVMEI4TWQ2RzZNY09ZMkNTU3dQTW9IQVJRTG1NMFdBTi1jZ2VrenRQMUU2WHZ3Z3NQZU8tbnV0dlRsLU5xaUR3OXE1WHZNTHlOUHFxY0xWVVRwSXZSeHVjY3FXZnVLTXAySy1UbEpuWGFORDRadE85Y0FPRmFBckhB0gGyAUFVX3lxTFB2Nlo3bWZmaUJ6elMyRFhQZDJMWmtSVUhiSElmYVRQclJwYVBtNFU1SzZfZDJqQ05GSldyM3gtNU5zYmhHOUVSUVJsZmxCczFmbmRLMHdnTmNQcWVOOUlMTnRWc2RnOHcya3EtQ0pZSXZVaXZ6TjhtU0RqeFRyTGpiRzZtWFZWSThxQ3hkMUpfQ2NkbDdMR1NlWEJHenU3UWhOTnBwb2hBN1B1VGtFZUtzV3c?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:22:45 GMT"
     },
     {
-      "headline_zh": "美與印越完成關稅談判 供應鏈重組加速推進",
-      "impact_zh": "外媒報導談判完成消除雙邊貿易摩擦，有助東南亞與南亞代工產線維持穩定出貨。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "跨國代工",
-        "航運物流",
-        "東南亞供應鏈"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdG9yM09iMXM1Y0hieUhJZDBUdmpEM3V2ajBJcnZFLTJGTHUydXhnNkFaMEFxLVVCU21UNTRLS294UXJaV29yQVlhR2U2NEpieEQ2ZUh2dXJ1Z1E1czMwcTZaMU8xR1BFa01yRUE4OWNsZENXSWZaVW5HbHNIenRSa3NQRXNTc0Y2SzZjc1BkM3BzcUhWWWJQcmNiX19KMUtZ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 15:35:55 GMT"
-    },
-    {
-      "headline_zh": "頂級富豪悄撤美股轉避險 資金外流引市場疑慮",
-      "impact_zh": "雅虎財經報導高淨值資金轉向替代資產，可能影響股市高估值動能並促使防禦配置。",
+      "headline_zh": "北京宣稱川普不支持台方作為牽動神經",
+      "impact_zh": "外媒引述陸方宣稱川普立場，引發市場對地緣政治折價與外資流向台股的謹慎評估。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
-        "避險資產",
-        "美債"
+        "台股/加權指數",
+        "地緣政治概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 13:15:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGlVdlk1N28zQTZMX2lDa3pEN3lfR2k4ZlRLRXc5STNqaWdJd0NrRWhVeFpNdVBXcm9aanNHdGF3WFRBRUFzeTE5UzFRa3VXdFV2Y0t5dmpuS2JtMFVXaGs4bVcwQkFXb3VIZTBHYTdPUXdMdjh6RFNzSkFsWTc1ZDFvWV9iNWtydkhrYTZLMjVmeFdNYmtfWWJkRFlEZDVGRUE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:56:36 GMT"
     },
     {
-      "headline_zh": "G20各國分道揚鑣 全球貿易壁壘風險升高",
-      "impact_zh": "路透社指各國與川普政策分歧加劇，國際多邊合作減弱將壓抑跨國企業長線投資意願。",
+      "headline_zh": "G20領袖與川普現歧見，貿易摩擦承壓",
+      "impact_zh": "路透報導峰會各國立場分歧，關稅戰風險隱現，牽動全球多邊貿易與跨國供應鏈走勢。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "跨國貿易",
-        "原物料",
-        "新興市場"
+        "關稅概念股",
+        "全球貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 00:05:33 GMT"
+      "pubDate": "Wed, 16 Dec 2026 04:05:26 GMT"
     },
     {
-      "headline_zh": "川普指選情拖累美股 政治口水短期增波動",
-      "impact_zh": "CBS報導川普將跌勢歸咎選情，此類政治言論短期增加市場情緒波動但無基本面依據。",
+      "headline_zh": "美股下跌怪選舉？川普將回檔歸咎開票",
+      "impact_zh": "CBS報導川普指選舉拖累股市，言論反映政治風險升高，市場消化政策不確定性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美股大盤",
-        "政治概念股"
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHY1S2xfck5kaHhCRV9kcFRyV0lzT1R1SUFQb0Rsb2ZTLVBOSVJPQ1h6dFR2aFNpOXRGWl9qV1NrZTFVdTRUbVVKVkp2QTJqay1wSEZWLXphZTk2TDdkdXZPZG92a0JCVFg0bHhnMWV2SlNVVXJOOGRuWTg3WVp0MUJSTHFEZDJDZTdVYnBMR2JHMWMyT0ZjVkRRTVQ2MGxQY2lYQWJMVDZ6dnA2cEI2QlZvLWpucVJqa0x4Ri1iWWN3UVhON2c?oc=5",
       "pubDate": "Wed, 16 Dec 2026 01:34:00 GMT"
     },
     {
-      "headline_zh": "美網安官員涉AI投資利益衝突 監管動向受矚",
-      "impact_zh": "CNBC披露官員持股爭議，恐引起國會對政府採購與人工智慧監管的審查不確定性。",
+      "headline_zh": "川普炫耀美股，盧比歐稱大眾根本無感",
+      "impact_zh": "雅虎財經報導黨內對經濟評價分歧，突顯實體通膨壓力與股市估值脫節之政策隱憂。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "美股大盤",
+        "民生消費"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZmxxWm96YUE4SUtpRDVCMVZ2eURneUVTcHA4YTZnNGRQakotNmc5YnJmNXlHeHNMdTQxRDJfcTg1azRNN2NoMmczbS15NWU0WGh0WHk3LWRoRV9IbUgtZC0xaFhLVHg2Q01iQks0ZlZDbVltUmJ0R3hVMURSVGd2MU0wLUNFU2pkbGpYemtjbVc3Zw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 15:45:07 GMT"
+    },
+    {
+      "headline_zh": "關稅政策波及海外選票，行政成本驟增",
+      "impact_zh": "報導指關稅規定調整引發跨境物流阻礙，凸顯貿易政策變更帶來的衍生物流成本。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "生成式AI",
-        "資安概念股",
-        "國防科技"
+        "物流航運",
+        "關稅概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 11:00:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaU9IdHk3Q0JONlllZ0xRVS1OS2gyVGEyY2FVSGs2b1dTZ0tPMlBmYU96OGJycGVCQ0pxeUl3QUdLbHJqUUlBcl9HaTNyMFNPdE5kVkdSNXZ6UFJUcTFvelRLQjZtcmVNOERkWjFvMUgtazRCZkljSHVObE5ZTl96bjVrYzFoMmZGSmp2TkZPUTc3N2t0bm4tX3d3eVBaMWxvTW52UXFTUnZWWVBNbm5OYVJzUGNmNVNNTV8zZEo3NkJfdw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 22:13:44 GMT"
     }
   ]
 }

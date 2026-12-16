@@ -1,71 +1,73 @@
 {
-  "last_updated": "2026/12/17 03:28",
+  "last_updated": "2026/12/17 04:25",
   "items": [
     {
-      "headline_zh": "割完韭菜換自己被割？川普家族幣圈財富大縮水",
-      "impact_zh": "川普家族相關虛擬資產估值崩跌，市場對政治人物發行加密幣之投機狂熱與監管疑慮同步降溫。",
+      "headline_zh": "習川晚宴中方放話：川普承諾給晶片還狂酸台灣",
+      "impact_zh": "若美中晶片禁令出現鬆綁或地緣政治立場轉變，將重擊台灣半導體供應鏈溢價與戰略地位。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣/加密貨幣",
-        "迷因幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
-    },
-    {
-      "headline_zh": "傳川普向習近平示好晶片？台股半導體心驚膽跳",
-      "impact_zh": "中方宣稱美方承諾提供晶片並敲打台灣，引發市場對美對台科技政策轉向與地緣風險之擔憂。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
         "台積電/半導體",
-        "美中科技戰"
+        "美中關係"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
       "pubDate": "Wed, 16 Dec 2026 16:42:00 GMT"
     },
     {
-      "headline_zh": "川普開金口挺AI！輝達投資人爽收定心丸",
-      "impact_zh": "政策面利多消息推動市場對輝達晶片需求展望，帶動美股AI科技股投資情緒回暖。",
+      "headline_zh": "川普送大禮包！輝達投資人迎來政策級重大利多",
+      "impact_zh": "川普政策風向直接點火AI晶片龍頭，市場預期監管放寬或補貼力道將進一步推升科技股動能。",
       "sentiment": "偏多題材",
       "sectors": [
-        "輝達/AI概念股",
-        "美股科技股"
+        "AI概念股",
+        "輝達/美股",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYktYd0VMZndYSzlOdDhNTWZUdTQzQUIzbkF4bEYxdlc2ZVZjclhfVTRvSzJvMVN2MkJ1N1BfV09aSE5HcUxvMm9ybndVdHFNNUhPa05LR19RVG5aM2JwX1ZEMkFrOXEtSmFTY280OGl4SWxITm8tT2hzZmtaRlNLQ01Wc1hZQUd6dDhqVUQ2OU93cWFuUjVudmNxM0F5OFQtcUE?oc=5",
       "pubDate": "Wed, 16 Dec 2026 16:52:00 GMT"
     },
     {
-      "headline_zh": "關稅震撼彈消退！美元指數強勢收復失土",
-      "impact_zh": "關稅衝擊逐步被市場定價消化，美元匯價逼近回補先前跌幅，非美貨幣面臨貶值壓力。",
-      "sentiment": "偏多題材",
+      "headline_zh": "炒幣賺爛到蒸發百億！川普家族加密財富大縮水",
+      "impact_zh": "川普家族虛擬資產估值劇烈回吐，削弱市場對白宮挺加密幣題材的狂熱信心，引發幣圈獲利了結壓力。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "美元指數/外匯",
-        "關稅概念股"
+        "比特幣",
+        "加密貨幣概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 17:00:12 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "怕被當談判籌碼！智庫促川普勿凍結對台軍售",
-      "impact_zh": "美保守派智庫警示川習交易恐延宕對台軍售，引發國防軍工與台海地緣避險板塊波動。",
+      "headline_zh": "強勢美元滿血回歸！川普關稅失土即將全數扳回",
+      "impact_zh": "美元反彈收復關稅失土，壓迫非美貨幣走勢與新興市場資金動能，美債殖利率同步承壓震盪。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "美元外匯",
+        "關稅概念股",
+        "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:56:52 GMT"
+    },
+    {
+      "headline_zh": "智庫急喊卡！川普別因峰會私交卡死對台軍售",
+      "impact_zh": "美國保守派智庫施壓維持對台軍援，凸顯國防訂單不確定性升高，牽動軍工族群與地緣政治避險情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "國防軍工",
-        "地緣政治概念"
+        "軍工概念股",
+        "美中關係"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
       "pubDate": "Wed, 16 Dec 2026 18:00:22 GMT"
     },
     {
-      "headline_zh": "川習晚宴晶片羅生門，台海科技戰成談判肉票",
-      "impact_zh": "外媒拆解習川閉門談判內容，市場高度觀望白宮正式澄清，半導體供應鏈重估政策風險。",
+      "headline_zh": "中媒單方面炒作：川普不支持台灣領導人作為",
+      "impact_zh": "中國單方面釋放閉門對話訊息測試市場反應，引發台股地緣政治折價疑慮，但白宮尚未正式背書。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "半導體供應鏈",
-        "台積電/半導體"
+        "台股大盤",
+        "美中關係"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0thTTc3Mk1QZEJVOWpmSE04ZXdRVllSUUhya2lwNTIzbXludlBtMDdxbU9rLTJaX1BWWnJPMDRTbEd6TXQ4Nmw4cE9GVHZPNlc0M0JoY2dKTjNOQ3hFWkgwRGtKMzg4WndRaDhQWlZWNDBialAwUG5KZ3Q4d1I4N2ptN0dKRGhZeXZzZ3FpZDBrQVE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 14:19:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGlVdlk1N28zQTZMX2lDa3pEN3lfR2k4ZlRLRXc5STNqaWdJd0NrRWhVeFpNdVBXcm9aanNHdGF3WFRBRUFzeTE5UzFRa3VXdFV2Y0t5dmpuS2JtMFVXaGs4bVcwQkFXb3VIZTBHYTdPUXdMdjh6RFNzSkFsWTc1ZDFvWV9iNWtydkhrYTZLMjVmeFdNYmtfWWJkRFlEZDVGRUE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 09:11:45 GMT"
     }
   ]
 }

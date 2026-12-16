@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/16 20:33",
+  "last_updated": "2026/12/17 00:22",
   "items": [
     {
-      "headline_zh": "川習會密談晶片與台灣 牽動半導體供應鏈神經",
-      "impact_zh": "南華早報指出雙方商討晶片出口，美中角力直接影響台積電與整體半導體產業政策走向。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "美中地緣政治"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXRlRDRRai1JamNrNkdEcDQ0ZVN6VTQ0NXp1ZkZFS2MzYzRrNFYxeWQ5aFBURl9kT1dsTVJtSHM5eTRUVGc4UHhIQUY0VUc2QkxZVWRoVU1USjlMUlFxU2FTVXF2dHBlWWxEREVpbWhYRVJqaFgtSFRJb2E3VUZCc2RmZGNOSGtZWVRIa3FvTVBYaGFaUnVjTFAwaGQ4MllndVIyTWhwLVdDdkpjeEZucGEyWVhUaHQ2SmZVV9IBvAFBVV95cUxPVzA2UDlXOUk0cklKeGY4Z2cyUVh5VDVQQjZMZlhtUDF0M0x2TF95Umc1UlpqOVdlNkJ3bTNwRF9PU2F1LW9tQk5mYUtiOGpwN1NZN1JvZUlyQU0yeDVOeEJaaUowNFd0OE9nZXpHSFNjZk9mb3VKdjYwc1F0V0lsRjE2NVJvU09lV3phcnJuRnpuMW1QbGhBNlVXRVpmbV8xalQ1UDN5RGdSLXB6N0tlUjBmaGNGem01X3F3eQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 05:20:20 GMT"
-    },
-    {
-      "headline_zh": "川普家族幣圈財富蒸發數十億 加密市場震盪加劇",
-      "impact_zh": "CNBC報導川普家族加密資產大幅縮水，加劇幣圈投資人對政治概念代幣波動與流動性的疑慮。",
+      "headline_zh": "幣圈退潮！川普家族加密資產蒸發數十億",
+      "impact_zh": "CNBC指出其家族加密資產大幅縮水，市場緊盯政策風向與加密貨幣波動風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "比特幣/加密貨幣",
+        "區塊鏈概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "G20各國與美分歧擴大 貿易戰升級風險再起",
-      "impact_zh": "路透社稱峰會領袖意見分歧，反映多邊貿易秩序面臨挑戰，恐為全球關稅戰與總體經濟蒙上陰影。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "全球總經"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 10:28:41 GMT"
-    },
-    {
-      "headline_zh": "川普高調炫耀股市紅利 黨內大咖卻批與民生脫節",
-      "impact_zh": "雅虎財經報導政策高層對股市熱度與實體經濟看法不一，市場關注政策重心是否自資本市場轉移。",
+      "headline_zh": "G20川習會談晶片台灣，陸方說法掀波瀾",
+      "impact_zh": "NBC報導中方透露之閉門對話，台海情勢與半導體供應鏈政策引發法人高度關注。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股",
-        "總體經濟"
+        "台積電/半導體",
+        "地緣政治概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZmxxWm96YUE4SUtpRDVCMVZ2eURneUVTcHA4YTZnNGRQakotNmc5YnJmNXlHeHNMdTQxRDJfcTg1azRNN2NoMmczbS15NWU0WGh0WHk3LWRoRV9IbUgtZC0xaFhLVHg2Q01iQks0ZlZDbVltUmJ0R3hVMURSVGd2MU0wLUNFU2pkbGpYemtjbVc3Zw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 15:45:07 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0thTTc3Mk1QZEJVOWpmSE04ZXdRVllSUUhya2lwNTIzbXludlBtMDdxbU9rLTJaX1BWWnJPMDRTbEd6TXQ4Nmw4cE9GVHZPNlc0M0JoY2dKTjNOQ3hFWkgwRGtKMzg4WndRaDhQWlZWNDBialAwUG5KZ3Q4d1I4N2ptN0dKRGhZeXZzZ3FpZDBrQVE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 14:19:19 GMT"
     },
     {
-      "headline_zh": "川普加密銀行案惹議 美監管首長赴參院拆彈",
-      "impact_zh": "CoinGeek報導OCC為核准加密銀行辯護，顯示傳統金融與加密貨幣融合的監管博弈持續升溫。",
-      "sentiment": "偏多題材",
+      "headline_zh": "陸稱川普不支持台灣，地緣風險再成焦點",
+      "impact_zh": "外媒引述中方說法引發外交疑慮，市場憂心台海地緣變數牽動科技供應鏈信心。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "金融股"
+        "台積電/半導體",
+        "軍工概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXh0V1luT0lGUVptdU1sejNnVHloaUNsVXNkRTl2cVA5Tk9fcXBFdG1DMXU2Si13MWdYUjBxeVZSWG8zNWVTRDFfUXE5bnRBVEJKS2RveWNlalpvbGY2N2VqVFhEQ1h5dWlFVVI4Y3BfWjZOYnFKd3JEWEZFckdHX1pncldrd1JlemN0SUQwdw?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 12:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGlVdlk1N28zQTZMX2lDa3pEN3lfR2k4ZlRLRXc5STNqaWdJd0NrRWhVeFpNdVBXcm9aanNHdGF3WFRBRUFzeTE5UzFRa3VXdFV2Y0t5dmpuS2JtMFVXaGs4bVcwQkFXb3VIZTBHYTdPUXdMdjh6RFNzSkFsWTc1ZDFvWV9iNWtydkhrYTZLMjVmeFdNYmtfWWJkRFlEZDVGRUE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 09:11:45 GMT"
     },
     {
-      "headline_zh": "進口商狂掀關稅退稅訴訟 連機器恐龍都捲入官司",
-      "impact_zh": "彭博報導企業紛紛針對關稅政策發起退稅訴訟，凸顯貿易政策不確定性正大幅推高進口商法律成本。",
+      "headline_zh": "川普晶片放話國會買單？美對中政策現變數",
+      "impact_zh": "南華早報探討美新國會對晶片禁令的態度，政策角力可能影響科技股出口規範。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmtwSHl3M0dOOTNQaFc5SzE2TGhxT0NEd19vZDdrTXRDMktWenF2dnZyMzhILVZhZlIyRmRfV3JGd0dfVmkwdHUtM0VBcnp3Vng0VWc3R0pBWVcwOFVqYjhxTVVadVNoSVhxeERUYWtseldRWHJ2bHdTeW5yUmtDWjlyV05mQ09ZLW9yYk81Y29PTmJMN0tVdjhSQ2Vja1hGa3VIZHFZdjE0V0xjNjZUbF9LWXlUVVlmZkphYVJtb9IBvwFBVV95cUxQLWRtNDlGZU82LU41QjVManZ2aWVGZVM2dV9pREhsTFJpcUk5dzNRZW1wYVpfdEFQV2dRRF9vTmxvdTRGLUpPQS1pN20tUng0cWtNaFhmSk5qcFQwblo4dUhUdTRtZFZHNGFKcU9VZU1PN0Z6WGR0NnVDNFVfUE93WXhvQ3BHcTE4X1JzTU96TktOUzRqNHhVbFJNVWJLZE9VU0I0NGU4ek9hZWF5MzFLU3kwNXdqaTVvY2dob25fRQ?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 14:00:09 GMT"
+    },
+    {
+      "headline_zh": "關稅退款訴訟連環爆，企業成本變數大增",
+      "impact_zh": "彭博報導進口商對關稅展開法律訴訟，涉及巨額退款爭端，增添供應鏈營運成本變數。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "製造與零售業"
+        "航運/物流"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9BTHNLSEFCdk9UU0RqLVdrZGZIX2tFaFdnSVk0U3JKU25uTWxyNF9aQy1xaGtZTU9udXdNdmJZaTdZMnFOQWtha1J2UzBGQ1FudW9wamZaazNKbC11Q0dpSmJvVXNKLUFILWlWOVNSUHd4d0szYUw5MHhIWTNob0FFSzdPQ0JxVmxrcnBBQmxZNGNPcmZJc0luTC04Ym9ReG9uWnlOQkt5YXRsMi1CSmYzTWc5cDM1LXZocnYwOWYzdWM3cWdHWA?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:10 GMT"
+    },
+    {
+      "headline_zh": "家族帳面虧損40億美元，川普加密操作惹議",
+      "impact_zh": "國際財經時報稱其家族仍藉交易套現獲利，加密資產高波動性與監管問題再受熱議。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣/加密貨幣",
+        "金融科技"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTltbGZSaDBnTjJ5UXhxSFF2T3VoMXNjYS1lbmRTdHFsYU1PUHpsV0JwX1kzR1RzQTRfSVN5elFIUXg2bWY5Zmx4N3lGbVhaS1duN29pTEx1SFZIcnpnT1F6c2RjX3ZmQW5SOTBHTHZ3RXZRTVlVZUdaOURhXzlMMVBQem4?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 14:59:30 GMT"
     }
   ]
 }

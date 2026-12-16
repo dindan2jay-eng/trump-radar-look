@@ -1,54 +1,46 @@
 {
-  "last_updated": "2026/12/16 15:47",
+  "last_updated": "2026/12/16 16:42",
   "items": [
     {
-      "headline_zh": "北京稱川普允諾晶片並重申對台立場",
-      "impact_zh": "南華早報引述中方稱晶片或放寬，市場關注科技禁令與地緣變化，但美方尚未證實。",
+      "headline_zh": "傳川普私宴允晶片換立場？牽動兩岸神經",
+      "impact_zh": "南華早報引述中方說法，市場高度關注半導體管制鬆動可能性與台海地緣政治風險對供應鏈的衝擊。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "地緣政治概念"
+        "半導體",
+        "地緣政治概念",
+        "美中貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1pLc0hwS0tYRnBHd1JzYmNjWUFsSWswX014RC1QV2gxRF8xY2J0MkdwcVBJbVUyUzVVMEI4TWQ2RzZNY09ZMkNTU3dQTW9IQVJRTG1NMFdBTi1jZ2VrenRQMUU2WHZ3Z3NQZU8tbnV0dlRsLU5xaUR3OXE1WHZNTHlOUHFxY0xWVVRwSXZSeHVjY3FXZnVLTXAySy1UbEpuWGFORDRadE85Y0FPRmFBckhB0gGyAUFVX3lxTFB2Nlo3bWZmaUJ6elMyRFhQZDJMWmtSVUhiSElmYVRQclJwYVBtNFU1SzZfZDJqQ05GSldyM3gtNU5zYmhHOUVSUVJsZmxCczFmbmRLMHdnTmNQcWVOOUlMTnRWc2RnOHcya3EtQ0pZSXZVaXZ6TjhtU0RqeFRyTGpiRzZtWFZWSThxQ3hkMUpfQ2NkbDdMR1NlWEJHenU3UWhOTnBwb2hBN1B1VGtFZUtzV3c?oc=5",
       "pubDate": "Wed, 16 Dec 2026 06:22:45 GMT"
     },
     {
-      "headline_zh": "北京宣稱川普不支持台方作為牽動神經",
-      "impact_zh": "外媒引述陸方宣稱川普立場，引發市場對地緣政治折價與外資流向台股的謹慎評估。",
+      "headline_zh": "中方稱美方表態不挺台，市場緊盯外交變數",
+      "impact_zh": "外媒引述北京當局聲明，若美方對台態度現轉折，恐增加台股與外資持股部位的避險需求。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台股/加權指數",
-        "地緣政治概念"
+        "台股大盤",
+        "半導體",
+        "國防軍工"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcGlVdlk1N28zQTZMX2lDa3pEN3lfR2k4ZlRLRXc5STNqaWdJd0NrRWhVeFpNdVBXcm9aanNHdGF3WFRBRUFzeTE5UzFRa3VXdFV2Y0t5dmpuS2JtMFVXaGs4bVcwQkFXb3VIZTBHYTdPUXdMdjh6RFNzSkFsWTc1ZDFvWV9iNWtydkhrYTZLMjVmeFdNYmtfWWJkRFlEZDVGRUE?oc=5",
       "pubDate": "Wed, 16 Dec 2026 06:56:36 GMT"
     },
     {
-      "headline_zh": "G20領袖與川普現歧見，貿易摩擦承壓",
-      "impact_zh": "路透報導峰會各國立場分歧，關稅戰風險隱現，牽動全球多邊貿易與跨國供應鏈走勢。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "G20峰會現分歧，川習會前貿易博弈升溫",
+      "impact_zh": "路透報導多國領袖與美政策立場分歧，國際貿易政策不確定性增加，短期壓抑跨國企業投資信心。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "關稅概念股",
-        "全球貿易"
+        "全球航運",
+        "出口製造",
+        "原物料"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
       "pubDate": "Wed, 16 Dec 2026 04:05:26 GMT"
     },
     {
-      "headline_zh": "美股下跌怪選舉？川普將回檔歸咎開票",
-      "impact_zh": "CBS報導川普指選舉拖累股市，言論反映政治風險升高，市場消化政策不確定性。",
+      "headline_zh": "川普喊盤股市遭自家人潑冷水，引發政策辯論",
+      "impact_zh": "雅虎財經報導，官員對股市與實體經濟關聯發表的保留言論，使投資人重新評估財政刺激的預期。",
       "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股大盤",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHY1S2xfck5kaHhCRV9kcFRyV0lzT1R1SUFQb0Rsb2ZTLVBOSVJPQ1h6dFR2aFNpOXRGWl9qV1NrZTFVdTRUbVVKVkp2QTJqay1wSEZWLXphZTk2TDdkdXZPZG92a0JCVFg0bHhnMWV2SlNVVXJOOGRuWTg3WVp0MUJSTHFEZDJDZTdVYnBMR2JHMWMyT0ZjVkRRTVQ2MGxQY2lYQWJMVDZ6dnA2cEI2QlZvLWpucVJqa0x4Ri1iWWN3UVhON2c?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 01:34:00 GMT"
-    },
-    {
-      "headline_zh": "川普炫耀美股，盧比歐稱大眾根本無感",
-      "impact_zh": "雅虎財經報導黨內對經濟評價分歧，突顯實體通膨壓力與股市估值脫節之政策隱憂。",
-      "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
         "民生消費"
@@ -57,15 +49,28 @@
       "pubDate": "Tue, 15 Dec 2026 15:45:07 GMT"
     },
     {
-      "headline_zh": "關稅政策波及海外選票，行政成本驟增",
-      "impact_zh": "報導指關稅規定調整引發跨境物流阻礙，凸顯貿易政策變更帶來的衍生物流成本。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "美股回檔怪選舉？政治口水牽動投資氣氛",
+      "impact_zh": "CBS報導川普將股市下跌歸咎選舉結果，政治不確定性短期加劇市場波動與避險情緒。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "物流航運",
-        "關稅概念股"
+        "美股指數",
+        "美債",
+        "避險資產"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaU9IdHk3Q0JONlllZ0xRVS1OS2gyVGEyY2FVSGs2b1dTZ0tPMlBmYU96OGJycGVCQ0pxeUl3QUdLbHJqUUlBcl9HaTNyMFNPdE5kVkdSNXZ6UFJUcTFvelRLQjZtcmVNOERkWjFvMUgtazRCZkljSHVObE5ZTl96bjVrYzFoMmZGSmp2TkZPUTc3N2t0bm4tX3d3eVBaMWxvTW52UXFTUnZWWVBNbm5OYVJzUGNmNVNNTV8zZEo3NkJfdw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 22:13:44 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZHY1S2xfck5kaHhCRV9kcFRyV0lzT1R1SUFQb0Rsb2ZTLVBOSVJPQ1h6dFR2aFNpOXRGWl9qV1NrZTFVdTRUbVVKVkp2QTJqay1wSEZWLXphZTk2TDdkdXZPZG92a0JCVFg0bHhnMWV2SlNVVXJOOGRuWTg3WVp0MUJSTHFEZDJDZTdVYnBMR2JHMWMyT0ZjVkRRTVQ2MGxQY2lYQWJMVDZ6dnA2cEI2QlZvLWpucVJqa0x4Ri1iWWN3UVhON2c?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 01:34:00 GMT"
+    },
+    {
+      "headline_zh": "雙州聯手提告預測市場監管，金融科技添變數",
+      "impact_zh": "Reason雜誌報導各州對聯邦監管發起訴訟，預測市場與衍生金融工具法規走向不明，衝擊新興金融板塊。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "金融科技",
+        "虛擬資產",
+        "法規監管概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTJqQm9RODBkQWx6bTgyTWxpaHUyVXFLZ2s5UnR3WnNSc1I1R2lMeWdOVzVIM2xaNGZuZmVRcUZ5a2Y1ZWhTTjJJWHdPWVpmdEZQUjZfeVgwNEptc2ZVbUtVeHM4MlpVZElVN0pfNTIzejhlSVNYWE9hcU5ybkd0b2RzdWNOWFBhcjE0amJoVWQ1MzlpR25aZWdBWm5iREZESU5DV0ZQMkhZd2pfdGs5ZjdOcEwyV1pGNGk4bEFJV0NOVVFiUmo0a2Nn?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 21:55:23 GMT"
     }
   ]
 }

@@ -1,70 +1,71 @@
 {
-  "last_updated": "2026/12/18 06:23",
+  "last_updated": "2026/12/18 07:19",
   "items": [
     {
-      "headline_zh": "川習密宴後晶片台海政策傳變卦？白宮急忙滅火沒這事",
-      "impact_zh": "晶片法案與地緣政策若鬆動將直接撼動台灣半導體供應鏈估值，白宮澄清有助暫時平抑市場恐慌。",
+      "headline_zh": "川習飯局沒賣台？白宮急滅火：晶片政策完全沒變",
+      "impact_zh": "白宮出面闢謠以穩固供應鏈信心，化解半導體先進製程外流或遭地緣政治出賣的疑慮。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美股大盤"
+        "美中關係"
       ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 05:25:00 GMT"
     },
     {
-      "headline_zh": "比特幣狂瀉套牢盟友！川普概念股激進抄底慘遭血洗",
-      "impact_zh": "槓桿押注加密貨幣的關聯企業面臨流動性危機與資產減損，引發市場對相關科技股的去槓桿連鎖賣壓。",
+      "headline_zh": "幣圈崩盤割到自己人！川普概念股押注過頭慘遭血洗",
+      "impact_zh": "槓桿狂賭比特幣的川普關聯企業面臨流動性危機，引發概念股暴跌與資金撤出連鎖效應。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "科技股"
+        "比特幣/加密貨幣",
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
       "pubDate": "Thu, 17 Dec 2026 13:08:06 GMT"
     },
     {
-      "headline_zh": "關稅退款遙遙無期！數千美企被川普政策卡死現金流",
-      "impact_zh": "關稅訴訟退款延宕加劇中小型進口商資金鏈壓力，恐壓縮企業資本支出並拖累短期獲利表現。",
+      "headline_zh": "喊盤自食惡果！川普家族加密資產蒸發88%跌落神壇",
+      "impact_zh": "指標人物家族資產大幅縮水打擊散戶信心，市場對政客站台之加密題材投機熱潮退燒。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "零售貿易"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 12:00:01 GMT"
-    },
-    {
-      "headline_zh": "政治光環不敵幣圈熊市！川普家族加密財富暴跌88%",
-      "impact_zh": "指標性家族資產暴跌重挫投機買盤信心，缺乏實質支撐的迷因幣與特定關聯資產面臨持續性估值下修。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣"
+        "比特幣/加密貨幣",
+        "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmkzRE1jLW90YWVodEJjYVJ6MnpYMzBPYThiWFVuRDNCZU92QTN6bWMxN2NwVnVqYWtqaEU0MUdfcEp2cUZEaklLamI4UHlGRVdjbVhGenR6bWU0Q1U1Ny0zUVBqc3BsaVY0Q3kyWWhGTGVwbXNZU2JCVV9zRDlFc2JkbDNxdVEyOElhMVVXZjVzYzlIVnBVc2E3aw?oc=5",
       "pubDate": "Thu, 17 Dec 2026 14:07:39 GMT"
     },
     {
-      "headline_zh": "川習會各說各話！北京放話扭曲美立場引發台海疑慮",
-      "impact_zh": "中美對台論述分歧增加地緣政治折價，外資對台股及半導體地緣風險溢價重新評估，避險情緒升溫。",
+      "headline_zh": "川習會各說各話！台灣怒批北京曲解美方立場",
+      "impact_zh": "地緣政治話語權爭奪加劇台海風險溢價，可能牽動外資對台股及地緣敏感資產的避險操作。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "外匯市場"
+        "台股大盤",
+        "國防軍工"
       ],
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTzd0T0FGb3BOZl9WOFE3aFFURWxncUljVWdNZ3JMVm8wOExYeUVCblA0Q2twQzdnTW16cXBFWUZoSjBGamJJZnptYng0WlJoZTI1V3ZvOGJVVEZ2MTR5czlDaU52RmZYM2wwam5aY01Hd0pXU3RZNzN0SkY1cFN4X1NicEFNR3Z0M1U0ZXJKXzRRdVdYLVo4VkRKQ1lENmFZN0Y0QjlGaDJmWXRNZXNUbHhXbFlPMjRjWEl5NHlubXY?oc=5",
       "pubDate": "Thu, 17 Dec 2026 04:41:00 GMT"
     },
     {
-      "headline_zh": "靠加密幣暴富如今百億蒸發！川普家族財富坐大怒神",
-      "impact_zh": "加密資產大幅縮水反映市場投機泡沫破裂，加劇加密貨幣關聯資產的被動去槓桿與流動性抽離風險。",
+      "headline_zh": "關稅吞下去錢吐不出來！數千美企苦等退稅現金流告急",
+      "impact_zh": "關稅行政延宕壓迫進口商與製造業現金流，若退稅遲不到位恐衝擊中小型企業營運與獲利。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "金融股"
+        "關稅概念股",
+        "零售製造"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 12:00:01 GMT"
+    },
+    {
+      "headline_zh": "美官員淡化川習會衝擊：晶片限制與台海戰略穩如泰山",
+      "impact_zh": "官方重申對中晶片管制基調未鬆動，舒緩科技業對美方可能拿高階技術當談判籌碼的擔憂。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "AI伺服器"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
     }
   ]
 }

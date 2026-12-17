@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/18 02:23",
+  "last_updated": "2026/12/18 05:24",
   "items": [
     {
-      "headline_zh": "白宮急滅火：川習晚餐未轉向晶片與台灣政策",
-      "impact_zh": "降低地緣政治急劇變動預期，暫時緩解半導體供應鏈短期政策不確定性。",
+      "headline_zh": "白宮急澄清：川習會沒賣台也沒退讓晶片",
+      "impact_zh": "美方重申半導體與對台立場不變，暫時消除市場對晶片供應鏈劇烈轉向的恐慌。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中地緣概念"
+        "地緣政治"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
       "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
     },
     {
-      "headline_zh": "川普家族加密資產蒸發數十億，暴富神話面臨破滅",
-      "impact_zh": "家族資產顯著縮水引發政治關聯幣種拋售潮，打擊投機資金信心。",
+      "headline_zh": "押錯邊！川普概念股重壓比特幣慘遭血洗",
+      "impact_zh": "虛擬資產重挫拖累過度槓桿的相關企業，引發市場對川普題材股流動性與估值的重估。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "加密貨幣概念股"
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 13:08:06 GMT"
+    },
+    {
+      "headline_zh": "炒幣賺的吐回去！川普家族財富蒸發數十億",
+      "impact_zh": "幣圈熱潮退燒直接衝擊核心利益集團，凸顯投機性加密資產暴漲暴跌的高風險本質。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣",
+        "Web3/加密貨幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "CZ大砍20億！川普穩定幣引爆30億美元擠兌潮",
-      "impact_zh": "巨鯨大額套現引發流動性恐慌，凸顯政商名人發幣的流動性與脫錨風險。",
+      "headline_zh": "台北怒轟北京扭曲川習會：美對台立場沒變",
+      "impact_zh": "美中台三方對話各說各話，台海地緣政治雜音再現，市場緊盯後續國防與經貿政策變化。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "地緣政治",
+        "軍工概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTzd0T0FGb3BOZl9WOFE3aFFURWxncUljVWdNZ3JMVm8wOExYeUVCblA0Q2twQzdnTW16cXBFWUZoSjBGamJJZnptYng0WlJoZTI1V3ZvOGJVVEZ2MTR5czlDaU52RmZYM2wwam5aY01Hd0pXU3RZNzN0SkY1cFN4X1NicEFNR3Z0M1U0ZXJKXzRRdVdYLVo4VkRKQ1lENmFZN0Y0QjlGaDJmWXRNZXNUbHhXbFlPMjRjWEl5NHlubXY?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 04:41:00 GMT"
+    },
+    {
+      "headline_zh": "泡沫破裂！川普家族加密資產狂瀉88%",
+      "impact_zh": "標誌性政治人物的幣圈身價幾近歸零，重挫加密市場散戶追價信心與投機買氣。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "穩定幣概念"
+        "區塊鏈"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlR2NDJ6Rk9la1o1cWU0OHJJR1hCMVhoZHZ0dHg3N3Zna2NiUDVmbmNzRkNqaE1ncVpmUmN1SXJvNnEzbkZQLTdocWdHYURVbmhGalVvakFDWkhsU1d5YXM1ZUgyR2ZlVXBaaVBNLUJIcm5GS1JnSmJQN28wQzFSc3AzcGNVTU02LUVPQ01CTmZGQQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 13:53:31 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmkzRE1jLW90YWVodEJjYVJ6MnpYMzBPYThiWFVuRDNCZU92QTN6bWMxN2NwVnVqYWtqaEU0MUdfcEp2cUZEaklLamI4UHlGRVdjbVhGenR6bWU0Q1U1Ny0zUVBqc3BsaVY0Q3kyWWhGTGVwbXNZU2JCVV9zRDlFc2JkbDNxdVEyOElhMVVXZjVzYzlIVnBVc2E3aw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 14:07:39 GMT"
     },
     {
-      "headline_zh": "川普稱會習「沒多談台灣」，市場緊盯後續實質讓步",
-      "impact_zh": "未正面交鋒雖短線止血，但缺乏具體承諾令台海科技鏈維持高度警惕。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "美股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 01:47:13 GMT"
-    },
-    {
-      "headline_zh": "數千美企仍在等關稅退稅，現金流遭長期卡死",
-      "impact_zh": "進口商與製造業營運資金承壓，反映前朝關稅措施之後續行政成本。",
+      "headline_zh": "政策爛攤？全美數千家企業苦等關稅退稅款",
+      "impact_zh": "關稅爭端退款拖延卡死營運資金，加劇進口商與中小企業現金流壓力，拖累整體獲利。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "美國零售/進口業"
+        "美股工業/零售"
       ],
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
       "pubDate": "Thu, 17 Dec 2026 12:00:01 GMT"
-    },
-    {
-      "headline_zh": "川普概念幣崩盤！名嘴痛批投機熱潮遭遇清算",
-      "impact_zh": "主流財經輿論轉向負面，壓抑散戶進場意願，整體迷因與投機資產降溫。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "迷因幣板塊"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUFDZklEU1BSUFBoeU93WVZPZGI3ODRsVndmUWFLcVRja1lKOW1Qak9lTDB2bHQ1ZFZZSUt2Zm9kSGgtOVdQSmhYMHJMajRHQktJSUZkQTFWTGVSUGxiQ2hxWHduVktSa3V1all6c3J1VnJBcHRfS0J2bkQ0SHNvQ2ZUdmJUQ01ybUJqRjRxSQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 16:42:25 GMT"
     }
   ]
 }

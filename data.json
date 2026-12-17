@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/17 12:32",
+  "last_updated": "2026/12/17 13:31",
   "items": [
     {
-      "headline_zh": "中方稱川普承諾晶片放行 涉台言論引震盪",
-      "impact_zh": "外媒引述中方說法引發晶片管制放寬揣測，地緣政治與半導體供應鏈不確定性升溫。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "傳川習會賣台送晶片？中方說法引發半導體震盪",
+      "impact_zh": "中媒傳美承諾放寬晶片並貶抑台灣，地緣風險驟升引發外資對半導體供應鏈擔憂。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "半導體",
-        "美中關係"
+        "台積電/半導體",
+        "地緣政治概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG1lU0JPcDczWm5BS3cyNWxzaXpZemMtWE8tbGR4Wk1jVkFNcGdNT2pKakZhNnYxdno3MC1XT1pUcHUyYmQ5c0xXYTVEX3ZNdm1pTi1XeGk5ZlhvUy1KU1RxSm43VDlrbnoyVVdRdExqdVYxbUIwQjBCeFRvM0hySjlDS1JseVY0OUxVeTA4UGE1U2ZWYkRKeQ?oc=5",
       "pubDate": "Wed, 16 Dec 2026 16:42:00 GMT"
     },
     {
-      "headline_zh": "白宮緊急闢謠：對台與晶片出口政策絕未轉彎",
-      "impact_zh": "華盛頓郵報報導白宮出面澄清，安撫科技供應鏈對禁令鬆綁與台海防衛立場轉變的疑慮。",
+      "headline_zh": "白宮急滅火！否認川普在川習會讓步晶片與台灣政策",
+      "impact_zh": "美方出面澄清對台及晶片管制政策未變，有助於舒緩市場對科技供應鏈生變的恐慌情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中關係"
+        "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 03:57:19 GMT"
+      "pubDate": "Thu, 17 Dec 2026 05:25:00 GMT"
     },
     {
-      "headline_zh": "川普自曝與習會談：台灣議題其實著墨不多",
-      "impact_zh": "路透報導川普淡化雙方會晤對台焦點，市場關注美中高層互動對台海地緣風險的實質定調。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美中關係",
-        "台股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 01:47:13 GMT"
-    },
-    {
-      "headline_zh": "幣圈崩跌！川普家族加密資產蒸發數十億美元",
-      "impact_zh": "CNBC指出隨加密貨幣市場回檔，相關概念資產縮水，市場高度關注政策監管與流動性變化。",
+      "headline_zh": "加密熱潮退燒？川普家族幣圈財富蒸發數十億美元",
+      "impact_zh": "幣市波動加劇致川普家族資產大幅縮水，市場關注相關概念幣流動性與監管政策走向。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "比特幣/加密貨幣",
+        "Fintech概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "關稅大刀揮向威士忌 歐洲消費與出口市場洗牌",
-      "impact_zh": "BBC報導關稅政策衝擊進口商品定價，引發終端消費板塊承壓與跨國貿易摩擦隱憂。",
+      "headline_zh": "關稅迴力鏢！德州進口商多吞470億美元成本",
+      "impact_zh": "巨額關稅直接侵蝕企業獲利並推升通膨壓力，美企供應鏈成本上升恐壓抑資本支出。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "消費性產業"
+        "航運/物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUsxNVZ2c3J6TjRwcU5pY2Q3bTFEMmFlZG1FS0UycnNQSHBMUThEdjdRVV9NUDNuU3ZXcTVQRHJObTljNzFCMlZuT3U2WEl0OHVEaDltV2RvMkFiTk1MTFpkWC00eFc3VnRab3ZmUUh6dE5xZG5Xa2NjYnF0VHNjdWVFV2J2MGpNRlQ4TlBNQVRuWE9ZZ0tlUUYtSk9ZSjA?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "headline_zh": "川習會真有談台灣？川普改口稱「其實沒聊多少」",
+      "impact_zh": "川普淡化台灣議題討論，言論反覆使台海地緣政治溢價增添不確定性，市場維持審慎。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "台積電/半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 01:47:13 GMT"
+    },
+    {
+      "headline_zh": "關稅大棒揮向愛爾蘭威士忌，歐洲消費品重塑版圖",
+      "impact_zh": "美歐貿易壁壘促使烈酒與食品品牌轉移市場佈局，高關稅削弱外銷企業獲利能力。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "全球消費品",
+        "歐股概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
       "pubDate": "Thu, 17 Dec 2026 00:01:02 GMT"
-    },
-    {
-      "headline_zh": "美智庫喊話川普：切勿因元首會晤延宕對台軍售",
-      "impact_zh": "傳統基金會撰文呼籲軍售常態化，市場關注美台國防合作推進與國防軍工板塊潛在連動。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "國防軍工",
-        "美中關係"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 22:05:18 GMT"
     }
   ]
 }

@@ -1,73 +1,71 @@
 {
-  "last_updated": "2026/12/19 02:26",
+  "last_updated": "2026/12/19 05:22",
   "items": [
     {
-      "headline_zh": "美股拉警報？那斯達克示警川普經濟政策衝擊",
-      "impact_zh": "外媒示警川普政策恐壓抑經濟擴張力道，市場觀望降息步調與企業獲利預期。",
+      "headline_zh": "川普家族加密資產蒸發八成八",
+      "impact_zh": "據外媒報導其資產大幅縮水，市場重新評估政客題材幣之高波動投機風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
-        "科技股"
+        "比特幣/加密貨幣",
+        "迷因幣"
       ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlRVUWRPOTRKazB1MHJ3ZS1HWmNNdVo2d2FIdzRydkhlQWVJZkg5YU5hbFZOeXNjczFnSFh4Q0dqTXFmNWdmTnZQUWtwSjZ0ZHBKMFdTbzdBZktVQl9xOUpjYXFDZHluZXRKMVFMWFJTM3FpQVFCMTlBdURXSE5iR1RSVzBDNXdibnJ1RmQwTi12OGp1SkFkQks5cEFWeXgzb1NqUmRZWW8tTlVsV29OZXdsM0k?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:06:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnJpcms1ejgyQU54S01yZVh6d05yUHAwdTJoQ3lfeUtXRVVnaWp6RmM2bEdXZERSa1N6WlpSbEo0Tkl1X3I3ZDlrOVE1MEwzMFQySXc0MjBSWkdsT21ZX1p6UXlMNWx2eGJvOEFqQ1VKQk82SU53WmhpbW15RmFCWVhBYlRYQkkzeTVXLW1zeFNtcC1NOHZjYmprM1VyM1BZYVJZUzlR?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT"
     },
     {
-      "headline_zh": "關稅海嘯襲來！南加州港口貨運吞吐拉警報",
-      "impact_zh": "機構分析關稅衝擊西岸港口吞吐量，供應鏈成本壓力引發航運與零售類股擔憂。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "美延長小型進口商川普關稅退稅",
+      "impact_zh": "據路透報導，官方延長退稅使中小企業現金流獲喘息，關稅成本壓力暫獲邊際舒緩。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "航運物流",
-        "零售通路",
-        "供應鏈"
+        "進出口貿易",
+        "零售消費"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEpmQUJCNllpb0xLRFlTN01zMWpvZEljb2gzSXdiblFzQXQ2bkZOSERKSmM1OVJnLXBOVFg4RTVaRFRwRHZVQlM3ZWJuLWU4akZ4dExMODQ0UWJGanN6S0lYQ0xtTkZ6SlVDb1lGajlMVklFWC1MODVQdHY5M2JsWFNGdzIxcF96Uzd4VURGTkoycS1rZlE?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:48:53 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:22:22 GMT"
     },
     {
-      "headline_zh": "智庫批產能過剩關稅話術，期中選舉成焦點",
-      "impact_zh": "智庫質疑關稅政策合理性，投資人評估貿易戰升溫是否推升通膨並打亂供應鏈。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "關稅概念股",
-        "原物料",
-        "跨國製造"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 13:36:42 GMT"
-    },
-    {
-      "headline_zh": "路透：美方反駁北京，指川普對台言論遭扭曲",
-      "impact_zh": "美方澄清涉台發言，地緣政治降溫使市場暫時鬆口氣，但政策不確定性仍存。",
+      "headline_zh": "川普涉台發言美方澄清北京誤引",
+      "impact_zh": "據衛報報導美方反駁中方說法，短線緩解台海政策急劇轉向的地緣政治不確定性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
         "台股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 17:07:00 GMT"
     },
     {
-      "headline_zh": "衛報直擊：川普涉台言論引譁然，美急滅火",
-      "impact_zh": "地緣言論引發市場對台海局勢敏感情緒，晶片供應鏈風險溢價波動引發關注。",
+      "headline_zh": "關稅海嘯逼近南加州港口拉警報",
+      "impact_zh": "智庫報告示警高額關稅恐壓抑貿易貨量，引發航運供應鏈及港口營運降溫疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "國防軍工"
+        "貨櫃航運",
+        "物流倉儲"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:52:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEpmQUJCNllpb0xLRFlTN01zMWpvZEljb2gzSXdiblFzQXQ2bkZOSERKSmM1OVJnLXBOVFg4RTVaRFRwRHZVQlM3ZWJuLWU4akZ4dExMODQ0UWJGanN6S0lYQ0xtTkZ6SlVDb1lGajlMVklFWC1MODVQdHY5M2JsWFNGdzIxcF96Uzd4VURGTkoycS1rZlE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:48:53 GMT"
     },
     {
-      "headline_zh": "美官員出面澄清：川普對習發言遭中方曲解",
-      "impact_zh": "官方及時澄清降低短期外交誤判風險，市場焦點回歸基本面但仍緊盯美中博弈。",
+      "headline_zh": "智庫批川普過剩產能關稅缺乏依據",
+      "impact_zh": "智庫分析指出期中選舉關稅政見實質效益存疑，製造業持續面臨政策反覆干擾。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "外匯/台幣"
+        "原物料",
+        "跨國製造業"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5aXpJeUEzU01Va2Z2cWlkbmF2cEY1a3N1UHpfc2IxT0FvekRsT3pXR1FsM2d3LXVBSlh4SUhpVGxmOUNRcGRCWllPaHVyWE4wREp2dGNoUQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 02:34:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "headline_zh": "美官員向外媒澄清涉台言論真偽",
+      "impact_zh": "據美媒報導美方指責北京不實引述，市場持續關注美中高層互動對科技鏈的潛在影響。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "軍工概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVC1OcGZERGJCQ2FoWnVpSkJKOTJMWFd2NWt0Tm5NLWxBQzlYT294WlBWZHJWNXdUaURDQmZIZDZ4bjhqWlY5c0hrVW5JOFNjQ0ltcVJkSlNkc2s5dUpTaXp0TWdTUHB4RTM0T1NGNTJpWUtNdHhmblJrR2t6LVNrUHI1LWdBNjRHQUJPZV9DcXEya20zOXFjS082ZVBkWjVWWEx3WDUxMVJjc0xTcTY2aFpoONIBtgFBVV95cUxPZDU4SHJqMjJJanlJNnpfRVRLMS1CLVY3S0lCTWdTZ0RaUTJmUVhsaE8xa1VWMXBzTHRVMDhzUnlfb0s2eC01OEN4YzNINXd1OXFVSUpOV2xUV09fMXZFWUgxN2lFYko5Y2FXR1BNZWJwNVdiakFoeTcxZ2RHeDVaTmphWmJjR2dfRmN1a0tCOGdYR2UtQ0hrRUJpTlJxWlU0ZzJFaGhKdnFaTnJlc0Z0emdsSy1Cdw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:45:19 GMT"
     }
   ]
 }

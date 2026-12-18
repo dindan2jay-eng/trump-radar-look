@@ -1,53 +1,31 @@
 {
-  "last_updated": "2026/12/18 21:41",
+  "last_updated": "2026/12/19 00:24",
   "items": [
     {
-      "headline_zh": "川普家族幣圈身家蒸發近九成",
-      "impact_zh": "據Yahoo Finance報導，其家族持倉大縮水，引發市場對川普題材加密資產與政策紅利的信心動搖。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "加密貨幣",
-        "區塊鏈概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnJpcms1ejgyQU54S01yZVh6d05yUHAwdTJoQ3lfeUtXRVVnaWp6RmM2bEdXZERSa1N6WlpSbEo0Tkl1X3I3ZDlrOVE1MEwzMFQySXc0MjBSWkdsT21ZX1p6UXlMNWx2eGJvOEFqQ1VKQk82SU53WmhpbW15RmFCWVhBYlRYQkkzeTVXLW1zeFNtcC1NOHZjYmprM1VyM1BZYVJZUzlR?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "headline_zh": "川習會後美方急滅火：晶片政策未變",
-      "impact_zh": "據NBC報導，美方出面淡化川習會後的政策轉向疑慮，有助於稍微緩解半導體供應鏈的地緣政治焦慮。",
+      "headline_zh": "川習會後美急滅火：晶片與台灣政策沒轉彎！",
+      "impact_zh": "白宮出面淡化立場轉變疑慮，稍微緩解半導體供應鏈短期地緣政治恐慌。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "晶圓代工"
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
       "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
     },
     {
-      "headline_zh": "美方駁斥中方不實轉述川普涉台言論",
-      "impact_zh": "路透指出美方否認中方說法，雙方各執一詞加劇台海地緣政治雜音，促使外資短期避險操作升溫。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "軍工概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT"
-    },
-    {
-      "headline_zh": "美股投資人挫著等！經濟展望傳壞消息",
-      "impact_zh": "據Nasdaq報導，政策引發的增長放緩預期升溫，打擊市場對未來企業獲利與估值的信心。",
+      "headline_zh": "美股投資人醒醒！川普經濟學迎來衰退警訊",
+      "impact_zh": "宏觀經濟預警加深，市場對通膨重燃及降息步調生變的擔憂再度升溫。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股指數",
+        "美股大盤",
         "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlRVUWRPOTRKazB1MHJ3ZS1HWmNNdVo2d2FIdzRydkhlQWVJZkg5YU5hbFZOeXNjczFnSFh4Q0dqTXFmNWdmTnZQUWtwSjZ0ZHBKMFdTbzdBZktVQl9xOUpjYXFDZHluZXRKMVFMWFJTM3FpQVFCMTlBdURXSE5iR1RSVzBDNXdibnJ1RmQwTi12OGp1SkFkQks5cEFWeXgzb1NqUmRZWW8tTlVsV29OZXdsM0k?oc=5",
       "pubDate": "Fri, 18 Dec 2026 10:06:00 GMT"
     },
     {
-      "headline_zh": "關稅海嘯來襲！南加州港口剉咧等",
-      "impact_zh": "PRI機構指出，新一輪關稅威脅恐壓縮港口進出口貨量，引發航運供應鏈與物流成本再度劇烈波動。",
+      "headline_zh": "關稅海嘯襲來！南加州港口恐淪重災區",
+      "impact_zh": "激進關稅引發搶運潮後恐面臨吞吐量雪崩，直接衝擊航運與進口零售成本。",
       "sentiment": "偏空警訊",
       "sectors": [
         "航運物流",
@@ -57,15 +35,37 @@
       "pubDate": "Fri, 18 Dec 2026 10:48:53 GMT"
     },
     {
-      "headline_zh": "智庫開砲：產能過剩關稅是選舉騙局",
-      "impact_zh": "PIIE分析指出，關稅保護未必能解決產能問題反而推升物價，市場關注跨國供應鏈後續調整成本。",
+      "headline_zh": "智庫打臉：川普產能過剩關稅根本是選戰把戲",
+      "impact_zh": "質疑關稅政策合理性，提醒市場這多半是期中選舉籌碼，政策落地恐打折。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "關稅概念股",
-        "跨國製造業"
+        "原物料"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
       "pubDate": "Fri, 18 Dec 2026 13:36:42 GMT"
+    },
+    {
+      "headline_zh": "美方怒斥北京造謠：川普對台發言被蓄意曲解",
+      "impact_zh": "美中各說各話加劇兩國外交口水戰，台海地緣政治風險溢價居高不下。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "國防軍工"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT"
+    },
+    {
+      "headline_zh": "川普涉台言論引爆怒火，美官員火速善後拆彈",
+      "impact_zh": "言論引發台灣政經圈強烈反彈，加深外資對台灣地緣穩定性的審慎觀望心態。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台股大盤",
+        "台積電/半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 12:19:00 GMT"
     }
   ]
 }

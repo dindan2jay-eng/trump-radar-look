@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/18 16:36",
+  "last_updated": "2026/12/18 17:31",
   "items": [
     {
-      "headline_zh": "北京引述川普涉台言論惹議 美方駁斥不實",
-      "impact_zh": "路透社報導美方出面澄清，暫時緩解地緣政治緊張擔憂，降低市場對兩岸政策轉向的恐慌。",
+      "headline_zh": "昔日幣圈發大財！川普家族財富驚傳大蒸發",
+      "impact_zh": "川普概念幣狂潮降溫，監管不確定性重挫幣圈信心，引發投機資金避險撤離。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣/加密貨幣",
+        "美股概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
+    },
+    {
+      "headline_zh": "專家的川普幣崩盤警訊！泡沫恐正加速破裂",
+      "impact_zh": "專家示警加密資產過熱與政治紅利退潮，高槓桿投機資產波動加劇。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣/加密貨幣",
+        "金融科技"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUFDZklEU1BSUFBoeU93WVZPZGI3ODRsVndmUWFLcVRja1lKOW1Qak9lTDB2bHQ1ZFZZSUt2Zm9kSGgtOVdQSmhYMHJMajRHQktJSUZkQTFWTGVSUGxiQ2hxWHduVktSa3V1all6c3J1VnJBcHRfS0J2bkQ0SHNvQ2ZUdmJUQ01ybUJqRjRxSQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 16:46:59 GMT"
+    },
+    {
+      "headline_zh": "美官方急滅火！川習會後晶片與台灣政策沒轉向",
+      "impact_zh": "緩解晶片出口管制驟變及兩岸地緣風險急遽升溫的恐慌，晶圓代工供應鏈暫鬆口氣。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "台股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 02:57:22 GMT"
-    },
-    {
-      "headline_zh": "川習會後晶片政策生變？美官方澄清無轉向",
-      "impact_zh": "NBC報導美方淡化晶片與對台立場改變傳聞，半導體供應鏈憂慮緩解，政策預期維持穩定。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "台積電/半導體",
-        "美股科技"
+        "美中地緣概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
       "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
     },
     {
-      "headline_zh": "川普發言引發台灣反彈 美方急滅火控中曲解",
-      "impact_zh": "衛報指出中方轉述引發台灣高度關切，美方迅速消毒，有助穩定外資對台海局勢之避險情緒。",
+      "headline_zh": "羅生門！美控北京亂傳川普台灣言論",
+      "impact_zh": "雙方論調各說各話，顯示美中台三方溝通存在認知落差，台海溢價波動加大。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "外資概念股",
+        "台積電/半導體",
+        "國防軍工"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT"
+    },
+    {
+      "headline_zh": "川普話被曲解引爆民怨？美緊急澄清安撫台灣",
+      "impact_zh": "政治言論失焦干擾台股評價，市場密切留意後續美國軍售與地緣安全承諾是否動搖。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
         "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
       "pubDate": "Fri, 18 Dec 2026 06:38:00 GMT"
     },
     {
-      "headline_zh": "靠加密貨幣賺暴利 川普家族數十億身家蒸發",
-      "impact_zh": "CNBC報導川普家族加密資產大幅縮水，凸顯虛擬資產高波動風險，引發幣圈情緒轉向謹慎。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "美國務院打臉北京！堅稱台灣立場絕未動搖",
+      "impact_zh": "國務院公開駁斥北京官方說法，短線防禦性壓抑恐慌性賣壓，地緣風險回歸博弈常態。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "美中地緣概念",
+        "台積電/半導體"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
-    },
-    {
-      "headline_zh": "退潮見真章！川普家族加密財富暴跌88%",
-      "impact_zh": "Yahoo財經報導川普家族加密持倉重挫88%，市場投機熱潮降溫，相關代幣流動性面臨考驗。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "美股金融"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmkzRE1jLW90YWVodEJjYVJ6MnpYMzBPYThiWFVuRDNCZU92QTN6bWMxN2NwVnVqYWtqaEU0MUdfcEp2cUZEaklLamI4UHlGRVdjbVhGenR6bWU0Q1U1Ny0zUVBqc3BsaVY0Q3kyWWhGTGVwbXNZU2JCVV9zRDlFc2JkbDNxdVEyOElhMVVXZjVzYzlIVnBVc2E3aw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 14:07:39 GMT"
-    },
-    {
-      "headline_zh": "川普概念幣崩盤 專家解析資產泡沫破裂風險",
-      "impact_zh": "專家拉特納於節目指出相關崩跌凸顯投機泡沫風險，恐促使監管機構加大對相關代幣之審查力道。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "金融監管"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUFDZklEU1BSUFBoeU93WVZPZGI3ODRsVndmUWFLcVRja1lKOW1Qak9lTDB2bHQ1ZFZZSUt2Zm9kSGgtOVdQSmhYMHJMajRHQktJSUZkQTFWTGVSUGxiQ2hxWHduVktSa3V1all6c3J1VnJBcHRfS0J2bkQ0SHNvQ2ZUdmJUQ01ybUJqRjRxSQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 16:46:59 GMT"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlViVGx5ZWlXcXlrbEFTSWdqQnBOeDRQZGRfMkZqVDBrZ0VpLXFTeEtWX1BzWWxZaUFNWWdqREFZR2JCajdEbV9najd0anZsUVZJanM2MlFXUWdqdjhRRzAyYjVuM1BrOHpHLWpnNEUwbWhVQUtCU2ZFUUN4RzBGbGpxd0kzNXJNLXFrTDFKZ1BsbXo5dGYwUUFuZ2gyNWM3U3EwN2k1SUlGSGpDMzlZNndkb3NZdGEwQVpacTVBSlA3TXpMLVF0b0U4Sm95WU3SAc8BQVVfeXFMTzVUNnVPRGNHLUxaZ1YtNzRsY2xRNFFwUWU3SVU1WDNjNDJBeHhZUy1JTlIyVEU2MGFUamZaYTRMcnliMVEzSnVVWDJCQzdiNmEtcVdHUFVGcFdNUEZzTHo2U0RHZTdtaGkyWFQ1VXFvb3N2QlVCM2daR3EyNHlaZ3VfSHY2SXFaeVJ5TmlUNlZzSUxjVElEeEUxc0xVMW9pT1U0TURQSU5BTTc5ejA1ZExDUDRpdWd1dzJySWU1NUNjNlM0WHBGMjBmWDhUTjBF?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:22:57 GMT"
     }
   ]
 }

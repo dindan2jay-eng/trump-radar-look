@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026/12/18 15:49",
+  "last_updated": "2026/12/18 16:36",
   "items": [
     {
-      "headline_zh": "川習會後白宮滅火：晶片政策與對台立場未變",
-      "impact_zh": "NBC指出美方淡化晶片與台海轉向傳聞，有助減緩半導體供應鏈短期地緣政治恐慌。",
+      "headline_zh": "北京引述川普涉台言論惹議 美方駁斥不實",
+      "impact_zh": "路透社報導美方出面澄清，暫時緩解地緣政治緊張擔憂，降低市場對兩岸政策轉向的恐慌。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中台地緣資產"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
-    },
-    {
-      "headline_zh": "北京引述引爆爭議！美官方駁斥川普涉台言論不實",
-      "impact_zh": "路透報導美方指責北京不實引述，突顯美中外交口水戰升溫，外匯與台股短線情緒承壓。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美中台地緣資產",
         "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
       "pubDate": "Fri, 18 Dec 2026 02:57:22 GMT"
     },
     {
-      "headline_zh": "川普發言引發恐慌，美方急澄清化解台灣焦慮",
-      "impact_zh": "衛報稱涉台言論引發市場不安，美方出面澄清以降低地緣政治風險對台股資金動能之衝擊。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川習會後晶片政策生變？美官方澄清無轉向",
+      "impact_zh": "NBC報導美方淡化晶片與對台立場改變傳聞，半導體供應鏈憂慮緩解，政策預期維持穩定。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "台股大盤",
-        "台積電/半導體"
+        "台積電/半導體",
+        "美股科技"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 03:33:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2RpZ19wM1pFZ2p2LVd5YklqYWk3aEI2dDBScURxU1BFaHpqUkR5a3hsYzM0SEFjNlR0a3FmN1pBOUxVd24tdFVhcFhDUnVFR3podDdQY2l2QmVaX0l2Vk1sMU9wTU9TcnhGNUQxTTF1a05xMWhRb0dDLWYtYmdROFprZkNnOU9EWkRpQlhoQUJpdjMtSzg5WGpnbDVNeGxnbWtucG93?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 13:03:17 GMT"
     },
     {
-      "headline_zh": "靠幣圈發大財又吐回？川普家族數十億資產蒸發",
-      "impact_zh": "CNBC報導川普家族加密資產大幅縮水，加劇迷因幣與相關概念資產退潮時的拋售賣壓。",
+      "headline_zh": "川普發言引發台灣反彈 美方急滅火控中曲解",
+      "impact_zh": "衛報指出中方轉述引發台灣高度關切，美方迅速消毒，有助穩定外資對台海局勢之避險情緒。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "外資概念股",
+        "台股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 06:38:00 GMT"
+    },
+    {
+      "headline_zh": "靠加密貨幣賺暴利 川普家族數十億身家蒸發",
+      "impact_zh": "CNBC報導川普家族加密資產大幅縮水，凸顯虛擬資產高波動風險，引發幣圈情緒轉向謹慎。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "迷因幣"
+        "加密貨幣概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
       "pubDate": "Wed, 16 Dec 2026 11:00:02 GMT"
     },
     {
-      "headline_zh": "泡沫破裂！川普家族加密財富暴跌88%",
-      "impact_zh": "Yahoo Finance引述數據指其幣圈財富劇降近九成，衝擊投機熱錢對川普題材幣的信心。",
+      "headline_zh": "退潮見真章！川普家族加密財富暴跌88%",
+      "impact_zh": "Yahoo財經報導川普家族加密持倉重挫88%，市場投機熱潮降溫，相關代幣流動性面臨考驗。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "加密貨幣交易所"
+        "美股金融"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmkzRE1jLW90YWVodEJjYVJ6MnpYMzBPYThiWFVuRDNCZU92QTN6bWMxN2NwVnVqYWtqaEU0MUdfcEp2cUZEaklLamI4UHlGRVdjbVhGenR6bWU0Q1U1Ny0zUVBqc3BsaVY0Q3kyWWhGTGVwbXNZU2JCVV9zRDlFc2JkbDNxdVEyOElhMVVXZjVzYzlIVnBVc2E3aw?oc=5",
       "pubDate": "Thu, 17 Dec 2026 14:07:39 GMT"
     },
     {
-      "headline_zh": "川普加密崩盤秀？名家直言政治紅利難抗市場週期",
-      "impact_zh": "拉特納指出川普加密光環消退，反映政治熱度無法支撐缺乏基本面的投機性數位資產估值。",
+      "headline_zh": "川普概念幣崩盤 專家解析資產泡沫破裂風險",
+      "impact_zh": "專家拉特納於節目指出相關崩跌凸顯投機泡沫風險，恐促使監管機構加大對相關代幣之審查力道。",
       "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "區塊鏈概念股"
+        "金融監管"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUFDZklEU1BSUFBoeU93WVZPZGI3ODRsVndmUWFLcVRja1lKOW1Qak9lTDB2bHQ1ZFZZSUt2Zm9kSGgtOVdQSmhYMHJMajRHQktJSUZkQTFWTGVSUGxiQ2hxWHduVktSa3V1all6c3J1VnJBcHRfS0J2bkQ0SHNvQ2ZUdmJUQ01ybUJqRjRxSQ?oc=5",
       "pubDate": "Thu, 17 Dec 2026 16:46:59 GMT"

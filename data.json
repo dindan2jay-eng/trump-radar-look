@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/19 06:18",
+  "last_updated": "2026/12/19 07:16",
   "items": [
     {
-      "headline_zh": "衛報：美指中方曲解川普涉台言論引譁然",
-      "impact_zh": "美方出面澄清地緣政治疑慮，有助暫時緩解台海緊張及半導體供應鏈之市場風險情緒。",
+      "headline_zh": "美法院判決川普關稅退稅",
+      "impact_zh": "彭博指出法官裁定退稅，市場預期此舉減輕進口商現金流負擔，衝擊關稅預算預期。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "零售進口",
+        "航運物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
+    },
+    {
+      "headline_zh": "美擬擴大川普關稅退款範圍",
+      "impact_zh": "半島電視台報導官方將退款擴至小型進口商，有助緩解中小企業成本壓力，提振營運信心。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "中小企業",
+        "消費貿易"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 22:19:38 GMT"
+    },
+    {
+      "headline_zh": "美方澄清川普對台談話遭曲解",
+      "impact_zh": "路透社報導美方駁斥中方引述，降低因川習會談話引發的地緣政治避險情緒與市場疑慮。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
         "台股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
-    },
-    {
-      "headline_zh": "PIIE評川普產能過剩關稅說淪政治操作",
-      "impact_zh": "智庫質疑關稅政策合理性，若期中選舉重啟貿易戰將加劇通膨並干擾跨國企業資本支出。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "美債",
-        "跨國傳產"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "headline_zh": "路透：美方稱北京不實引述川普涉台發言",
-      "impact_zh": "美中雙方對領導人發言各執一詞，地緣政治雜音使外資對科技權值股暫抱防禦性觀望。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "外匯/台幣"
-      ],
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
       "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT"
     },
     {
-      "headline_zh": "智庫警告川普關稅海嘯衝擊南加州港口",
-      "impact_zh": "關稅壁壘若導致港口吞吐量驟減，恐衝擊航運物流營運並擾亂全球供應鏈運價節奏。",
+      "headline_zh": "川普涉台言論美官方急滅火",
+      "impact_zh": "衛報指出美方出面反駁北京引述，市場關注美中台角力對半導體供應鏈穩定度的潛在影響。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "美中關係概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
+    },
+    {
+      "headline_zh": "關稅海嘯衝擊南加州港口運作",
+      "impact_zh": "智庫分析關稅威脅恐抑制貨櫃量，引發航運與港口吞吐量萎縮疑慮，壓抑物流板塊估值。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "航運/物流",
-        "貨櫃三雄"
+        "貨櫃航運",
+        "物流倉儲"
       ],
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEpmQUJCNllpb0xLRFlTN01zMWpvZEljb2gzSXdiblFzQXQ2bkZOSERKSmM1OVJnLXBOVFg4RTVaRFRwRHZVQlM3ZWJuLWU4akZ4dExMODQ0UWJGanN6S0lYQ0xtTkZ6SlVDb1lGajlMVklFWC1MODVQdHY5M2JsWFNGdzIxcF96Uzd4VURGTkoycS1rZlE?oc=5",
       "pubDate": "Fri, 18 Dec 2026 10:48:53 GMT"
     },
     {
-      "headline_zh": "美延長小型進口商關稅退稅緩解營運壓力",
-      "impact_zh": "官方延長退稅政策可緩解中小進口商現金流壓力，對消費零售及進口族群具短期邊際效益。",
-      "sentiment": "偏多題材",
+      "headline_zh": "智庫示警產能過剩關稅風險",
+      "impact_zh": "PIIE質疑關稅政策成效，市場擔憂貿易保護主義抬頭將推升通膨並損害跨國供應鏈效率。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "零售消費",
-        "進口貿易"
+        "跨國製造",
+        "通膨概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUUxkZ0hFN2laMGp6cTh6a3BNc0dXbmhxbTNRRGxWdi1kQjNsbWNMWmg2Wkx0STFmanVIcTBTYjBBREFGZHBmWEczcWxBMld0bERMY0xRandYSkNheEdlM2Vzc1BrTkVMTGVwS1V2UHprWlFFNWkwMw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:25:08 GMT"
-    },
-    {
-      "headline_zh": "美國務院駁斥習川晚宴涉台說法引發關注",
-      "impact_zh": "國務院迅速定調官方說法，降低非正式會晤論述所引發的政策誤判與市場避險定價。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "國防軍工"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTzhfaFNLbk16UF9XUVNONGs2MjJzMk8ya1JsOTVhYnJjZEd1MElNdUhXUXkyQzJlNjJDM0QzZE5yVG9zUDVRWC1DcGQ3ZG5qR3hFTERQZE5zeXdRTHM2TjFxdWpNbTNIT2RELTIzenNWVjJLNVBpU1lRYkttNXlyc0d3TUp1VlZoZG9Pc2htUjVlQVNOUklWNzUtUzFWekxDOEI4aUhyMlFlTDVKWXdVb19mRXg3c0lnWXpDaDNZQlB2SEkyTC1zbGFWODQ2ekptV2ZWX2dMUEp4b0I0S2dfRFBDek5QYTk0OFl0aU9nVjBRVGpFTm1jenFad0x2aFU0VkRzMi11UGdqQVVDeTA1Y0Q1VEswQQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 17:17:10 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT"
     }
   ]
 }

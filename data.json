@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/19 23:19",
+  "last_updated": "2026/12/20 03:27",
   "items": [
     {
-      "headline_zh": "川普指台灣晶片是中國製，晶圓代工又中槍",
-      "impact_zh": "言論引發市場對地緣政治與潛在關稅制裁的疑慮，晶圓龍頭與供應鏈估值短期承壓。",
+      "headline_zh": "川普稱台灣為中國一部分？地緣政治警報大響",
+      "impact_zh": "言論恐加劇台海地緣風險，引發外資對台股資產重新定價並提高避險情緒。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台股大盤",
+        "台積電/半導體",
+        "國防軍工"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
+    },
+    {
+      "headline_zh": "晶片全是中國製？川普開地圖砲狂踩護國神山",
+      "impact_zh": "若晶片產地認定生變，恐波及半導體關稅與出口管制，供應鏈面臨不確定性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美股科技股"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:49:44 GMT"
+      "pubDate": "Sat, 19 Dec 2026 00:53:36 GMT"
     },
     {
-      "headline_zh": "北京亂塞話？美急澄清川普沒把台灣當中國",
-      "impact_zh": "美官方出面降溫外交誤解，暫時緩解半導體地緣政治緊張，但政策不確定性仍存。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台海地緣政治",
-        "台積電/半導體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
-    },
-    {
-      "headline_zh": "法官強勢打臉！裁定美國須退還川普關稅款",
-      "impact_zh": "司法裁決增加美財政退稅壓力，但為進口商減輕成本負擔，有利緩解通膨與供應鏈壓力。",
+      "headline_zh": "美延長關稅退稅救中小企業！進口商現金流鬆口氣",
+      "impact_zh": "延展退稅舒緩小型進口商資金壓力，有助降低零售端通膨傳導速度。",
       "sentiment": "偏多題材",
       "sectors": [
-        "跨國貿易",
-        "關稅受害股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
-    },
-    {
-      "headline_zh": "小進口商拿紅包？美政府延長川普關稅退款",
-      "impact_zh": "中小型零售商現金流壓力稍微緩解，進口成本短期下降，有助提振零售消費板塊氣氛。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "零售消費",
-        "關稅概念股"
+        "關稅概念股",
+        "零售消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "管你川普課不課稅，那斯達克照樣暴力反彈",
-      "impact_zh": "市場對關稅威脅產生抗藥性，買盤回流大型科技股，短期資金風險偏好改善。",
-      "sentiment": "偏多題材",
+      "headline_zh": "智庫示警：川普切勿因美中高峰會凍結對台軍售",
+      "impact_zh": "軍售進程牽動美中台三角戰略與國防採購預算，成為地緣政治攻防指標。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
-        "科技硬體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlIxbFdXSUZtSjJIWWpYdEdOVlI4R1hJUWF4NTRSZHcwZ19XNEEydzVvMGE5U3NIZ1VKYWdfMmJBNlY5OUZRSVV0NVVfMjA1OGF1azBsZEJCWGZFTG1mVlEtUFdObmg0dFVOX1h1M0lyakZOd3BscXpGYTBoN2R5VFdfcU11SUxHY0hLaEp6MVVhMG12Wm9Ka05CckdvVXY3ZFhtWlV1N2d3NkNCdW1VY01qRQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 08:46:20 GMT"
-    },
-    {
-      "headline_zh": "智庫警告川普：搞外交談判別拿對台軍售祭旗",
-      "impact_zh": "突顯美台防衛與軍火交付的不確定性，軍工題材受政治角力牽動，波動風險上升。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "軍工概念股",
-        "美台防務"
+        "國防軍工"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
       "pubDate": "Sat, 19 Dec 2026 14:03:16 GMT"
+    },
+    {
+      "headline_zh": "外交部強硬駁斥川普晶片言論！捍衛矽盾話語權",
+      "impact_zh": "官方正面反擊政治口水，有助穩定半導體本土供應鏈信心，但政治雜音猶存。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "台股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1scGhjMWNYVHRiMm9tUmkyeVdkdjQwSDIxR0FJaXp6WnU2cFZ1bU5idjljNDZHTVdUZ1hneEZyMjB5a29vLTBTYWhYQXl1SUhMT3RGcXNJRmVVNmpsN1BRaWdDRHF6OUp6b3M0d1lZRWs2RFprMHp5Y3J3?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "headline_zh": "川普挨轟賣台？美急澄清：中方斷章取義",
+      "impact_zh": "美方出面撲火緩解外交震盪，降低短線市場因涉台談話產生的劇烈恐慌。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
     }
   ]
 }

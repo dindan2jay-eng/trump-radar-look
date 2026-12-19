@@ -1,70 +1,70 @@
 {
-  "last_updated": "2026/12/20 04:17",
+  "last_updated": "2026/12/20 05:17",
   "items": [
     {
-      "headline_zh": "CNN稱川普言論引發台灣主權疑慮 地緣風險升溫",
-      "impact_zh": "據CNN報導，相關言論引發外界對美台政策預期的動搖，可能加劇台海地緣政治風險與市場波動。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普言論再掀地緣爭議：台灣地位成焦點",
+      "impact_zh": "據CNN報導，川普發言引發市場對美中台關係重估，使外資避險情緒升高並增添台股波動。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台股大盤",
-        "地緣政治概念"
+        "外資權值股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
     },
     {
-      "headline_zh": "德媒指川普稱台灣晶片為中國製造 半導體鏈受測",
-      "impact_zh": "德國之聲引述川普發言，若將台灣晶片歸類，恐涉及關稅或出口管制變數，引發晶片供應鏈疑慮。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "稱台製晶片為中國造 川普言論震動半導體",
+      "impact_zh": "德國之聲引述川普說法，引發半導體供應鏈對未來產地認定與潛在貿易審查的擔憂。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "電子代工"
+        "晶圓代工"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:53:36 GMT"
     },
     {
-      "headline_zh": "路透：美擬延長小型進口商川普關稅退稅期限",
-      "impact_zh": "路透指出美政府放寬退稅時限，有助減輕中小型進口業者現金流壓力，緩和通膨與貿易成本。",
+      "headline_zh": "美延長小進口商關稅退稅 舒緩中小型成本壓力",
+      "impact_zh": "路透指出美方延長退稅措施，有助改善中小型進口商現金流，對部分貿易鏈形成緩衝。",
       "sentiment": "偏多題材",
       "sectors": [
-        "零售進口",
-        "物流航運"
+        "進出口貿易",
+        "零售消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "美智庫籲川普切勿因美中峰會延宕對台軍售",
-      "impact_zh": "傳統基金會發文呼籲確保軍售進度，軍工供應鏈動向與美台戰略協同受市場高度矚目。",
+      "headline_zh": "智庫示警美台軍售進度 促川普勿因會談延宕",
+      "impact_zh": "傳統基金會呼籲維持既定交付進度，帶動市場對區域防衛需求及國防預算規模的關注。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "軍工航太",
-        "國防概念股"
+        "地緣國防"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
       "pubDate": "Sat, 19 Dec 2026 14:03:16 GMT"
     },
     {
-      "headline_zh": "底特律新聞：美威脅加徵加拿大汽車五成關稅",
-      "impact_zh": "據外媒報導，若對加拿大課徵高額關稅，北美汽車供應鏈成本將飆升，打擊跨境製造商毛利。",
+      "headline_zh": "美對加國祭50%車稅威脅 北美汽車鏈拉警報",
+      "impact_zh": "底特律新聞報導期限將近，關稅陰影加劇整車製造商與零組件跨境運作的營運壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "汽車零組件",
-        "北美供應鏈"
+        "汽車製造",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR092M1lvNVp0RnZZVUszbnNNVU1mcHpMYzB6WGwzRDJoSkFhdmpFelhoMUh2UGRid2V3TjhhTGdsLUxvaHlEMjhlRDdxdGJkVWdPb29PUUlIaXNKLWt4UXlnZ3hjUElJTk4zWHNNc1RCQ1hUS3dzRXZkcVZEakZRRGhhQkxiaXB6eExoa3FyWWVhOE93VGJvTUQ2SmszdnZqMGI5cDJyTXFLVWRGelhNVlk3RnZnNHRnbkRzb1NWdTY3X1RjeGhTVmxmSURJQy13?oc=5",
       "pubDate": "Sat, 19 Dec 2026 19:45:00 GMT"
     },
     {
-      "headline_zh": "台北時報：外交部嚴正反駁川普晶片言論",
-      "impact_zh": "外交部出面澄清半導體自主定位，降低市場對台灣關鍵晶片產能定位混淆帶來的政策外溢風險。",
+      "headline_zh": "川習會幾未談及台灣 雙邊關係暫留模糊空間",
+      "impact_zh": "台北時報報導川普表示會中鮮少論及台灣，短期淡化衝突升溫風險，但政策不確定性猶存。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "政府政策"
+        "美中貿易",
+        "台股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1scGhjMWNYVHRiMm9tUmkyeVdkdjQwSDIxR0FJaXp6WnU2cFZ1bU5idjljNDZHTVdUZ1hneEZyMjB5a29vLTBTYWhYQXl1SUhMT3RGcXNJRmVVNmpsN1BRaWdDRHF6OUp6b3M0d1lZRWs2RFprMHp5Y3J3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FS0N6QU80QVRIb3VNalRURF8zLXJUdHJyYllldTNFWXZZTW1jczV3LVp1YlBOM3Jmak1uZVBUVzhiLW4yX3FwVlktaGpON19tVl9zSDRGRmJXLUwwRUFaQkZaSm8wWEtycW1tOXB0NjJpYnB3RnJFbXNn?oc=5",
       "pubDate": "Sat, 19 Dec 2026 16:00:00 GMT"
     }
   ]

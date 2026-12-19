@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/19 21:30",
+  "last_updated": "2026/12/19 22:18",
   "items": [
     {
-      "headline_zh": "外媒指川普稱台晶片為中製 引發市場震動",
-      "impact_zh": "外媒報導相關言論，引發市場對半導體供應鏈認定與地緣政治關稅風險之憂慮。",
+      "headline_zh": "川普稱台灣晶片是中國製 引發地緣政治焦慮",
+      "impact_zh": "依據德國之聲報導，相關說法模糊地緣政治界線，加劇投資人對半導體供應鏈及關稅風險的擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美中台關係"
+        "美中地緣概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:49:44 GMT"
     },
     {
-      "headline_zh": "美擴大川普關稅退稅範圍 緩解小進口商壓力",
-      "impact_zh": "據路透報導，退稅擴大有助中小貿易商降低資金成本，提振相關進口供應鏈動能。",
+      "headline_zh": "美同意擴大川普關稅退稅 緩解中小型進口商壓力",
+      "impact_zh": "路透社指出政府將延長關稅退稅給小型進口商，有助改善企業營運現金流並降低成本壓力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "進口零售",
-        "關稅概念股"
+        "進出口貿易",
+        "零售與民生消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "彭博：美法官裁定川普關稅集體訴訟應退款",
-      "impact_zh": "法官判定需退稅，若裁決確定將減輕進口企業成本，但可能對政府財政造成負擔。",
+      "headline_zh": "法官裁定川普關稅退稅案 企業集體訴訟獲進展",
+      "impact_zh": "彭博報導法官在集體訴訟中命令進行關稅退款，可能對聯邦財政形成負擔並牽動企業獲利預期。",
       "sentiment": "偏多題材",
       "sectors": [
         "關稅概念股",
-        "美股大盤"
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
       "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
     },
     {
-      "headline_zh": "衛報：美方澄清中方曲解川普涉台發言",
-      "impact_zh": "美方反駁北京說法以平息台灣輿論，市場對政策轉向之恐慌情緒暫獲緩解。",
+      "headline_zh": "美方澄清川普言論遭中方誤引 試圖安撫台灣情緒",
+      "impact_zh": "衛報報導美方指北京引述不實，市場持續觀察官方立場與台海局勢對科技股評價的後續效應。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "台股大盤"
+        "美中地緣概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
       "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
     },
     {
-      "headline_zh": "美聯社：國務院駁斥習川會後涉台引述",
-      "impact_zh": "國務院正式出面駁斥北京說法，降低地緣政治誤判疑慮，投資人聚焦實質政策動向。",
+      "headline_zh": "美國務院駁斥習川會發言記載 外交角力轉趨激烈",
+      "impact_zh": "美聯社報導美方駁斥中方對晚宴發言的說法，雙方論述分歧顯示雙邊經貿政策與科技管制仍存變數。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台美供應鏈",
-        "美中貿易概念股"
+        "科技權值股",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
       "pubDate": "Fri, 18 Dec 2026 17:17:00 GMT"
     },
     {
-      "headline_zh": "美之音：美官員指北京不實引述川普談話",
-      "impact_zh": "美方官員透過媒體再度澄清，凸顯美中輿論攻防，市場多持觀望態度待情勢明朗。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "外媒關注晶片產地爭議 亞洲供應鏈面臨定價重估",
+      "impact_zh": "日本時報報導標籤化爭議加劇亞洲供應鏈不確定性，市場評估可能衍生的貿易合規與稅務風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "美中貿易概念股",
-        "外匯市場"
+        "台積電/半導體",
+        "電子代工"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVC1OcGZERGJCQ2FoWnVpSkJKOTJMWFd2NWt0Tm5NLWxBQzlYT294WlBWZHJWNXdUaURDQmZIZDZ4bjhqWlY5c0hrVW5JOFNjQ0ltcVJkSlNkc2s5dUpTaXp0TWdTUHB4RTM0T1NGNTJpWUtNdHhmblJrR2t6LVNrUHI1LWdBNjRHQUJPZV9DcXEya20zOXFjS082ZVBkWjVWWEx3WDUxMVJjc0xTcTY2aFpoONIBtgFBVV95cUxPZDU4SHJqMjJJanlJNnpfRVRLMS1CLVY3S0lCTWdTZ0RaUTJmUVhsaE8xa1VWMXBzTHRVMDhzUnlfb0s2eC01OEN4YzNINXd1OXFVSUpOV2xUV09fMXZFWUgxN2lFYko5Y2FXR1BNZWJwNVdiakFoeTcxZ2RHeDVaTmphWmJjR2dfRmN1a0tCOGdYR2UtQ0hrRUJpTlJxWlU0ZzJFaGhKdnFaTnJlc0Z0emdsSy1Cdw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 19:45:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ21wTVo4T3RMMkk5SHlCTm5VQnVERFlfVndvaVpWY0drNTNITWFPZ2txWkpWTXVaRnZnS0VHc0xlUEFWcDdlN2V0N0Z6QUd2SEoySTRGS3hqTjEzWE9RaVpaSWxvYzhfaEo5NHBTakVCeXJjWU0ySU9SaW9CRFJRZmE1d2NGdGtWdXJlQ2FqSQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 02:37:00 GMT"
     }
   ]
 }

@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/19 15:37",
+  "last_updated": "2026/12/19 18:18",
   "items": [
     {
-      "headline_zh": "DW報導川普稱台灣晶片為中國製",
-      "impact_zh": "德媒指川普言論引發晶片地緣歸屬疑慮，市場聚焦半導體供應鏈政策風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "美中台地緣政治"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:47:46 GMT"
-    },
-    {
-      "headline_zh": "路透：美同意擴大川普關稅退稅",
-      "impact_zh": "路透報導美政府擴大小型進口商退稅，有助緩解部分零售進口商的成本壓力。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "進出口貿易",
-        "零售消費"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
-    },
-    {
-      "headline_zh": "衛報：美指中方誤引川普涉台言論",
-      "impact_zh": "衛報指美方澄清中方說法，市場觀望美中言詞交鋒，實質政策走向仍待觀察。",
+      "headline_zh": "台製晶片變中國製？川普狂言引爆半導體戰火",
+      "impact_zh": "德媒報導川普將台製晶片歸為中國製，市場關注地緣政治風險及未來潛在關稅與供應鏈壁壘。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美中台地緣政治",
-        "台股大盤"
+        "台積電/半導體",
+        "美中供應鏈"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:10:07 GMT"
     },
     {
-      "headline_zh": "彭博：法官裁定川普關稅集體訴訟退稅",
-      "impact_zh": "彭博報導法官裁定進口商關稅退款，市場評估可能削弱保護主義關稅實際衝擊。",
+      "headline_zh": "法官裁定川普關稅退稅！進口商迎資金及法律利多",
+      "impact_zh": "彭博報導法官下令退還關稅，若判決確立將減輕部分受波及企業成本，但美政府仍持反對立場。",
       "sentiment": "偏多題材",
       "sectors": [
         "關稅概念股",
-        "跨國供應鏈"
+        "跨國零售/進口商"
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
       "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
     },
     {
-      "headline_zh": "PIIE評川普產能過剩關稅論",
-      "impact_zh": "智庫報告質疑川普產能過剩關稅策略，凸顯美期中選舉前的潛在貿易政策變數。",
+      "headline_zh": "美中涉台各說各話，美方駁斥中方轉述川普言論",
+      "impact_zh": "PBS指出美方反駁中方對川普涉台言論之說法，台海政策不確定性使避險情緒升溫。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "外匯/避險資產"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmlGRzM1U0luY21aNVhtWmpVRU9pN3laVDdHY1o4WENkRFpCVHBqeEJ2dHNMQUZ4aC10WnY0ekZVbWUwUkc5SHlHenQtTXdYSHdmd19QWlZuTWxRRzFmYWZFZ0lvQkE4dGZhZEUwN1NDWVhSS2MwaFE4a3pqcGZpcUdWR2l5MVI1SE1qdGFrX0NjdmI0dmhfYlpfMTUwd3FjR1J5UGt3STNHX0hyb0xuekRBcl83WjYwcUNBU3F3?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:23:08 GMT"
+    },
+    {
+      "headline_zh": "美延長小型進口商關稅退稅，中小企業獲喘息空間",
+      "impact_zh": "路透指出美方延長退稅程序，有助緩解小型進口商現金流壓力，降溫貿易壁壘造成的衝擊。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "中小企業",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
+    },
+    {
+      "headline_zh": "川習會言論惹惱台灣，美官方急滅火稱中方曲解",
+      "impact_zh": "衛報報導台灣對川普言論表達不滿，美方緊急澄清，地緣政治矛盾讓外資對台資產轉趨審慎。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "全球貿易",
-        "關稅概念股"
+        "台股大盤",
+        "台積電/半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
+    },
+    {
+      "headline_zh": "智庫批川普關稅論述，期中選舉政策風險籠罩市場",
+      "impact_zh": "彼得森智庫分析關稅政策將推升美國內部通膨並干擾貿易，加深市場對未來經貿政策的擔憂。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "通膨/美債",
+        "全球貿易概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
       "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "headline_zh": "聚焦台灣：川普稱與習晚宴少提台灣",
-      "impact_zh": "據中央社外電，川普表示晚宴少談台灣並盼和平，短線或略為緩和地緣政治焦慮。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美中台地緣政治",
-        "台股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1veXdGc1MtaGtuOHpUdHFsRGF0aGg1LVBNbk1NYi1aRklkWnVPZ0VvaDlhMkF1MG1reUMxNHJyZklkT2ZVVmhYbE9Kc1VVUjJZRG42QU52aw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 04:35:00 GMT"
     }
   ]
 }

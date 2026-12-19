@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/19 19:17",
+  "last_updated": "2026/12/19 21:30",
   "items": [
     {
-      "headline_zh": "川普稱台灣晶片是中國製引爆爭議",
-      "impact_zh": "此番言論引發地緣政治擔憂，市場關注是否影響半導體供應鏈及關稅政策走向。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "外媒指川普稱台晶片為中製 引發市場震動",
+      "impact_zh": "外媒報導相關言論，引發市場對半導體供應鏈認定與地緣政治關稅風險之憂慮。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美中關係"
+        "美中台關係"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:10:07 GMT"
+      "pubDate": "Sat, 19 Dec 2026 00:49:44 GMT"
     },
     {
-      "headline_zh": "美法官下令退還川普關稅 集體訴訟獲勝",
-      "impact_zh": "司法判決要求退稅，可能減輕受關稅衝擊企業之成本負擔，提振相關業者財務預期。",
+      "headline_zh": "美擴大川普關稅退稅範圍 緩解小進口商壓力",
+      "impact_zh": "據路透報導，退稅擴大有助中小貿易商降低資金成本，提振相關進口供應鏈動能。",
       "sentiment": "偏多題材",
       "sectors": [
-        "關稅概念股",
-        "美股進出口商"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
-    },
-    {
-      "headline_zh": "美同意擴大川普關稅退稅至小型進口商",
-      "impact_zh": "退稅範圍擴大有助中小企業緩解資金流動性壓力，降低營運成本雜音。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "關稅概念股",
-        "零售貿易"
+        "進口零售",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "美官方駁斥北京扭曲川普涉台言論",
-      "impact_zh": "美方出面澄清有助降低外交誤判風險，暫時緩解半導體及兩岸市場避險情緒。",
+      "headline_zh": "彭博：美法官裁定川普關稅集體訴訟應退款",
+      "impact_zh": "法官判定需退稅，若裁決確定將減輕進口企業成本，但可能對政府財政造成負擔。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "關稅概念股",
+        "美股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 22:02:06 GMT"
+    },
+    {
+      "headline_zh": "衛報：美方澄清中方曲解川普涉台發言",
+      "impact_zh": "美方反駁北京說法以平息台灣輿論，市場對政策轉向之恐慌情緒暫獲緩解。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中關係"
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
       "pubDate": "Fri, 18 Dec 2026 21:12:00 GMT"
     },
     {
-      "headline_zh": "美務院澄清川習會川普涉台發言爭議",
-      "impact_zh": "官方針對高層會晤發言進行說明，降低兩大經濟體在貿易與科技領域的緊張預期。",
+      "headline_zh": "美聯社：國務院駁斥習川會後涉台引述",
+      "impact_zh": "國務院正式出面駁斥北京說法，降低地緣政治誤判疑慮，投資人聚焦實質政策動向。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美中關係",
-        "全球科技股"
+        "台美供應鏈",
+        "美中貿易概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
       "pubDate": "Fri, 18 Dec 2026 17:17:00 GMT"
     },
     {
-      "headline_zh": "日媒跟進報導川普晶片歸屬說擾動市場",
-      "impact_zh": "國際媒體持續聚焦供應鏈主權爭端，晶片產業政策與地緣風險仍具不確定性。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "美之音：美官員指北京不實引述川普談話",
+      "impact_zh": "美方官員透過媒體再度澄清，凸顯美中輿論攻防，市場多持觀望態度待情勢明朗。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "亞洲科技股"
+        "美中貿易概念股",
+        "外匯市場"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ21wTVo4T3RMMkk5SHlCTm5VQnVERFlfVndvaVpWY0drNTNITWFPZ2txWkpWTXVaRnZnS0VHc0xlUEFWcDdlN2V0N0Z6QUd2SEoySTRGS3hqTjEzWE9RaVpaSWxvYzhfaEo5NHBTakVCeXJjWU0ySU9SaW9CRFJRZmE1d2NGdGtWdXJlQ2FqSQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 02:37:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVC1OcGZERGJCQ2FoWnVpSkJKOTJMWFd2NWt0Tm5NLWxBQzlYT294WlBWZHJWNXdUaURDQmZIZDZ4bjhqWlY5c0hrVW5JOFNjQ0ltcVJkSlNkc2s5dUpTaXp0TWdTUHB4RTM0T1NGNTJpWUtNdHhmblJrR2t6LVNrUHI1LWdBNjRHQUJPZV9DcXEya20zOXFjS082ZVBkWjVWWEx3WDUxMVJjc0xTcTY2aFpoONIBtgFBVV95cUxPZDU4SHJqMjJJanlJNnpfRVRLMS1CLVY3S0lCTWdTZ0RaUTJmUVhsaE8xa1VWMXBzTHRVMDhzUnlfb0s2eC01OEN4YzNINXd1OXFVSUpOV2xUV09fMXZFWUgxN2lFYko5Y2FXR1BNZWJwNVdiakFoeTcxZ2RHeDVaTmphWmJjR2dfRmN1a0tCOGdYR2UtQ0hrRUJpTlJxWlU0ZzJFaGhKdnFaTnJlc0Z0emdsSy1Cdw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 19:45:19 GMT"
     }
   ]
 }

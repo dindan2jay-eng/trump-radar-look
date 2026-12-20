@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026/12/20 08:14",
+  "last_updated": "2026/12/20 09:37",
   "items": [
     {
-      "headline_zh": "川普把台灣晶片當中國製？台廠地緣風險炸裂",
-      "impact_zh": "若台製晶片被歸類為中國製，恐面臨額外關稅與出口禁令，重挫半導體供應鏈估值。",
+      "headline_zh": "德媒指川普稱台灣晶片為中國製造",
+      "impact_zh": "外媒報導若遭歸類將面臨對中高關稅風險，引發半導體供應鏈地緣政治疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
         "關稅概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ21wTVo4T3RMMkk5SHlCTm5VQnVERFlfVndvaVpWY0drNTNITWFPZ2txWkpWTXVaRnZnS0VHc0xlUEFWcDdlN2V0N0Z6QUd2SEoySTRGS3hqTjEzWE9RaVpaSWxvYzhfaEo5NHBTakVCeXJjWU0ySU9SaW9CRFJRZmE1d2NGdGtWdXJlQ2FqSQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 02:37:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:10:07 GMT"
     },
     {
-      "headline_zh": "川普口誤定調台灣屬中？市場緊盯白宮真意",
-      "impact_zh": "發言引發美台政策轉向疑慮，牽動台海地緣政治溢價與外資在台資產布局意願。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "外匯/台幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
-    },
-    {
-      "headline_zh": "對加拿大揮50%關稅重拳！北美車鏈皮皮挫",
-      "impact_zh": "高額關稅最後通牒逼近，美加跨境汽車供應鏈恐中斷，推升整車製造成本。",
+      "headline_zh": "美對加汽車祭50%關稅威脅逼近",
+      "impact_zh": "媒體指出高關稅若成真，將衝擊北美汽車零組件供應鏈與車廠獲利表現。",
       "sentiment": "偏空警訊",
       "sectors": [
         "汽車零組件",
-        "美股車廠"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR092M1lvNVp0RnZZVUszbnNNVU1mcHpMYzB6WGwzRDJoSkFhdmpFelhoMUh2UGRid2V3TjhhTGdsLUxvaHlEMjhlRDdxdGJkVWdPb29PUUlIaXNKLWt4UXlnZ3hjUElJTk4zWHNNc1RCQ1hUS3dzRXZkcVZEakZRRGhhQkxiaXB6eExoa3FyWWVhOE93VGJvTUQ2SmszdnZqMGI5cDJyTXFLVWRGelhNVlk3RnZnNHRnbkRzb1NWdTY3X1RjeGhTVmxmSURJQy13?oc=5",
       "pubDate": "Sat, 19 Dec 2026 19:45:00 GMT"
     },
     {
-      "headline_zh": "川普稱川習會沒談台灣，打臉北京促降溫",
-      "impact_zh": "淡化美中私下交易傳聞，顯示短期未將台灣做為談判讓步籌碼，稍緩市場緊繃情勢。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "地緣政治題材",
-        "美中概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWVxRGdZYVUycGpoQzlCMmR1LVd5U2k1WUhqa0Y0aVZEVGVNV2lkdWJULW8yU3QxdDJQcVRlanVLclNET1FtYjB1dUVCc2pZSnEybFNVNFFWTTA5anM4UHN6eEdwZEwwTkhDakxWQVl6aTJNMldCZWZJa0xnZnE5QmR6TQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 21:10:06 GMT"
-    },
-    {
-      "headline_zh": "美國延長小進口商關稅退款，通膨鬆口氣",
-      "impact_zh": "退稅展延有助緩解中小型企業資金鏈壓力，降低輸入型通膨直接轉嫁消費端的衝擊。",
+      "headline_zh": "美延長小型進口商關稅退稅期限",
+      "impact_zh": "路透報導美方放寬退稅，有助減輕中小型零售與貿易商現金流壓力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "零售消費",
-        "美債"
+        "零售貿易",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "智庫籲對台軍售勿停擺，軍工買盤拉警報",
-      "impact_zh": "若美中談判導致對台軍售延宕，將壓抑國防供應鏈出貨動能並拉長營收認列週期。",
+      "headline_zh": "CNN質疑川普發言模糊台灣定位",
+      "impact_zh": "美媒分析此言論引發台海戰略模糊政策動向揣測，加劇外資觀望情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "軍工概念股",
-        "航太防衛"
+        "台股大盤",
+        "外匯市場"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
+    },
+    {
+      "headline_zh": "川習會幾未談台灣？川普說法引關注",
+      "impact_zh": "報導指出元首會晤未深談台灣議題，短期降低地緣政治衝突急迫性。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "地緣政治"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FS0N6QU80QVRIb3VNalRURF8zLXJUdHJyYllldTNFWXZZTW1jczV3LVp1YlBOM3Jmak1uZVBUVzhiLW4yX3FwVlktaGpON19tVl9zSDRGRmJXLUwwRUFaQkZaSm8wWEtycW1tOXB0NjJpYnB3RnJFbXNn?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "headline_zh": "美智庫示警峰會不應延宕對台軍售",
+      "impact_zh": "智庫呼籲維持國防交付進度，軍工供應鏈與區域防衛預算能見度受檢視。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "國防軍工",
+        "航太概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
       "pubDate": "Sat, 19 Dec 2026 14:03:16 GMT"

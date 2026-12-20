@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/20 21:36",
+  "last_updated": "2026/12/20 22:37",
   "items": [
     {
-      "headline_zh": "德媒指川普稱台灣晶片為中國製",
-      "impact_zh": "據DW報導，若台製晶片被視為陸製，可能引發關稅與出口管制風險，衝擊晶圓代工供應鏈。",
+      "headline_zh": "川普失言稱台晶片為中製",
+      "impact_zh": "將台灣晶片歸類為中國製造，引發地緣政治焦慮與半導體供應鏈遭加徵關稅之擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "電子代工"
+        "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:10:07 GMT"
     },
     {
-      "headline_zh": "CNN關注川普發言是否將台灣劃入中國",
-      "impact_zh": "據CNN報導，發言引發美台關係與地緣政治疑慮，外資可能短線提升台海地緣風險溢價。",
+      "headline_zh": "千億關稅退款打擊政府財政",
+      "impact_zh": "政府退稅金額達千億美元，恐加劇美國財政赤字壓力並牽動債券市場殖利率走勢。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台股大盤",
-        "外資動向"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
-    },
-    {
-      "headline_zh": "美媒揭美政府退還關稅突破千億美元",
-      "impact_zh": "據ABC報導，高額關稅退稅有助緩解受影響進口商的現金流壓力，但凸顯貿易政策爭議。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "進出口貿易",
-        "零售通路"
+        "美債",
+        "進出口貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
       "pubDate": "Sun, 20 Dec 2026 09:17:40 GMT"
     },
     {
-      "headline_zh": "路透：美擴大中小進口商關稅退款",
-      "impact_zh": "據路透報導，退稅政策展延有助中小企業減輕營運成本，短期改善供應鏈資金流轉速度。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "中小企業",
-        "航運/物流"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
-    },
-    {
-      "headline_zh": "底特律新聞：美對加汽車恐徵50%關稅",
-      "impact_zh": "據底特律新聞報導，若北美車用供應鏈加徵高關稅，將推升成本並干擾跨境零組件配送。",
+      "headline_zh": "加國汽車遭威脅課50%重稅",
+      "impact_zh": "若開徵高額關稅將重擊北美汽車供應鏈整合模式，衝擊傳統車廠獲利與營運預期。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "汽車零組件",
-        "北美供應鏈"
+        "汽車製造",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR092M1lvNVp0RnZZVUszbnNNVU1mcHpMYzB6WGwzRDJoSkFhdmpFelhoMUh2UGRid2V3TjhhTGdsLUxvaHlEMjhlRDdxdGJkVWdPb29PUUlIaXNKLWt4UXlnZ3hjUElJTk4zWHNNc1RCQ1hUS3dzRXZkcVZEakZRRGhhQkxiaXB6eExoa3FyWWVhOE93VGJvTUQ2SmszdnZqMGI5cDJyTXFLVWRGelhNVlk3RnZnNHRnbkRzb1NWdTY3X1RjeGhTVmxmSURJQy13?oc=5",
       "pubDate": "Sat, 19 Dec 2026 19:45:00 GMT"
     },
     {
-      "headline_zh": "智庫批評產能過剩關稅是選舉操作",
-      "impact_zh": "據彼得森智庫分析，以產能過剩為由加徵關稅多涉期中選舉考量，實際執行度仍待觀察。",
+      "headline_zh": "中小型進口商獲關稅退款展延",
+      "impact_zh": "擴大退稅範圍短期減輕中小企業資金週轉成本，對民生進口消費股形成邊際利多。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "零售消費",
+        "航運物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
+    },
+    {
+      "headline_zh": "白宮政策疑慮引發台韓反彈",
+      "impact_zh": "政策不確定性干擾亞洲晶片重鎮，市場重新評估外資對台韓科技供應鏈的曝險部位。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "亞洲科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm5XRnliQ2RIeWFqRFRBWmdObDI4SzZCczMtcVBQYjFGR290d3ozbnNIYkM5bmZ4WWRCNHRKQ0VFMjdtQlZHMDIwSFNXME1zbE1yUVNJb2xDTlhsbXF3MVBiVUdiVnZDdm9xOS1yM1ZOeXZacno4Zml0ZVJiMW5KWDA1SUU3Y3FOLUFEZmo0eXpyWEY5aTJVc3I3cTZQMWs3elIxTklyak1TWEhzaFpEM3ZJeDRhY2RiTVUycFRKOHE5Z0NMVFBsdnFR?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 07:52:21 GMT"
+    },
+    {
+      "headline_zh": "川普語意模糊試探台海紅線",
+      "impact_zh": "涉台言論被視為對中談判籌碼，加深地緣政治風險溢價，資金傾向短線避險觀望。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "傳統製造業",
-        "原物料"
+        "台積電/半導體",
+        "大盤指數"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0ZCdkJVNnc2SXY4Vm51bVNOYUs3dXVCV2c0Q3dOYmF6ZVExdFhtTDFNYk1XM0xvRklVUl90UlBwRmsxVEdMTFdUbjdpQTRpbFdQVHBHOVhSYWx6ay1LYmtCa2FVNXVkYl9fMUZJdGFsaEdTWE9QNHBaZ2JkVjdqdk0yek1EeWtYNlVvcm5FdFRzNFRBNXBWcUx0RWRnRFhuenJPVUhhYzlTSnNNcU1J?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 14:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
     }
   ]
 }

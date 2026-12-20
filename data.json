@@ -1,69 +1,74 @@
 {
-  "last_updated": "2026/12/21 05:32",
+  "last_updated": "2026/12/21 06:27",
   "items": [
     {
-      "headline_zh": "川普擬向60貿易國開鍘全面性關稅",
-      "impact_zh": "據ABC報導，大規模關稅若落實恐重創全球供應鏈，引發輸入型通膨與貿易戰升溫疑慮。",
+      "headline_zh": "川普擬向60貿易國開鍘，全球供應鏈皮繃緊",
+      "impact_zh": "ABC指出川普將擴大關稅清單，若全面實施恐推升通膨並打擊全球出口貿易。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "全球航運",
-        "出口製造業"
+        "航運物流",
+        "全球出口"
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
       "pubDate": "Sun, 20 Dec 2026 10:09:36 GMT"
     },
     {
-      "headline_zh": "台製晶片被稱中國製引發市場震動",
-      "impact_zh": "據DW報導，此番發言引發市場對美方地緣政治定位及半導體供應鏈政策走向的高度關注。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川普稱台製晶片是中國製，DW示警地緣風險",
+      "impact_zh": "德國之聲引述發言，市場擔憂半導體被納入對中科技制裁或遭課徵額外關稅。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "晶圓代工"
+        "晶圓代工",
+        "美科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
       "pubDate": "Sat, 19 Dec 2026 19:10:19 GMT"
     },
     {
-      "headline_zh": "美延長川普關稅退稅造福小型進口商",
-      "impact_zh": "據路透報導，退稅政策延長有助緩解中小型企業資金壓力，降低進口端的營運成本負擔。",
+      "headline_zh": "美延長小型進口商退稅，路透看好現金流緩解",
+      "impact_zh": "路透報導美國放寬關稅退款期限，直接減輕中小型貿易商流動性與成本壓力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "小型進口商",
-        "零售消費"
+        "零售通路",
+        "進出口貿易",
+        "中小企業"
       ],
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
       "pubDate": "Fri, 18 Dec 2026 23:15:03 GMT"
     },
     {
-      "headline_zh": "言論遭疑涉台立場外媒緊盯地緣風險",
-      "impact_zh": "據CNN報導，發言觸及敏感地緣政治神經，國際投資人正評估區域安全與科技供應鏈穩定性。",
+      "headline_zh": "川普暗示台灣屬中國？CNN質疑模糊政策動搖",
+      "impact_zh": "CNN分析言論可能動搖美台防衛與經貿默契，引發台海資產風險溢價上升。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台股大盤",
-        "國防航太"
+        "外匯/新台幣",
+        "地緣政治概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
     },
     {
-      "headline_zh": "中國製言論掀反彈美政策走向受矚",
-      "impact_zh": "據中央日報報導，相關言論引發各方反彈，市場觀望美方後續科技管制政策是否產生質變。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "韓媒看川普發言惹議，牽動美韓半導體供應鏈",
+      "impact_zh": "韓媒關注產地爭議對亞洲科技鏈的波及效應，牽動晶圓代工版圖與訂單走向。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "半導體設備",
-        "科技硬體"
+        "記憶體/晶圓",
+        "亞洲科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm5XRnliQ2RIeWFqRFRBWmdObDI4SzZCczMtcVBQYjFGR290d3ozbnNIYkM5bmZ4WWRCNHRKQ0VFMjdtQlZHMDIwSFNXME1zbE1yUVNJb2xDTlhsbXF3MVBiVUdiVnZDdm9xOS1yM1ZOeXZacno4Zml0ZVJiMW5KWDA1SUU3Y3FOLUFEZmo0eXpyWEY5aTJVc3I3cTZQMWs3elIxTklyak1TWEhzaFpEM3ZJeDRhY2RiTVUycFRKOHE5Z0NMVFBsdnFR?oc=5",
       "pubDate": "Sun, 20 Dec 2026 07:52:21 GMT"
     },
     {
-      "headline_zh": "台積電晶片被稱中國製美股社群熱議",
-      "impact_zh": "據Yahoo財經報導，言論直接點名晶圓龍頭，牽動華爾街對半導體關稅與禁令擴大的擔憂。",
+      "headline_zh": "川普點名台積電晶片涉中，美媒評估關稅衝擊",
+      "impact_zh": "Yahoo Finance報導凸顯高階晶片恐成政治籌碼，市場關注晶片法案與毛利受壓。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美股ADR"
+        "AI伺服器",
+        "美科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcG9NNkJUeWNRQm1KNUhjZE9nRmJWX2dIa1FMUnVMQm5DM2twT1pjeU9kRzlLR0s0OWl3YndISjdPQV9BQ0dLYjRydlRXaHpETXVIWlRhUkdYMm56MEVhcG84ZGF2SXlRc3VtbEQ4UUNKS0h0d3E4R1llelhRLTVBNHh5NmhreTRXYVMzdVhEaUxxSFd1Y180OWtB?oc=5",
       "pubDate": "Sun, 20 Dec 2026 14:37:05 GMT"

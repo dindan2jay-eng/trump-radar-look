@@ -1,70 +1,69 @@
 {
-  "last_updated": "2026/12/21 07:27",
+  "last_updated": "2026/12/21 08:36",
   "items": [
     {
-      "headline_zh": "關稅大刀砍向60國！川普全面開戰全球供應鏈",
-      "impact_zh": "全面課稅恐大幅推升全球通膨，壓抑跨國貿易動能，重擊出口導向型市場。",
+      "headline_zh": "川普擬向60貿易夥伴開鍘全面關稅",
+      "impact_zh": "ABC新聞指出川普計劃擴大關稅對象，引發市場對全球供應鏈成本與通膨升溫的擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "航運/物流",
+        "全球航運",
         "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
       "pubDate": "Sun, 20 Dec 2026 10:09:36 GMT"
     },
     {
-      "headline_zh": "台灣被歸類成中國？川普模糊定位震撼台海",
-      "impact_zh": "地緣政治定調模糊，恐拉高台灣主權風險溢價，引發外資短線避險情緒。",
+      "headline_zh": "川普稱台製晶片為中國製造引發爭議",
+      "impact_zh": "德國之聲報導川普言論，市場關注這是否暗示未來可能面臨與中國相同的半導體關稅限制。",
       "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "外匯/新台幣",
-        "國防軍工"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
-    },
-    {
-      "headline_zh": "台灣晶片變中國製？川普狂言恐埋關稅伏筆",
-      "impact_zh": "若台製晶片被實質比照中製商品課稅，半導體供應鏈成本將面臨重組風險。",
-      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
         "電子代工"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:10:07 GMT"
+      "pubDate": "Sat, 19 Dec 2026 19:10:19 GMT"
     },
     {
-      "headline_zh": "點名台積電晶片屬中國！供應鏈政策風險陡增",
-      "impact_zh": "直接衝擊權值龍頭市場預期，恐牽動美廠補貼政策及後續科技管制範圍。",
+      "headline_zh": "CNN質疑川普將台灣視為中國一部分",
+      "impact_zh": "CNN報導引發地緣政治風險討論，市場密切觀察美國官方政策立場與外資在台股的布局動向。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "外匯/台幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
+    },
+    {
+      "headline_zh": "美媒稱川普指台積電晶片為中國製",
+      "impact_zh": "24/7 Wall St.指出相關言論可能對台積電赴美設廠進度與半導體供應鏈估值帶來不確定性。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美股科技股"
+        "美股晶片股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcG9NNkJUeWNRQm1KNUhjZE9nRmJWX2dIa1FMUnVMQm5DM2twT1pjeU9kRzlLR0s0OWl3YndISjdPQV9BQ0dLYjRydlRXaHpETXVIWlRhUkdYMm56MEVhcG84ZGF2SXlRc3VtbEQ4UUNKS0h0d3E4R1llelhRLTVBNHh5NmhreTRXYVMzdVhEaUxxSFd1Y180OWtB?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 14:37:05 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclRoaEkyNVRnNHhUMWJpSkRWQ1B4MnhQSUh6cjVybEdzUHhYQmRRdFBCMmRNZ3Q1TS1aSFZBOXFqbDNZYWpIRExlNjE1OGs1NEh3VVVNOVpYMWQ2b0hpY01wQnhoQ1BBaXlCakJnTEZ6aV8tWGw0VW9Hc2pPN2VIUVh1UzBLemJzNEJmTFJsMmt0QQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 14:37:00 GMT"
     },
     {
-      "headline_zh": "韓媒警戒川普狂言！亞太半導體政策全面承壓",
-      "impact_zh": "政策不確定性擴散至亞洲盟國，市場擔憂對美貿易順差國將成下一波施壓目標。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "韓媒指川普言論引發反彈與政策疑慮",
+      "impact_zh": "中央日報報導，若美國對台半導體政策收緊，恐加速全球晶圓代工與記憶體板塊的版圖重整。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "亞太供應鏈",
-        "台積電/半導體"
+        "台積電/半導體",
+        "記憶體/南韓半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm5XRnliQ2RIeWFqRFRBWmdObDI4SzZCczMtcVBQYjFGR290d3ozbnNIYkM5bmZ4WWRCNHRKQ0VFMjdtQlZHMDIwSFNXME1zbE1yUVNJb2xDTlhsbXF3MVBiVUdiVnZDdm9xOS1yM1ZOeXZacno4Zml0ZVJiMW5KWDA1SUU3Y3FOLUFEZmo0eXpyWEY5aTJVc3I3cTZQMWs3elIxTklyak1TWEhzaFpEM3ZJeDRhY2RiTVUycFRKOHE5Z0NMVFBsdnFR?oc=5",
       "pubDate": "Sun, 20 Dec 2026 07:52:21 GMT"
     },
     {
-      "headline_zh": "國際政界群起砲轟！地緣政治淪為交易籌碼",
-      "impact_zh": "川普將戰略議題轉化為經貿談判籌碼，拉高全球資本市場波動率及避險需求。",
+      "headline_zh": "英媒報導川普涉台言論遭各方抨擊",
+      "impact_zh": "獨立報報導各界批評聲浪，政界與分析師多認為言論屬於談判籌碼，短期內實質政策尚未落地。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "避險資產/黃金",
-        "台股大盤"
+        "台積電/半導體",
+        "國防軍工"
       ],
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnZIUDhaVjZ6SWpiMlJxLTJSb1ByaU1rTUpmZ3NHREpDbnhsOUhUTlUyMlFKQW1fXzBuSUFHd0YxSkotc2lmU0h6STlzM25RcWZmbU9hSEZjbHRHdjFScGhOa1NQajZWOS0wbmo4alBxdldDczI5V1ZKc2J3X3AxUktCY0RaajYwNWhLek9YRjJxSnhNODd3eENkQnNHMXZwdHV6WFRscUxYSkt4dUE?oc=5",
       "pubDate": "Sat, 19 Dec 2026 23:16:00 GMT"

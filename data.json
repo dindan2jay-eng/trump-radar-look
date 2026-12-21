@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/22 03:34",
+  "last_updated": "2026/12/22 04:27",
   "items": [
     {
-      "headline_zh": "川普硬扯台灣晶片中國造，政策風險炸裂",
-      "impact_zh": "將台灣半導體與中國混為一談，恐引發關稅或出口管制擴大之疑慮，直接牽動台股與半導體供應鏈神經。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普稱台灣晶片是中國製造？半導體政策引疑慮",
+      "impact_zh": "據美媒報導，此言論引發市場對美方對台半導體關稅與出口管制的政策不確定性擔憂。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中台地緣政治"
+        "美中台關係"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUQ1Mk9RY1RpM2VyckxwUGwtWUNTeXpGV3FZS1FjV3I1TEVtTzRIV3hZRUg0TXVicE1rUzV1bjlLUEpvYVhOUGZXWkQ4NTdfVFVwYUhtZWNadHNiMk5CYjRORjliUjhaZ3pyLXRkdVQ1bmdZRVJyRUtnMjRoazVreFdqUWJEamhDSXhtMnR1TlNEQVVlSzA0ZXlOSWN2bnAyMU5aMmVGWWxwZw?oc=5",
       "pubDate": "Mon, 21 Dec 2026 12:42:39 GMT"
     },
     {
-      "headline_zh": "川習會談話成羅生門，台方駁斥中方說法",
-      "impact_zh": "美中元首峰會對台論述分歧，地緣政治不確定性升高，外資對台海局勢與台股權值股避險情緒可能升溫。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "外匯/台幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80dEREVFNqVkQ3RFZrd25aSHFXUVRfcjd2QUljWHphTW9iTG1kN3pibDZ4WEVpSzRTSm9MRUJabEJYTElIMGxSc3RqblE0SjM1Wko4RXV2SUFZd0pHREh4SXNNRDk4YlVNOUJ4b0Z1MFlKUjJfeGdtb3IzSDc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 16:52:39 GMT"
-    },
-    {
-      "headline_zh": "法官打臉美政府，下令退還川普關稅款",
-      "impact_zh": "司法判決迫使政府退還巨額關稅，為進口商與跨國零售業注入資金活水，但恐衝擊美國財政收入預期。",
+      "headline_zh": "好市多藉關稅退稅降價！牛排濕紙巾全面讓利",
+      "impact_zh": "零售巨頭將退稅利差回饋消費者，有助緩解通膨壓力，並提升終端零售通路競爭力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "美股零售股",
-        "航運/物流",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVEc0cTFJcXRyTVRJaEJzYTUwNmhrdE5CUlUza3BTYm9tcFZhLWthQ2l0dlVQTUFfS1VRemU5QlJWN1NFcGhpd202YW9IR2NKbjFKaE5TSlYyVDdyNzBicjQ5SHkxUTZDTml5cGpiNU16eTdsTDlr?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 06:09:45 GMT"
-    },
-    {
-      "headline_zh": "好市多拿關稅退款砍售價，通膨有解？",
-      "impact_zh": "零售龍頭將關稅退款直接轉化為降價策略，有助壓低民生通膨預期，同時提振大型量販股營收動能。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "美股消費/零售",
-        "通膨概念"
+        "零售消費",
+        "民生通膨"
       ],
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTdITE1yTnpxSHJDQkJEdWVwc3dSZ1VWM1k2emNfTkdrVVViT0NpU3JEbEhlTGVaa3RQYkhhcElURVB4TDhvVk84YWlsZ0lIcUpGVlVaYjVISEMyXzRHRlQ0NTBhSjF0bTMxR3NwR2s2TXRmeTJGUW5RZUlrVHJ1UDUwNlFUTXktVjViamFmbU01Z9IBlwFBVV95cUxNelA2aVplaWVXRDk4T1ZfZVBqOGFjaXFtYm1YN01fWlpsU2F6OXFDT1lVcGwtMlZhZk5ib19SZFN5dTNPa081ZUFVTFFVMVBYOGdLVjVPSUVNai0wMjhxOS1maTBFWUJRS3VYMHlDMG03cUFkMEZxVER6QVFLVGNiNzJaRDY4UVFNNXppUElEanFHUUxPTnY0?oc=5",
       "pubDate": "Mon, 21 Dec 2026 17:45:58 GMT"
     },
     {
-      "headline_zh": "馬斯克大撒幣！SpaceX股權提前入帳",
-      "impact_zh": "SpaceX股票提前配發至川普倡導帳戶，帶動航太概念股與非上市獨角獸關注度，政商連動效應持續發酵。",
+      "headline_zh": "索尼贏得關稅退稅訴訟！法院駁回消費者分潤",
+      "impact_zh": "路透指出判決確立企業無須分攤退稅，保障進口品牌毛利，緩解跨國科技廠法規風險。",
       "sentiment": "偏多題材",
       "sectors": [
-        "太空科技概念股",
-        "特斯拉/馬斯克概念股"
+        "消費性電子",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 17:07:18 GMT"
+    },
+    {
+      "headline_zh": "川習會內容掀論戰！台灣官方駁斥中方通報",
+      "impact_zh": "外媒指美中台三方論述分歧，地緣政治雜音再度浮現，牽動外資對台股避險情緒。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "地緣政治",
+        "台股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80dEREVFNqVkQ3RFZrd25aSHFXUVRfcjd2QUljWHphTW9iTG1kN3pibDZ4WEVpSzRTSm9MRUJabEJYTElIMGxSc3RqblE0SjM1Wko4RXV2SUFZd0pHREh4SXNNRDk4YlVNOUJ4b0Z1MFlKUjJfeGdtb3IzSDc?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:52:39 GMT"
+    },
+    {
+      "headline_zh": "SpaceX股權提前入帳！川普帳戶計畫加速落地",
+      "impact_zh": "CNBC報導未上市航太龍頭股權直接注入個人帳戶，引發市場對航太與科技政策連動關注。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "低軌衛星/航太",
+        "科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WNmR6TmlXNDQ4d2lNVEYxazd6bnBOb0c1Y2hRempPWlVaejRmRTZNWjZPZndxSnRmTXdQcFl4cEVDeGtWTlRTcHA4Zlk0emt4ZlpiVWZhd0pmZlRPd2pWNnBGa1pfeGc5TkHSAW9BVV95cUxNbmZxM2pmV1RZVGtuc0YwWmwzT0djRllKTmpmbXVTMWl2eXFTUHJBTk53bUVxalRJUy1NMkIyTjJZRnRCTUV1dUxKVW9Yb1JoR2JPdW1XNHFKTktkQVUwZ0prUWY0dEZ2V0ViajVUWUk?oc=5",
       "pubDate": "Mon, 21 Dec 2026 16:34:10 GMT"
     },
     {
-      "headline_zh": "索尼擊潰關稅退款訴訟，廠商吞定紅利",
-      "impact_zh": "法院裁定跨國品牌無需與消費者瓜分關稅退稅，直接確立進口廠商利潤不被稀釋，有利硬體與消費電子獲利。",
+      "headline_zh": "馬斯克豪捐SpaceX股權！WSJ曝政商連結深化",
+      "impact_zh": "華爾街日報指出此舉深化政商資本同盟，使私人航太巨頭後續估值與監管政策成市場焦點。",
       "sentiment": "偏多題材",
       "sectors": [
-        "消費電子",
-        "跨國品牌股"
+        "低軌衛星/航太",
+        "美股科技"
       ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:07:18 GMT"
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 19:25:00 GMT"
     }
   ]
 }

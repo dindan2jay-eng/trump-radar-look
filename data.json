@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/21 16:13",
+  "last_updated": "2026/12/21 20:39",
   "items": [
     {
-      "headline_zh": "美法院裁定川普關稅需退款",
-      "impact_zh": "據保險期刊報導，法院判決要求退稅，為關稅政策帶來變數並牽動進口成本預期。",
+      "headline_zh": "川普隔空施壓降息3碼！美股期貨聞訊走揚",
+      "impact_zh": "市場對激進寬鬆預期升溫，短線提振流動性情緒，但實質政策路徑仍受制於通膨數據與聯準會獨立性。",
       "sentiment": "偏多題材",
       "sectors": [
-        "進出口貿易",
+        "美股期貨",
+        "科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 10:02:54 GMT"
+    },
+    {
+      "headline_zh": "把台灣晶片當中國製？川普狂言掀美台政策疑慮",
+      "impact_zh": "言論引發外界對未來半導體補貼與對台政策穩定性的擔憂，供應鏈地緣溢價與監管不確定性升高。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "晶圓代工"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 07:17:00 GMT"
+    },
+    {
+      "headline_zh": "口誤還是暗號？川普言論擾動台美半導體神經",
+      "impact_zh": "市場質疑美方未來是否加徵半導體關稅或調整晶片法案，導致外資對權值股避險情緒轉濃。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "外資動向"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2R0YlRadXRuc0JsODNZX2I2WU9uaG9id0NtNDlmR1lxRFdNcVlGektKcUJ5UUMwdHRFbUU1b1VRY2lBWGhRTFVJMS1xUnN4alctSnIzYUJaMVJnZTFjdkxING5DSHlqMWFsZzBoaXI3MC1TOGhpbjBCSFNJSHg1VHBCeTd1WWNFNmJ5UkV6dmhDOWRZRTE0WnZaUjlBWFZFa1dUdDNzcl92V3VGTTZXX1pOTHVyNEVmM1ZXVnBLa3dGYXRIUzVmR9IByAFBVV95cUxOamVuNnZTX2ZBNWtBNlo0LWVnaHJiay1wQjZwUEs1U1YwSXI1NnJiUHNSVzE4cFhhNEppcXh0VnJxZVZXVFFaeDZFZ05vSWlHcDdjcmtoWUdtWE9rWW8tUld0d2pNVExlNTM4b2VKZkxWWWphdWNPUi16WHpteUJlRURrejYzbThxREh4Y0NvcElCeGxuVTJEY2EwekNCV0VZdTJ5NzlJaTVYdmNRTWIwZGR5NmE3RzQ3YzE1UEd6aDF2Q01iWmdIcA?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 10:00:08 GMT"
+    },
+    {
+      "headline_zh": "關稅政策遇挫！美法官下令退還進口關稅",
+      "impact_zh": "集體訴訟裁決削弱行政部門以行政命令課稅的威懾力，有助於舒緩部分跨國進口商的成本壓力。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "進口貿易",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVEc0cTFJcXRyTVRJaEJzYTUwNmhrdE5CUlUza3BTYm9tcFZhLWthQ2l0dlVQTUFfS1VRemU5QlJWN1NFcGhpd202YW9IR2NKbjFKaE5TSlYyVDdyNzBicjQ5SHkxUTZDTml5cGpiNU16eTdsTDlr?oc=5",
       "pubDate": "Mon, 21 Dec 2026 06:09:45 GMT"
     },
     {
-      "headline_zh": "川普指台積電晶片為中國製造",
-      "impact_zh": "據雅虎財經報導，該言論引發晶片關稅認定疑慮，加劇半導體供應鏈市場避險情緒。",
+      "headline_zh": "關稅不確定性罩頂！銅價反彈力道遭壓抑",
+      "impact_zh": "關稅重啟預期若打擊全球製造業需求，被視為景氣指標的工業金屬走勢將持續受制於貿易壁壘陰霾。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcG9NNkJUeWNRQm1KNUhjZE9nRmJWX2dIa1FMUnVMQm5DM2twT1pjeU9kRzlLR0s0OWl3YndISjdPQV9BQ0dLYjRydlRXaHpETXVIWlRhUkdYMm56MEVhcG84ZGF2SXlRc3VtbEQ4UUNKS0h0d3E4R1llelhRLTVBNHh5NmhreTRXYVMzdVhEaUxxSFd1Y180OWtB?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 14:37:05 GMT"
-    },
-    {
-      "headline_zh": "川普言論引發美對台政策質疑",
-      "impact_zh": "美聯社指出，相關發言引發美方政策不確定性，市場評估潛在貿易與地緣政治風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 07:17:00 GMT"
-    },
-    {
-      "headline_zh": "美車廠憂加拿大50%關稅重擊",
-      "impact_zh": "底特律新聞指出，高額關稅恐推升北美車系成本，引發汽車製造與零組件板塊震盪。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "汽車工業",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZjRXNXJaMFRWdWVRZXZ4bGRKNHVJbzVyZ2hoeERoQlVXZGM0cmRFS3QyLUc4TzJ6YjJRVDA4ZUtZYlRLRVBpZzlSZFpsMno4a0dDZ2lrQnBFMTNkLTI0Rl9JdnhHSTMwY0w2dHVaQ3NmNkFPdmNGeXZ4S3I0Um1rRld2TmZyZk1MM1BzSXBKZlZHLUVKXzFuWTN6Q0Nkbl9RaWd5LVRXbzZ3X2RCSDBFYk9GNmpBSnNJeHhBbEsxRThLMkM4dHZNSjVQdHJ1Mm1hRENYeFVUdXJJQWMyOE5ybE9PWWVNUUV6NXBXcUFVb0pnM2MwNS1HbS1DWmpEX2M?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 05:02:00 GMT"
-    },
-    {
-      "headline_zh": "關稅不確定性干擾銅價反彈",
-      "impact_zh": "據FXEmpire分析，市場對貿易關稅動態的觀望壓抑工業金屬需求預期與反彈力道。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "原物料",
-        "大宗商品"
+        "原物料/金屬",
+        "工業製造"
       ],
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
       "pubDate": "Mon, 21 Dec 2026 07:39:33 GMT"
     },
     {
-      "headline_zh": "CNN聚焦川普兩岸主權發言",
-      "impact_zh": "CNN報導川普言論引發地緣政治解讀，促使國際資金審慎評估台海局勢與政策走向。",
+      "headline_zh": "陸媒大作文章：川普晶片發言被解讀為警告",
+      "impact_zh": "官方論述放大川普發言的地緣政治含義，加劇市場對台海局勢敏感度，影響外資區域資產配置。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台股大盤",
-        "外匯/避險資產"
+        "軍工概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jZUhsTlhtbmRhWUtNVDBwTURPT3dEWXBnYmF0RUJDYXhnQjlvWkhmTFE1aWc3d0FyQUhLOTR5clU2RW9OQ3VFTEVaR1l3Y0RfYjR4MHBrdUo?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:47:51 GMT"
     }
   ]
 }

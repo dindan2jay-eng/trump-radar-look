@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/21 08:36",
+  "last_updated": "2026/12/21 16:13",
   "items": [
     {
-      "headline_zh": "川普擬向60貿易夥伴開鍘全面關稅",
-      "impact_zh": "ABC新聞指出川普計劃擴大關稅對象，引發市場對全球供應鏈成本與通膨升溫的擔憂。",
+      "headline_zh": "美法院裁定川普關稅需退款",
+      "impact_zh": "據保險期刊報導，法院判決要求退稅，為關稅政策帶來變數並牽動進口成本預期。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "進出口貿易",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVEc0cTFJcXRyTVRJaEJzYTUwNmhrdE5CUlUza3BTYm9tcFZhLWthQ2l0dlVQTUFfS1VRemU5QlJWN1NFcGhpd202YW9IR2NKbjFKaE5TSlYyVDdyNzBicjQ5SHkxUTZDTml5cGpiNU16eTdsTDlr?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 06:09:45 GMT"
+    },
+    {
+      "headline_zh": "川普指台積電晶片為中國製造",
+      "impact_zh": "據雅虎財經報導，該言論引發晶片關稅認定疑慮，加劇半導體供應鏈市場避險情緒。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "全球航運",
-        "美債"
+        "台積電/半導體",
+        "科技股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 10:09:36 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcG9NNkJUeWNRQm1KNUhjZE9nRmJWX2dIa1FMUnVMQm5DM2twT1pjeU9kRzlLR0s0OWl3YndISjdPQV9BQ0dLYjRydlRXaHpETXVIWlRhUkdYMm56MEVhcG84ZGF2SXlRc3VtbEQ4UUNKS0h0d3E4R1llelhRLTVBNHh5NmhreTRXYVMzdVhEaUxxSFd1Y180OWtB?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 14:37:05 GMT"
     },
     {
-      "headline_zh": "川普稱台製晶片為中國製造引發爭議",
-      "impact_zh": "德國之聲報導川普言論，市場關注這是否暗示未來可能面臨與中國相同的半導體關稅限制。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川普言論引發美對台政策質疑",
+      "impact_zh": "美聯社指出，相關發言引發美方政策不確定性，市場評估潛在貿易與地緣政治風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "電子代工"
+        "美股科技股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2s4QzZDWGY3bmVFTnhZVzlsVkRqVV9DbzFYRS12cHVYa3N0TWRmc2lrTzlCakFzQjg2OUsxTTVKcXlJb0VVNTN2T1kteVY0emZhbUV2ZzdtalBQSnBMc3pCb2VvRzBKalFsNkdPbVFhOUVrNDRtYVJhVmxheUNPa0tB0gGCAUFVX3lxTE9VY015N3h4cHEwUUdidmJ2Z01manBGR3ZlenNvVUM2bmZXb2lXMWx1dFpOaENKSVRfN09kZVo0T3pxdzR4ME9HUDZHRS1HM0R0MklnNEFnRDlqVV9RRTFJOUhwNDRjRkJqQ0ZxNVNFRE83VlVvZVB3WHU0RXk4NnZPLXc?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 19:10:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 07:17:00 GMT"
     },
     {
-      "headline_zh": "CNN質疑川普將台灣視為中國一部分",
-      "impact_zh": "CNN報導引發地緣政治風險討論，市場密切觀察美國官方政策立場與外資在台股的布局動向。",
+      "headline_zh": "美車廠憂加拿大50%關稅重擊",
+      "impact_zh": "底特律新聞指出，高額關稅恐推升北美車系成本，引發汽車製造與零組件板塊震盪。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "汽車工業",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZjRXNXJaMFRWdWVRZXZ4bGRKNHVJbzVyZ2hoeERoQlVXZGM0cmRFS3QyLUc4TzJ6YjJRVDA4ZUtZYlRLRVBpZzlSZFpsMno4a0dDZ2lrQnBFMTNkLTI0Rl9JdnhHSTMwY0w2dHVaQ3NmNkFPdmNGeXZ4S3I0Um1rRld2TmZyZk1MM1BzSXBKZlZHLUVKXzFuWTN6Q0Nkbl9RaWd5LVRXbzZ3X2RCSDBFYk9GNmpBSnNJeHhBbEsxRThLMkM4dHZNSjVQdHJ1Mm1hRENYeFVUdXJJQWMyOE5ybE9PWWVNUUV6NXBXcUFVb0pnM2MwNS1HbS1DWmpEX2M?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 05:02:00 GMT"
+    },
+    {
+      "headline_zh": "關稅不確定性干擾銅價反彈",
+      "impact_zh": "據FXEmpire分析，市場對貿易關稅動態的觀望壓抑工業金屬需求預期與反彈力道。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "外匯/台幣"
+        "原物料",
+        "大宗商品"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 07:39:33 GMT"
+    },
+    {
+      "headline_zh": "CNN聚焦川普兩岸主權發言",
+      "impact_zh": "CNN報導川普言論引發地緣政治解讀，促使國際資金審慎評估台海局勢與政策走向。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台股大盤",
+        "外匯/避險資產"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3IzOERncWNzcFgwTS0wbFJ2d1RIRHBGRUEtRkFBeE9UeWZfRkFmMDdrb2ZVdDhkdkxYYlhxVVEzYnowOU5rUnRBNHNEczN2WXBTY0ZjRU5JTzQwSnVIZTlGNld3MGtPbWxLUXJObGZEbEg3ZTZwY0tHRTlsWmIwZFo3dWVZTzdDV1AtVmhmelpvdjRwbFdObw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 16:49:00 GMT"
-    },
-    {
-      "headline_zh": "美媒稱川普指台積電晶片為中國製",
-      "impact_zh": "24/7 Wall St.指出相關言論可能對台積電赴美設廠進度與半導體供應鏈估值帶來不確定性。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "美股晶片股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclRoaEkyNVRnNHhUMWJpSkRWQ1B4MnhQSUh6cjVybEdzUHhYQmRRdFBCMmRNZ3Q1TS1aSFZBOXFqbDNZYWpIRExlNjE1OGs1NEh3VVVNOVpYMWQ2b0hpY01wQnhoQ1BBaXlCakJnTEZ6aV8tWGw0VW9Hc2pPN2VIUVh1UzBLemJzNEJmTFJsMmt0QQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 14:37:00 GMT"
-    },
-    {
-      "headline_zh": "韓媒指川普言論引發反彈與政策疑慮",
-      "impact_zh": "中央日報報導，若美國對台半導體政策收緊，恐加速全球晶圓代工與記憶體板塊的版圖重整。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "記憶體/南韓半導體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm5XRnliQ2RIeWFqRFRBWmdObDI4SzZCczMtcVBQYjFGR290d3ozbnNIYkM5bmZ4WWRCNHRKQ0VFMjdtQlZHMDIwSFNXME1zbE1yUVNJb2xDTlhsbXF3MVBiVUdiVnZDdm9xOS1yM1ZOeXZacno4Zml0ZVJiMW5KWDA1SUU3Y3FOLUFEZmo0eXpyWEY5aTJVc3I3cTZQMWs3elIxTklyak1TWEhzaFpEM3ZJeDRhY2RiTVUycFRKOHE5Z0NMVFBsdnFR?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 07:52:21 GMT"
-    },
-    {
-      "headline_zh": "英媒報導川普涉台言論遭各方抨擊",
-      "impact_zh": "獨立報報導各界批評聲浪，政界與分析師多認為言論屬於談判籌碼，短期內實質政策尚未落地。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "國防軍工"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnZIUDhaVjZ6SWpiMlJxLTJSb1ByaU1rTUpmZ3NHREpDbnhsOUhUTlUyMlFKQW1fXzBuSUFHd0YxSkotc2lmU0h6STlzM25RcWZmbU9hSEZjbHRHdjFScGhOa1NQajZWOS0wbmo4alBxdldDczI5V1ZKc2J3X3AxUktCY0RaajYwNWhLek9YRjJxSnhNODd3eENkQnNHMXZwdHV6WFRscUxYSkt4dUE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 23:16:00 GMT"
     }
   ]
 }

@@ -1,53 +1,53 @@
 {
-  "last_updated": "2026/12/22 08:25",
+  "last_updated": "2026/12/22 09:52",
   "items": [
     {
-      "headline_zh": "川普竟稱台灣晶片是中國製造！半導體警報大響",
-      "impact_zh": "模糊地緣政治與產地界線，恐加劇對台半導體關稅與出口管制風險。",
+      "headline_zh": "川普稱台灣晶片算中國製，政策風險拉警報",
+      "impact_zh": "若將台灣半導體歸類為中國製造，恐引發關稅與出口管制升級，重挫台積電及全球科技供應鏈信心。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "地緣政治概念"
+        "美中科技戰"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUQ1Mk9RY1RpM2VyckxwUGwtWUNTeXpGV3FZS1FjV3I1TEVtTzRIV3hZRUg0TXVicE1rUzV1bjlLUEpvYVhOUGZXWkQ4NTdfVFVwYUhtZWNadHNiMk5CYjRORjliUjhaZ3pyLXRkdVQ1bmdZRVJyRUtnMjRoazVreFdqUWJEamhDSXhtMnR1TlNEQVVlSzA0ZXlOSWN2bnAyMU5aMmVGWWxwZw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:47:35 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFZHa2x3d25tTUhzcV8xeVpyUURyQlo3YlcwaDlkNFU5NmZwQXpxSkxHZzY2ZnBoT0hWaTJWZEsyTzZiVlEzSHlIOEhtRnp3OExwOFc0WlJtQVJoNmhyNkl1WkZZeUxyVXFUTS1WajFIOFpKUmRLalZSN2Z5NFU5NXpvTHRTdEc3bzAycUtJMjZfNEVaeGIxR2dFMGRxNkt0VDZyQUoyaW8?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 23:55:31 GMT"
     },
     {
-      "headline_zh": "特斯拉靠邊站！SpaceX股權提前湧入川普帳戶",
-      "impact_zh": "政策紅利加速未上市巨頭資產化，激勵航太與馬斯克概念股市場熱度。",
+      "headline_zh": "SpaceX股票提前入帳川普帳戶，政策紅利發威",
+      "impact_zh": "馬斯克旗下未上市公司股票透過官方福利帳戶發放，強化航太板塊話題性與未上市股估值定價預期。",
       "sentiment": "偏多題材",
       "sectors": [
-        "太空航太",
+        "低軌衛星/太空科技",
         "馬斯克概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WNmR6TmlXNDQ4d2lNVEYxazd6bnBOb0c1Y2hRempPWlVaejRmRTZNWjZPZndxSnRmTXdQcFl4cEVDeGtWTlRTcHA4Zlk0emt4ZlpiVWZhd0pmZlRPd2pWNnBGa1pfeGc5TkHSAW9BVV95cUxNbmZxM2pmV1RZVGtuc0YwWmwzT0djRllKTmpmbXVTMWl2eXFTUHJBTk53bUVxalRJUy1NMkIyTjJZRnRCTUV1dUxKVW9Yb1JoR2JPdW1XNHFKTktkQVUwZ0prUWY0dEZ2V0ViajVUWUk?oc=5",
       "pubDate": "Mon, 21 Dec 2026 16:34:10 GMT"
     },
     {
-      "headline_zh": "好市多拿到4.9億退稅！美牛民生品罕見大降價",
-      "impact_zh": "關稅退款直接轉化為降價促銷，有助減緩通膨壓力並提振零售消費動能。",
+      "headline_zh": "好市多獲4.8億退稅秒降價，零售通膨現轉機",
+      "impact_zh": "關稅退稅資金直接反饋終端售價，有助壓低消費端物價指數，緩解聯準會通膨壓力並提振零售買氣。",
       "sentiment": "偏多題材",
       "sectors": [
-        "美股零售",
-        "民生消費"
+        "民生消費零售",
+        "通膨概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 22:51:00 GMT"
+      "pubDate": "Mon, 21 Dec 2026 23:09:46 GMT"
     },
     {
-      "headline_zh": "索尼關稅退稅訴訟勝訴！廠商免把退款吐給消費者",
-      "impact_zh": "確立關稅退稅歸屬企業之判例，大幅減輕大型跨國品牌潛在賠償與利潤回吐風險。",
+      "headline_zh": "索尼擊退退稅訴訟，進口商吞下獲利免吐出",
+      "impact_zh": "法院判決免除企業向消費者分享關稅退款之義務，確立進口商保有退稅利潤，增厚消費電子業毛利表現。",
       "sentiment": "偏多題材",
       "sectors": [
-        "消費電子",
-        "跨國品牌"
+        "消費性電子",
+        "跨國貿易"
       ],
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
       "pubDate": "Mon, 21 Dec 2026 21:16:31 GMT"
     },
     {
-      "headline_zh": "民主黨狂轟擋不住！股票大舉注資「川普帳戶」",
-      "impact_zh": "兩黨政爭加劇監管政策變數，後續適法性爭議恐壓抑資金長期布局意願。",
+      "headline_zh": "民主黨強力阻擋，川普帳戶捐股政策陷僵局",
+      "impact_zh": "法案遭遇政治角力導致法規不確定性大增，直接打亂企業稅務規劃與資本市場引資預期。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美股大盤",
@@ -57,15 +57,15 @@
       "pubDate": "Mon, 21 Dec 2026 21:07:00 GMT"
     },
     {
-      "headline_zh": "全美數百萬孩童喜提SpaceX股票！家長搶開戶",
-      "impact_zh": "新型態政策福利促使航太股權走向普及化，直接推升民間對太空經濟的關注度。",
+      "headline_zh": "數百萬兒童獲贈SpaceX股，創造全新散戶群",
+      "impact_zh": "大規模股權分發引導年輕族群進入資本市場，為未來非上市獨角獸IPO奠定龐大流動性與潛在買盤。",
       "sentiment": "偏多題材",
       "sectors": [
-        "太空航太",
-        "金融科技"
+        "資本市場",
+        "低軌衛星/太空科技"
       ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUNhLVpiWmN1ZjZWUWNMbmVsbERVdVYtT3E2NmJuNHhuRFlCU3F0VXZnQm9rdWw0UGh5SEh0MjIyeVhkV2NBOGJyOGt6NFlOdGlkb3NyMU1DNlNjelUwRUNSTFFKMXRhd1dIUnVwa2JmbjJJdFZCd0ZFZlNkVWp2dUVfcw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 23:11:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmNQRS1NU2VEOVFOMUh6T3oyOVR1RlFHdzdtZXpiLXRaRTRLbTFlSHhzckZuU0tlQ0UtbjJUdHpUVXppOFQ4alhoR2dOVTc1aGZrM2lsVnhqOTZXWHgxYjVWTmpCS1JuUW9JcGZiLUdxNWItSzNvWDloaHNWSVFxWEhWQTEtOFozMWNqZWRJUUxsYlVnQWxvV0l4RXh1REtp?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 23:08:57 GMT"
     }
   ]
 }

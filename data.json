@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/22 11:36",
+  "last_updated": "2026/12/22 12:37",
   "items": [
     {
-      "headline_zh": "川普稱台灣晶片是中國製造？美政策掀巨浪",
-      "impact_zh": "模糊台海半導體界線引發地緣政治焦慮，恐加劇先進製程輸美關稅與出口管制風險。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普稱台灣晶片為中國製引發政策疑慮",
+      "impact_zh": "據NPR報導，此發言令美對台晶片戰略定位生疑，恐增添半導體供應鏈政策與貿易風險。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美股科技股"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
       "pubDate": "Mon, 21 Dec 2026 12:00:25 GMT"
     },
     {
-      "headline_zh": "好市多獲150億關稅退稅！宣布降價回饋",
-      "impact_zh": "巨額退稅直接挹注零售龍頭現金流並壓抑通膨預期，帶動量販零售板塊關注度。",
+      "headline_zh": "索尼勝訴！川普關稅退稅款免吐給消費者",
+      "impact_zh": "據路透報導，法院駁回消費者索賠，確立企業對退稅款支配權，有利進口業者保全利潤。",
       "sentiment": "偏多題材",
       "sectors": [
-        "零售通膨",
-        "美股消費股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 00:34:15 GMT"
-    },
-    {
-      "headline_zh": "川普催家長開戶：全美數百萬童喜獲SpaceX股",
-      "impact_zh": "罕見將獨角獸股權散戶普及化，點燃商業航太族群熱度並刺激個人證券帳戶開戶量。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "低軌衛星/太空科技",
-        "馬斯克概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUNhLVpiWmN1ZjZWUWNMbmVsbERVdVYtT3E2NmJuNHhuRFlCU3F0VXZnQm9rdWw0UGh5SEh0MjIyeVhkV2NBOGJyOGt6NFlOdGlkb3NyMU1DNlNjelUwRUNSTFFKMXRhd1dIUnVwa2JmbjJJdFZCd0ZFZlNkVWp2dUVfcw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 23:11:00 GMT"
-    },
-    {
-      "headline_zh": "外媒爆川普長期敵視台灣：半導體成箭靶",
-      "impact_zh": "凸顯白宮政策保護主義升級的政治風險，半導體供應鏈評價面臨長期折價壓力。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "地緣政治"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91ZmFvRTRxWlFXZG5rQlRNdU84dGNsbDFCWmtrUWdzUXhZZUx4YnJzZHhCXzZfXzhsTGJYQm1zQ2RWekZfdzVVUXM4Rm5kenIwbmpyc29oTXdmUG5JVTNXOWxoZFdqMlRSaDViSGxNVmtlSDdzLWFVeg?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 02:23:04 GMT"
-    },
-    {
-      "headline_zh": "關稅退稅免吐出來！索尼勝訴力保獲利",
-      "impact_zh": "確立進口商無須將關稅退稅轉移給消費者的法律先例，保障硬體製造商毛利空間。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "消費性電子",
+        "消費電子",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
       "pubDate": "Mon, 21 Dec 2026 21:16:31 GMT"
     },
     {
-      "headline_zh": "民主黨擋不住！股票捐款大量湧入川普帳戶",
-      "impact_zh": "資本市場與政治獻金高度掛鉤，牽動政策遊說風向與特定川普政策受益股的籌碼動向。",
+      "headline_zh": "好市多獲近5億美元關稅退款啟動降價",
+      "impact_zh": "據Kiplinger報導，大額關稅退款化為終端促銷，直接刺激消費買氣並影響商品定價預期。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "零售通路",
+        "民生消費"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 00:34:15 GMT"
+    },
+    {
+      "headline_zh": "智庫喊話川普：勿因高層峰會擱置對台軍售",
+      "impact_zh": "據傳統基金會分析，軍售若遭延宕恐影響台海防衛步調，促使軍工板塊關注後續軍售進度。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股金融",
-        "川普概念股"
+        "軍工概念股",
+        "地緣政治概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDY0VS11MEp6aUZhUFl6ZlNnNWtmTmp2bzdDOGJYQ1FVS2Q5UEhpbUlVdlZrbWZoN3EtWlhMS0dOeWY1YmlORnpuVjVubWx1WU0yc2VNWm1BTFltLUVIa1h6c3ZSbkwwejMwaEZkWWJWVnNXeUNoMDRURXI3STRuVzJMMU1nZExnZ0FzcU9vOGI5R1hmTzRvYnlXbUpGeF9UaEE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:40:54 GMT"
+    },
+    {
+      "headline_zh": "股票獻金湧入川普帳戶引發民主黨反彈",
+      "impact_zh": "據Semafor報導，非現金股票捐贈激增引發監管與利益衝突審視，增添政經政策攻防變數。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股大盤",
+        "金融監管"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU25LNUgyUDFKZHVCLTNydnJLTVdMd2tiU0ozNldCZFZWM0RWM1BEcEdLaExrZXFkTDN2NUl6Y1A2RkcwQU1zeU9ub01EdlVxZEdUakctSVFESldrSllaLXZlQm5QUW82eEpWcXhKLUtpbnNtMzlaei1DdjBaMWhEZGhFdTJsMUNIaFJMNkpPTVktZ2J0cW9vbWRkOHFNSTFlTmhSaXR4UQ?oc=5",
       "pubDate": "Mon, 21 Dec 2026 21:07:00 GMT"
+    },
+    {
+      "headline_zh": "外媒翻舊帳回顧川普對台反覆立場與敵意",
+      "impact_zh": "據外媒分析，該歷史脈絡加深美台經貿合作不確定感，引導市場重估地緣政治風險溢價。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台股大盤",
+        "台積電/半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91ZmFvRTRxWlFXZG5rQlRNdU84dGNsbDFCWmtrUWdzUXhZZUx4YnJzZHhCXzZfXzhsTGJYQm1zQ2RWekZfdzVVUXM4Rm5kenIwbmpyc29oTXdmUG5JVTNXOWxoZFdqMlRSaDViSGxNVmtlSDdzLWFVeg?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:23:04 GMT"
     }
   ]
 }

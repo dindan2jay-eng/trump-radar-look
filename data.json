@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026/12/23 08:24",
+  "last_updated": "2026/12/23 09:50",
   "items": [
     {
-      "headline_zh": "稱台晶片是中國製！地緣風險再遭質疑",
-      "impact_zh": "NPR報導川普稱台灣晶片為中國製，引發市場對美對台半導體政策與潛在限制的疑慮。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普稱台灣晶片算中國製！地緣政策恐再掀波瀾",
+      "impact_zh": "NPR指出此言論引發美國對台晶片政策與潛在關稅疑慮，加劇半導體供應鏈觀望情緒。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美中地緣政治"
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
       "pubDate": "Mon, 21 Dec 2026 12:00:25 GMT"
     },
     {
-      "headline_zh": "50%汽車關稅陰影逼近，供應鏈高度戒備",
-      "impact_zh": "外媒指出汽車關稅威脅若成真，將衝擊跨國車廠供應鏈並推升終端成本。",
+      "headline_zh": "50%汽車關稅逼近！全球車廠與供應鏈皮皮挫",
+      "impact_zh": "Yahoo Finance報導高關稅威脅恐衝擊跨國車企製造成本與獲利預期，打擊汽車板塊信心。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "汽車零組件",
+        "汽車整車與零組件",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 17:40:55 GMT"
     },
     {
-      "headline_zh": "加密公司入帳3.66億美元，監管審查成焦點",
-      "impact_zh": "ProPublica揭露川普加密事業金流，使相關資產面臨更嚴格的合規與道德審查。",
+      "headline_zh": "被爆家族吸金3.6億！川普加密項目受市場檢視",
+      "impact_zh": "ProPublica披露爭議金流，引發市場對相關項目潛在法規審查與利益衝突的疑慮。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "加密貨幣"
+        "比特幣/加密貨幣",
+        "金融監管概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
     },
     {
-      "headline_zh": "好市多退關稅回饋會員，零售通膨現緩解窗口",
-      "impact_zh": "零售龍頭將關稅退款直接讓利消費者，有助穩定終端消費買氣與利潤結構。",
+      "headline_zh": "好市多將關稅退稅回饋會員！美零售巨頭開先例",
+      "impact_zh": "獨立報報導好市多轉嫁退稅利多，有助支撐消費買氣，成為觀察零售商定價策略的指標。",
       "sentiment": "偏多題材",
       "sectors": [
-        "零售消費",
-        "民生通路"
+        "零售通路",
+        "消費內需"
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG9ETFZnOHlYWXBTZFZaUmVoNmdGUHB5UkxEcm9PSHMxOGxSS3laQWZ0YTFDRWVaRF93ZzlHNTRmUUR6UjNiVUZUc3N6bUVjLXJQVEhQTUV2ekZXa3lQUUZ5QlBsNDZFTGcyQ2k3OF9yUnJwRlVBQmU1M0FfN1JfMm43NHdORjQ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 14:29:00 GMT"
     },
     {
-      "headline_zh": "索尼退稅訴訟勝訴！關稅利潤毋須返還顧客",
-      "impact_zh": "路透報導法院判決企業無須將退稅款項分予消費者，消除了硬體廠巨額返還負擔。",
-      "sentiment": "偏多題材",
+      "headline_zh": "無煙煤進口祭100%重稅！原物料貿易戰再起",
+      "impact_zh": "Law360指出極端關稅恐推升特定工業用燃料採購成本，牽動能源與原料進口鏈定價。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "消費電子",
-        "硬體供應鏈"
+        "能源/原物料",
+        "鋼鐵工業"
       ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 21:16:31 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3pIRUtydVkxaGw4MlNIanpPejg0RzRJTEtMQUUya0x5M2JiYVh4bjNSREJ4cEZ6N0RYSFRpNkg4V25Wb1ZESUtubDhKekw3SzNUek5TSXAtOURkWGRtRm1SWFpMSnRaRl9FckNqTTRTYThSbHduVTFRZmdUVkE3Zjlpd2hqZEhhcVlOdFhhRC0xbkV1Vjlhb1gtMNIBVkFVX3lxTE00c3RMWDQzaEFNd1ppa0xwRWlOd3p1YkpmZFA5NjM4d3R5X04zLVhuNkRJOVNHaHAzZm1PTWxnNFBfVTI2RGExcHV3LWdYaDlPcHlCa3J3?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 22:55:32 GMT"
     },
     {
-      "headline_zh": "SpaceX進駐退休帳戶，太空經濟擴大佈局",
-      "impact_zh": "外媒指出逾900萬帳戶持有SpaceX資產，私營太空巨頭擴展退休金市場資金池。",
+      "headline_zh": "SpaceX納入900萬帳戶！太空資產引爆退休金潮",
+      "impact_zh": "產業媒體報導私人太空龍頭股權擴散至大眾投資帳戶，為商業航太概念帶來長期資金想像。",
       "sentiment": "偏多題材",
       "sectors": [
-        "太空科技",
-        "航太國防"
+        "低軌衛星/太空",
+        "航太概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTh6YXR3TDA3dkhwTUJ4ckFQYjZZUzQ4c0dqbm84VG5EWFRZVm0zTWF0R1QyT2dyeTJ3ZXJITHNEMHpOWDkySF9XbHZBZUNsYWg5aVVpcDJmLTZEXzIzVXctdnkxdGFRbFpkYUFTamcyY2w4N09zV2ttYmtWY0tfUWYtRmxzQjczSUdRajM0MUY?oc=5",
       "pubDate": "Tue, 22 Dec 2026 17:10:58 GMT"

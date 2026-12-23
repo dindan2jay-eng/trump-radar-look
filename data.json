@@ -1,70 +1,71 @@
 {
-  "last_updated": "2026/12/24 03:36",
+  "last_updated": "2026/12/24 07:25",
   "items": [
     {
-      "headline_zh": "WSJ曝川普示警：晶片法案恐釀貿易戰拖累股市",
-      "impact_zh": "WSJ報導川普警告晶片管制將引發貿易戰，半導體供應鏈政策不確定性升溫。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "WSJ：川普警告晶片法案或引發貿易戰並衝擊股市",
+      "impact_zh": "華爾街日報報導，川普稱限制晶片出口將衝擊股市，加深半導體板塊與供應鏈政策前景的不確定性。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "美股科技股"
+        "半導體",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
       "pubDate": "Wed, 23 Dec 2026 12:58:00 GMT"
     },
     {
-      "headline_zh": "ProPublica：川普加密公司涉輸送逾3億資金",
-      "impact_zh": "據ProPublica報導，巨額資金流向川普家族，引發外界對該項目治理與合規性的質疑。",
+      "headline_zh": "WSJ：阿聯王室成員因應監管調查退出川普加密項目",
+      "impact_zh": "華爾街日報指出，阿聯投資方為因應即將到來的國會調查撤資，引發市場對相關項目法律風險的評估。",
       "sentiment": "偏空警訊",
       "sectors": [
         "加密貨幣",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
-    },
-    {
-      "headline_zh": "WSJ：阿聯王室因民主黨調查壓力退出川普加密項目",
-      "impact_zh": "WSJ指出外資為避開國會監督撤出，恐削弱市場對該政治概念項目的流動性與信心。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "加密貨幣",
-        "川普概念股"
+        "監管法規"
       ],
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
       "pubDate": "Wed, 23 Dec 2026 10:00:00 GMT"
     },
     {
-      "headline_zh": "富比士：阿聯王室持股重摔74%後轉做慈善捐贈",
-      "impact_zh": "富比士稱該項目價值大跌七成以上，巨額虧損轉為捐贈，凸顯概念幣高度波動風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzIxdlBib1c3VXBOS3ZNY1p0RmdBVDZQQnprblpfMWYxX3c1cURKTUFvM3VrQXhheFc3QXJDWEhlczVzb3RDSVVkUUpmLW1uTWRXNndjOW8wZWpFMVZSMk1VVW5UNzA4RjNOUmhsYVVfR1pmdkNFcU00bkEwVm9rbjBiNXRsMW9fdjJ6VjNySVdJbUFHb21TV2xNWXN6THJpaF9pYU5hQm9Pd1N0U0dmeGJPSDYwSkpoQk1GSURoUkNJZXRfX3NpOEY3SG95VVFaejQ5VHFUZW9JRUVMR3kwS3VR?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:13:21 GMT"
-    },
-    {
-      "headline_zh": "CNBC：阿聯高層在民主黨接管前夕交割49%股權",
-      "impact_zh": "CNBC分析國會權力輪替引發監管風暴，外資提前切割以降低跨國政商投資之法律風險。",
+      "headline_zh": "ProPublica：川普加密公司涉轉移逾三億美元資金",
+      "impact_zh": "ProPublica報導披露資金流向細節，使市場重新審視政商關聯項目的合規與資金安全狀況。",
       "sentiment": "偏空警訊",
       "sectors": [
         "加密貨幣",
-        "川普概念股"
+        "法規合規"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 14:53:32 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
     },
     {
-      "headline_zh": "紐時：阿聯大金主抽身，川普家族加密業務受挫",
-      "impact_zh": "紐約時報指出指標性外資退場，市場正密切觀望後續調查對其商業版圖的連鎖反應。",
+      "headline_zh": "洛時：阿聯投資人捐出川普加密項目持股避險",
+      "impact_zh": "洛杉磯時報報導，投資方將股權捐予非營利組織，顯示外資在政治調查壓力下加速調整資產架構。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "加密貨幣",
-        "川普概念股"
+        "非營利機構"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZFVtZEhZZ0JteFhBWmdwckFLT1owNHY0OG1zcEdxQzYwakpfY3JjMzJuQW9NbUpOQmk0aWd4YWtYZkgzY2FJZzNuczAwSF9lNnpKblAtRW15UmVsa1M3UEhWTmtRT1hUS25BSmZGN2puMU5YdG9XYnRfMTg5cmxoQTZZMnMyc1RYdkNibzkzY2I1dlZFb2xxdFdhaTJJODZKYi1nbVZlZnVkU3VTRlhIeWRJYWo0d25MbHp5RVkzVDlkT21nT2hmM2d4TDJQUQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 21:47:00 GMT"
+    },
+    {
+      "headline_zh": "紐時：阿聯王室撤資削弱川普家族加密企劃資本",
+      "impact_zh": "紐約時報報導，重要外國資本的撤離可能直接影響該企業的營運資源與市場流動性信心。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "跨境投資"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 15:28:28 GMT"
+    },
+    {
+      "headline_zh": "CNBC：阿聯官員在政局交接前割捨近半川普加密股權",
+      "impact_zh": "CNBC報導指出，阿聯方面在國會席次交接前放棄49%股權，凸顯政權更替對關聯資產的實質衝擊。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "國際政經"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:53:32 GMT"
     }
   ]
 }

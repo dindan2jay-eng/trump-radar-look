@@ -1,71 +1,70 @@
 {
-  "last_updated": "2026/12/23 13:36",
+  "last_updated": "2026/12/24 03:36",
   "items": [
     {
-      "headline_zh": "川普稱台灣晶片是中國製！地緣政治風險急升",
-      "impact_zh": "美媒報導川普質疑產地定義，引發市場對半導體供應鏈關稅與禁令政策變數的憂慮。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "美中地緣政治"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 12:00:25 GMT"
-    },
-    {
-      "headline_zh": "無煙煤進口祭100%關稅！傳統能源再掀波瀾",
-      "impact_zh": "極端關稅恐推升特定工業用原料成本，重擊跨國供應鏈並牽動大宗商品走勢。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/能源",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3pIRUtydVkxaGw4MlNIanpPejg0RzRJTEtMQUUya0x5M2JiYVh4bjNSREJ4cEZ6N0RYSFRpNkg4V25Wb1ZESUtubDhKekw3SzNUek5TSXAtOURkWGRtRm1SWFpMSnRaRl9FckNqTTRTYThSbHduVTFRZmdUVkE3Zjlpd2hqZEhhcVlOdFhhRC0xbkV1Vjlhb1gtMNIBVkFVX3lxTE00c3RMWDQzaEFNd1ppa0xwRWlOd3p1YkpmZFA5NjM4d3R5X04zLVhuNkRJOVNHaHAzZm1PTWxnNFBfVTI2RGExcHV3LWdYaDlPcHlCa3J3?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 22:55:32 GMT"
-    },
-    {
-      "headline_zh": "好市多將關稅退稅讓利顧客！零售通路迎喘息",
-      "impact_zh": "業者回饋退稅有助舒緩終端通膨壓力，支撐零售消費買氣與供應鏈利潤空間。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "零售消費",
-        "民生用品"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG9ETFZnOHlYWXBTZFZaUmVoNmdGUHB5UkxEcm9PSHMxOGxSS3laQWZ0YTFDRWVaRF93ZzlHNTRmUUR6UjNiVUZUc3N6bUVjLXJQVEhQTUV2ekZXa3lQUUZ5QlBsNDZFTGcyQ2k3OF9yUnJwRlVBQmU1M0FfN1JfMm43NHdORjQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 14:29:00 GMT"
-    },
-    {
-      "headline_zh": "川普家族遭爆自加密公司獲利3.6億美元",
-      "impact_zh": "外媒揭露資金流向引發利益衝突爭議，牽動市場對加密貨幣政策前景的觀望情緒。",
+      "headline_zh": "WSJ曝川普示警：晶片法案恐釀貿易戰拖累股市",
+      "impact_zh": "WSJ報導川普警告晶片管制將引發貿易戰，半導體供應鏈政策不確定性升溫。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "金融監管"
+        "台積電/半導體",
+        "美股科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 12:58:00 GMT"
+    },
+    {
+      "headline_zh": "ProPublica：川普加密公司涉輸送逾3億資金",
+      "impact_zh": "據ProPublica報導，巨額資金流向川普家族，引發外界對該項目治理與合規性的質疑。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
     },
     {
-      "headline_zh": "SpaceX股票入列逾900萬退休帳戶惹議",
-      "impact_zh": "非公開市場資產進入大型退休金體系，引發機構對估值透明度與資產流動性的熱議。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "航太概念股",
-        "美股ETF"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTh6YXR3TDA3dkhwTUJ4ckFQYjZZUzQ4c0dqbm84VG5EWFRZVm0zTWF0R1QyT2dyeTJ3ZXJITHNEMHpOWDkySF9XbHZBZUNsYWg5aVVpcDJmLTZEXzIzVXctdnkxdGFRbFpkYUFTamcyY2w4N09zV2ttYmtWY0tfUWYtRmxzQjczSUdRajM0MUY?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 17:10:58 GMT"
-    },
-    {
-      "headline_zh": "JBS遭調查：捐款川普換取巴西牛肉免關稅？",
-      "impact_zh": "農業巨頭涉利益交換調查，恐打亂進口肉品關稅豁免預期與農畜產業市場行情。",
+      "headline_zh": "WSJ：阿聯王室因民主黨調查壓力退出川普加密項目",
+      "impact_zh": "WSJ指出外資為避開國會監督撤出，恐削弱市場對該政治概念項目的流動性與信心。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "食品/農畜",
-        "關稅概念股"
+        "加密貨幣",
+        "川普概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFUyUWVlR1ptdFBsdDRaRkhxX3RadC15RkRDelh4alFtQXp3Z0lYRV9wcHpGd2xQZGJLMjVqZGpiNXhNdllQRVc5MXpKSjVyTGZiQ24wTFZ5MEJkWUZ1ODNPc20wX3pySzFwMTZsZzA0c0pidkVqUXFib2poVzItMkpkRUQ0TmpzU1pJUDR5VzJnVHlRQ044U1NySVN2MDJnbm1lejQ4SXljT1lobFBRYVRMX2JSQVhLT245cjRR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 18:27:13 GMT"
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "headline_zh": "富比士：阿聯王室持股重摔74%後轉做慈善捐贈",
+      "impact_zh": "富比士稱該項目價值大跌七成以上，巨額虧損轉為捐贈，凸顯概念幣高度波動風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzIxdlBib1c3VXBOS3ZNY1p0RmdBVDZQQnprblpfMWYxX3c1cURKTUFvM3VrQXhheFc3QXJDWEhlczVzb3RDSVVkUUpmLW1uTWRXNndjOW8wZWpFMVZSMk1VVW5UNzA4RjNOUmhsYVVfR1pmdkNFcU00bkEwVm9rbjBiNXRsMW9fdjJ6VjNySVdJbUFHb21TV2xNWXN6THJpaF9pYU5hQm9Pd1N0U0dmeGJPSDYwSkpoQk1GSURoUkNJZXRfX3NpOEY3SG95VVFaejQ5VHFUZW9JRUVMR3kwS3VR?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:13:21 GMT"
+    },
+    {
+      "headline_zh": "CNBC：阿聯高層在民主黨接管前夕交割49%股權",
+      "impact_zh": "CNBC分析國會權力輪替引發監管風暴，外資提前切割以降低跨國政商投資之法律風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:53:32 GMT"
+    },
+    {
+      "headline_zh": "紐時：阿聯大金主抽身，川普家族加密業務受挫",
+      "impact_zh": "紐約時報指出指標性外資退場，市場正密切觀望後續調查對其商業版圖的連鎖反應。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "加密貨幣",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:28:28 GMT"
     }
   ]
 }

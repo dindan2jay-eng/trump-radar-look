@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026/12/25 02:24",
+  "last_updated": "2026/12/25 03:34",
   "items": [
     {
-      "headline_zh": "警告晶片禁令引爆貿易戰！川普開示：股市準備大跌",
-      "impact_zh": "抨擊對中晶片出口限制法案，若掀起新一輪科技戰，恐直接衝擊半導體權值股營收展望。",
+      "headline_zh": "川普警告限制對中晶片出口將掀貿易戰並重挫股市",
+      "impact_zh": "晶片禁令引發地緣政治升溫疑慮，若加劇貿易戰將重創全球半導體供應鏈營收預期。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
@@ -13,60 +13,59 @@
       "pubDate": "Wed, 23 Dec 2026 12:58:00 GMT"
     },
     {
-      "headline_zh": "又拿台灣晶片做文章！川普直呼：先進製程全被端走",
-      "impact_zh": "再度強化「台灣搶走晶片」論調，加深地緣政治風險與晶片關稅或在地設廠壓力。",
+      "headline_zh": "川普直指晶片全來自台灣，再度挑動地緣敏感神經",
+      "impact_zh": "凸顯先進製程高度集中台灣的依賴風險，牽動美台供應鏈分散與關稅政策預期。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "晶圓代工"
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbUVUZ3huMXp3NUpPWElObU00b1NHRHMyT1pZb0xveTIxMVJvZ0lvQlpRZGFoZ2cydmpEb2daQVVRRU9aeXVCOEprZnVoRTdyLWFZdjhxUXJFaXRoWjVJbXZ5YUFUNjRxeUROVGxkZUN1VlFORlFZT2Fn?oc=5",
       "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT"
     },
     {
-      "headline_zh": "刀口暫時收回去！美中貿易休兵期再延六個月",
-      "impact_zh": "關稅威脅暫時降溫，緩解跨國供應鏈與通膨再起隱憂，有利全球貿易與航運短期穩定。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "關稅概念股",
-        "海運航運",
-        "出口製造業"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 22:24:08 GMT"
-    },
-    {
-      "headline_zh": "概念股泡沫破裂？川普家族資產驚傳蒸發數十億美元",
-      "impact_zh": "川普關聯企業股價重挫，凸顯政治概念股的高投機性與基本面脫鉤風險。",
+      "headline_zh": "調查風險升溫！阿聯資金撤離川普家族加密幣公司",
+      "impact_zh": "主權背景資金因潛在調查風險抽手，重擊特定政商加密專案信任度與資金流動性。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "川普概念股",
-        "美股迷因股"
+        "比特幣",
+        "加密貨幣概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaG1WOVFxeFJIYVVlRnVYUTlyR1VyRVJDMWxXRm42T0R0UzdjdUh1Q25ablRvUVA2dFdiQUlRdXFPcG11SnJBQS1reUVBSWZaQmozbXFwZUFla2N5Z1ZUN2VLYjlHUU1vSFRIR2NYTUFQdnc3MWh0SXVPQXkyZVZ6d3NBX3dPemtxaUVV?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:02:25 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:28:28 GMT"
     },
     {
-      "headline_zh": "家族吸金3.6億美元！川普幣圈項目遭爆自肥內幕",
-      "impact_zh": "涉利益衝突引發監管與司法審查關注，可能對政治關聯加密代幣帶來法規打擊與信任危機。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "外媒爆川普加密公司輸送3.66億美元至家族口袋",
+      "impact_zh": "利益衝突與監管指控疑慮增加，可能促使主管機關加快針對政要關聯代幣的審查。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "加密貨幣",
-        "區塊鏈概念股"
+        "加密貨幣概念股",
+        "比特幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
       "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
     },
     {
-      "headline_zh": "聞到調查風聲？中東金主緊急抽腿川普加密項目",
-      "impact_zh": "畏懼潛在調查撤資，顯示機構投資人對川普家族金融項目的法律合規風險高度敏感。",
+      "headline_zh": "川普家族商業版圖市值驚傳蒸發數十億美元",
+      "impact_zh": "家族資產顯著縮水恐削弱市場對其關聯概念股的投機熱度與溢價支撐。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣",
-        "中東主權基金"
+        "迷因股/川普概念股",
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:07:46 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaG1WOVFxeFJIYVVlRnVYUTlyR1VyRVJDMWxXRm42T0R0UzdjdUh1Q25ablRvUVA2dFdiQUlRdXFPcG11SnJBQS1reUVBSWZaQmozbXFwZUFla2N5Z1ZUN2VLYjlHUU1vSFRIR2NYTUFQdnc3MWh0SXVPQXkyZVZ6d3NBX3dPemtxaUVV?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 12:02:25 GMT"
+    },
+    {
+      "headline_zh": "川普首年任期竟申報逾2.1萬筆證券交易",
+      "impact_zh": "龐大交易量引發利益衝突與內線交易檢視，恐提升政壇推動官員持股限制的法規風險。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美股大盤",
+        "金融股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXRKN3Z0andHTXp5WjRNQ2xkUjcxS2tCeHpfdG9EeFRpaGM1Q2IxZFM4akNkQm5IZkt6NnEwRFNsNUQ2VUpYaXdaQW5LZEFsNC1OcHhKNWczS0QxSDZ6RE9qbGFieUdvaHpsNldGczhQa1hTQjF2aGZiSl9wcUhlaENId0I5VWx1cGJFZ1NCM0IyY2M2LWtKRkVDX3I4WDYz0gGmAUFVX3lxTE9Dc2ZEcnpkNmxPUVphbjRJcnBpaGNsM0EyVXlsQTFwdmg3TWZXekcxSUR0cGp3RWttdU5NMkRFVkZlV280MHV1V0RQOWtrTzlLQTlRQkE5eGpXaF9Yajh2NC1ITkdqSmhYcFY2ZFlLeE9nTjFKWUdKaG12WDlVTzl3VWIxeTdJRldpOFpsbEdXM29abG1KejFLLWdnWVBBVEtXSHdtU2c?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 05:54:25 GMT"
     }
   ]
 }

@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/25 04:27",
+  "last_updated": "2026/12/25 14:42",
   "items": [
     {
-      "headline_zh": "川普示警晶片禁令掀貿易戰　美股面臨回檔壓力",
-      "impact_zh": "據華爾街日報，川普直指法案恐激化美中衝突並重挫股市，市場擔憂科技供應鏈承壓。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "簽晶片法案又延休戰！美中科技戰暫時喘口氣？",
+      "impact_zh": "PBS指出川普擬簽晶片法案並延長休戰，半導體與科技股供應鏈迎來短期政策緩解。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "半導體",
-        "美股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 12:58:00 GMT"
-    },
-    {
-      "headline_zh": "川普改口願簽晶片出口法案　美中貿易休兵延期",
-      "impact_zh": "據PBS報導，川普擬簽署管制法案但同時延長休兵期，多空政策信號引發市場高度觀望。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "半導體",
-        "關稅概念股"
+        "台積電/半導體",
+        "科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:51:30 GMT"
     },
     {
-      "headline_zh": "川普直言「晶片全來自台灣」　台廠地緣風險升溫",
-      "impact_zh": "據台北時報，川普再度點名台灣晶片壟斷，引發外界對後續關稅與供應鏈移轉政策的猜測。",
+      "headline_zh": "關稅重拳逼改行！瑞士刀大廠轉攻3D列印求生",
+      "impact_zh": "金融時報報導關稅迫使瑞士刀廠轉型，凸顯貿易政策對全球製造業供應鏈成本的衝擊。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "全球製造業"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT"
+    },
+    {
+      "headline_zh": "利益衝突疑雲？外媒爆川普家族抱3.6億加密幣",
+      "impact_zh": "媒體引述調查揭露川普家族加密持倉，恐引發監管機構與美國國會加強利益衝突審查。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "台股大盤"
+        "比特幣/加密貨幣",
+        "金融監管"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zbUVUZ3huMXp3NUpPWElObU00b1NHRHMyT1pZb0xveTIxMVJvZ0lvQlpRZGFoZ2cydmpEb2daQVVRRU9aeXVCOEprZnVoRTdyLWFZdjhxUXJFaXRoWjVJbXZ5YUFUNjRxeUROVGxkZUN1VlFORlFZT2Fn?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUhYQ1B3c2oyTTBxQWt2WEdHbFBFbEhxMmZhVl9Tb3FLYjM5MC1NNjVFMmtWWnZfb3JUM0JleFVnNXFaX19EUEhfVW1ZNlpoeGVlVHAxbmUxQ1pkVmxfNU9vaXBwMWpCUDhrWFFhOXpKLTQ4M2JFUlFUbFNNZkg2S29wNE9CMGRhcnc?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:42:57 GMT"
     },
     {
-      "headline_zh": "川普家族帝國蒸發數十億美元　資產大幅縮水",
-      "impact_zh": "據Yahoo財經報導，川普家族相關企業與資產遭遇巨額虧損，引發市場對其關聯資產的戒心。",
+      "headline_zh": "阿聯金主跳船！傳撤資川普家族加密銀行49%股權",
+      "impact_zh": "CNBC報導核心外資退場，顯示政經審查風險升溫，可能打擊該加密金融項目的推進。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "川普概念股",
-        "美股大盤"
+        "比特幣/加密貨幣",
+        "中東主權基金"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaG1WOVFxeFJIYVVlRnVYUTlyR1VyRVJDMWxXRm42T0R0UzdjdUh1Q25ablRvUVA2dFdiQUlRdXFPcG11SnJBQS1reUVBSWZaQmozbXFwZUFla2N5Z1ZUN2VLYjlHUU1vSFRIR2NYTUFQdnc3MWh0SXVPQXkyZVZ6d3NBX3dPemtxaUVV?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:02:25 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
     },
     {
-      "headline_zh": "涉調查疑慮　阿聯資金撤離川普家族加密事業",
-      "impact_zh": "據紐時報導，阿聯投資機構因擔憂監管調查抽離資金，恐打擊政商關聯加密專案之市場信任。",
+      "headline_zh": "民主黨調查山雨欲來！阿聯王室急切川普加密投資",
+      "impact_zh": "華爾街日報稱外資為避開調查退出，突顯華府政治角力對相關政商概念資產的合規壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣"
+        "比特幣/加密貨幣",
+        "美股金融板塊"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "headline_zh": "國會調查風險炸裂！阿聯資本撤出川普家族項目",
+      "impact_zh": "紐約時報指出中東資金撤離以避開政治調查，加劇市場對政商關聯項目的政策合規疑慮。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "比特幣/加密貨幣",
+        "政商概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:07:46 GMT"
-    },
-    {
-      "headline_zh": "調查揭川普加密企業吸金逾3.6億美元流向家族",
-      "impact_zh": "據ProPublica報導，其加密公司金流引發道德與監管爭議，市場關注後續法律審查風險。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "比特幣",
-        "加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 21:55:00 GMT"
+      "pubDate": "Wed, 23 Dec 2026 15:28:28 GMT"
     }
   ]
 }

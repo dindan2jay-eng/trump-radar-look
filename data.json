@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/26 04:25",
+  "last_updated": "2026/12/26 05:24",
   "items": [
     {
-      "headline_zh": "阿聯情報首長閃退川普加密項目，政治熱錢不玩了？",
-      "impact_zh": "主權資金疑因監管撤出川普項目，引發市場對合規與政商衝突的疑慮，壓抑相關投機氣氛。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
-    },
-    {
-      "headline_zh": "川普放話對加國車稅翻倍，底特律老神在在等拆彈",
-      "impact_zh": "市場對關稅威嚇鈍化，但若確定實施，將擾亂美加一體化的汽車零組件供應鏈與車廠利潤。",
+      "headline_zh": "川普訪中聚焦對台政策！地緣變數牽動供應鏈",
+      "impact_zh": "ABC指出川普訪中時對台立場備受矚目，美中台地緣角力升溫將牽動科技與半導體供應鏈評價。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "汽車零組件",
+        "台積電/半導體",
+        "美中概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhSS1hDWERtcmJTeHZKNXY2MGpZUUdjeWZ6Y05wb0hISXFjM2J2dzR3Ykt4b2tTVVFwczN2MzF6dk5pLTlnVkZZVjB0NFdvM1BBM3E1U0c1eUFCZmg2YU9VczR2TE1FbDNQZlJaX0U4ckx4QzMybjZRU2lQTGRNdTFMRmVlbThRVmtucExfLUJMZEkyVm5XbzA1MHNCSFAz0gGmAUFVX3lxTE9RdXNzT01UczhmQV9Ua0NJUTVqaXQ2V2RHUDN4bmQ3S1B1cDduV2J1NkV0ZFlJSzhTRWlHM1RMaUEyWTdRUnh2clBIekY2bFFnRjB4YUhKek10MS1BaGtPd0dleW1qZzBTTkJwRHNnTncyR2wxNHJyWVJxM3dwVnNQMEFQWEhka0xXVGVUbnFyd0VxdFJYRF9MdDc1MlViYjZqaHM5eXc?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 09:27:31 GMT"
+    },
+    {
+      "headline_zh": "傳川普擬翻倍加國汽車稅！市場淡定按兵不動",
+      "impact_zh": "Politico報導川普或倍增加拿大汽車關稅，目前市場視為談判籌碼，尚未引發汽車板塊恐慌拋售。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "汽車供應鏈",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
       "pubDate": "Fri, 25 Dec 2026 12:00:00 GMT"
     },
     {
-      "headline_zh": "美國會盯上川普加密版圖，中東金主聞風連夜跳船",
-      "impact_zh": "民主黨發動利益衝突調查使外資退縮，預告川普家族金融項目將面臨更嚴苛的監管寒流。",
+      "headline_zh": "聖誕震撼彈！川普簽署無煙煤課徵百分百關稅",
+      "impact_zh": "Fox Business報導川普基於國安重課無煙煤關稅，恐推升特定工業原料成本並刺激本土能源題材。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "美國政策股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkRjMmtTQm1BR2VxR3M1a0l5R0t3dFZId0Y1X3hsVlcwbTNtejdXVGFjT25BWXBEbkFmaHB6Qi1ndUZsT1BhM0RZU21zdGVYSndNSWZNN2JQR3ZSbERGY2VuQjdyZm5BUF8wN3FjcWxfUG50bW1fT2E5MTY2OWFScUU0ekxkcTMwOEIza2dueVJvY0ViLTlqUUZadjhIQTdGOHJZUGswcmLSAa4BQVVfeXFMUEJFTE5EWGdqX3kzNGJwaGE5UWh5QUpseVVPREdEU2JKZWlibmFmZjhrS29YQ0dTTnJFYWs1cGswdnVXY2p1N1VNd2g5NldKc2E3SEFrOTllQ0JMeFloMTd2UTlMVUN4WVFmX0VWcVpRMFRCS3BGYVJabExlZkZHWDI2Z0dhRHdWMVB1V3ZEVjMwVDdHZENHYzNfVERrRlEycHpwcjhrLU1mSDJuNzRn?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 03:10:26 GMT"
-    },
-    {
-      "headline_zh": "扛不住川普關稅！百年瑞士刀被迫改做3D列印",
-      "impact_zh": "傳統歐陸製造商受高關稅重擊被迫轉型，反映出口型跨國企業在貿易保護下的毛利壓縮風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT"
-    },
-    {
-      "headline_zh": "川普聖誕送大禮：無煙煤進口課100%天價關稅",
-      "impact_zh": "以國安為由課徵極限關稅，恐推高美國特種鋼鐵與重工業原物料成本，增添通膨膠著風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "鋼鐵原料",
-        "原物料概念股",
-        "美債"
+        "傳統能源",
+        "原物料"
       ],
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5",
       "pubDate": "Fri, 25 Dec 2026 14:38:00 GMT"
     },
     {
-      "headline_zh": "小孩帳戶躺著SpaceX？川普政策概念股掀新玩法",
-      "impact_zh": "川普支持政策搭配馬斯克光環，加深市場對未上市航太獨角獸的流動性與估值期待。",
-      "sentiment": "偏多題材",
+      "headline_zh": "遭立案調查前夕！阿聯要角退出川普加密銀行",
+      "impact_zh": "CNBC引述消息指出阿聯政要出脫近半持股，恐削弱川普家族加密金融項目的國際資本信任度與估值。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "低軌衛星",
-        "太空科技"
+        "比特幣",
+        "Web3金融"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGpzN0t0STJqNloxNU9JTU1IV1VlQXFiT1BlcjZFdDliQjdoeXo5SDk5WmNlU2I3YVdLbUY1aUN4Z1ZsdHBESDBmazJ2OFBRUS1hTWo0Q3Q0a0FadFNVR19QRDJ3X1Etc3RPdzJhN2Z2bkpPUWV0SnFtOVF6Q0xxcWljUXNNLUlwZUV5MnBYT2RlNEZLMWJR?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:35:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
+    },
+    {
+      "headline_zh": "川普關稅重擊！瑞士軍刀百年老店被迫跨界轉型",
+      "impact_zh": "金融時報報導瑞士軍刀業者因應高關稅轉向非刀具產品，顯示實體製造業面臨全球貿易壁壘衝擊。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "傳統製造",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:01:51 GMT"
+    },
+    {
+      "headline_zh": "國會調查山雨欲來！阿聯金主全面撤離川普項目",
+      "impact_zh": "Fox News報導國會審查壓力使外資迅速退場，市場正密切觀察美國監管機構對政商涉幣的政策走向。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "加密貨幣",
+        "政策法規"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkRjMmtTQm1BR2VxR3M1a0l5R0t3dFZId0Y1X3hsVlcwbTNtejdXVGFjT25BWXBEbkFmaHB6Qi1ndUZsT1BhM0RZU21zdGVYSndNSWZNN2JQR3ZSbERGY2VuQjdyZm5BUF8wN3FjcWxfUG50bW1fT2E5MTY2OWFScUU0ekxkcTMwOEIza2dueVJvY0ViLTlqUUZadjhIQTdGOHJZUGswcmLSAa4BQVVfeXFMUEJFTE5EWGdqX3kzNGJwaGE5UWh5QUpseVVPREdEU2JKZWlibmFmZjhrS29YQ0dTTnJFYWs1cGswdnVXY2p1N1VNd2g5NldKc2E3SEFrOTllQ0JMeFloMTd2UTlMVUN4WVFmX0VWcVpRMFRCS3BGYVJabExlZkZHWDI2Z0dhRHdWMVB1V3ZEVjMwVDdHZENHYzNfVERrRlEycHpwcjhrLU1mSDJuNzRn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 03:10:26 GMT"
     }
   ]
 }

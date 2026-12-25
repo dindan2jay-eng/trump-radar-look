@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/25 15:57",
+  "last_updated": "2026/12/25 17:36",
   "items": [
     {
-      "headline_zh": "川普宣布簽晶片出口法案並延長中美休兵",
-      "impact_zh": "PBS報導美中貿易休兵延長且擬簽署晶片法案，市場關注科技供應鏈政策走向與地緣風險變化。",
+      "headline_zh": "美中停火續命！川普稱將簽晶片出口法案",
+      "impact_zh": "貿易戰休兵加上晶片出口法案釋放政策信號，有利半導體供應鏈短期情緒修復。",
       "sentiment": "偏多題材",
       "sectors": [
         "台積電/半導體",
-        "美股科技股",
-        "關稅概念股"
+        "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:51:30 GMT"
     },
     {
-      "headline_zh": "阿聯大咖放棄川普家族加密銀行49%股權",
-      "impact_zh": "CNBC引述消息指出中東關鍵夥伴撤出川普相關加密金融計畫，引發對該項目合規與推展進度的關注。",
+      "headline_zh": "阿聯間諜酋長跳船！川普家族加密銀行失金主",
+      "impact_zh": "大股東因避嫌急撤，恐打亂川普概念加密項目的資金到位與牌照審批進程。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "比特幣/加密貨幣",
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
     },
     {
-      "headline_zh": "憂民主黨調查 阿聯王室退出川普加密投資",
-      "impact_zh": "華爾街日報報導外國資本因政治調查風險退出，顯示川普家族商業板塊面臨國會監督壓力。",
+      "headline_zh": "民主黨查帳槍口已對準！阿聯王室秒撤加密合資",
+      "impact_zh": "國會審查陰影逼退外資夥伴，突顯川普加密事業伴隨極高的政治與監管合規風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "金融監管概念"
+        "比特幣/加密貨幣",
+        "金融板塊"
       ],
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
       "pubDate": "Wed, 23 Dec 2026 10:00:00 GMT"
     },
     {
-      "headline_zh": "調查報導指川普父子關聯加密資產達3.66億",
-      "impact_zh": "外媒引述ProPublica調查披露川普家族龐大加密資產，加深市場對未來監管政策與利益衝突的討論。",
+      "headline_zh": "關稅重拳逼瘋老牌！瑞士軍刀改賣採菇刀求生",
+      "impact_zh": "川普關稅重擊傳統外銷模式，迫使歐洲傳產製造業加速轉移產品線與定價策略。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "歐股製造業"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT"
+    },
+    {
+      "headline_zh": "肥水不落外人田！川普父子被爆坐擁110億加密幣",
+      "impact_zh": "巨額利益重疊引發政界追查質疑，後續監管風向將牽動市場對川普題材幣的評價。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "比特幣/加密貨幣",
+        "美股金融股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUhYQ1B3c2oyTTBxQWt2WEdHbFBFbEhxMmZhVl9Tb3FLYjM5MC1NNjVFMmtWWnZfb3JUM0JleFVnNXFaX19EUEhfVW1ZNlpoeGVlVHAxbmUxQ1pkVmxfNU9vaXBwMWpCUDhrWFFhOXpKLTQ4M2JFUlFUbFNNZkg2S29wNE9CMGRhcnc?oc=5",
       "pubDate": "Fri, 25 Dec 2026 05:42:57 GMT"
     },
     {
-      "headline_zh": "國會審查壓力升溫 阿聯資金全面切割川普項目",
-      "impact_zh": "Fox News指出國會審查升溫致使外資撤出，市場評估政商關係爭議對川普關聯概念股的連帶影響。",
+      "headline_zh": "惹不起先送人！阿聯金主無償捐贈川普合資股權",
+      "impact_zh": "合作方急於切割政治爭端，凸顯政商裙帶關聯可能為合作企業帶來額外合規成本。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "美股金融股"
+        "比特幣/加密貨幣",
+        "川普概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkRjMmtTQm1BR2VxR3M1a0l5R0t3dFZId0Y1X3hsVlcwbTNtejdXVGFjT25BWXBEbkFmaHB6Qi1ndUZsT1BhM0RZU21zdGVYSndNSWZNN2JQR3ZSbERGY2VuQjdyZm5BUF8wN3FjcWxfUG50bW1fT2E5MTY2OWFScUU0ekxkcTMwOEIza2dueVJvY0ViLTlqUUZadjhIQTdGOHJZUGswcmLSAa4BQVVfeXFMUEJFTE5EWGdqX3kzNGJwaGE5UWh5QUpseVVPREdEU2JKZWlibmFmZjhrS29YQ0dTTnJFYWs1cGswdnVXY2p1N1VNd2g5NldKc2E3SEFrOTllQ0JMeFloMTd2UTlMVUN4WVFmX0VWcVpRMFRCS3BGYVJabExlZkZHWDI2Z0dhRHdWMVB1V3ZEVjMwVDdHZENHYzNfVERrRlEycHpwcjhrLU1mSDJuNzRn?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 03:10:26 GMT"
-    },
-    {
-      "headline_zh": "瑞士軍刀因川普關稅轉型 改推3D列印產線",
-      "impact_zh": "金融時報報導百年企業因關稅成本被迫調整產品線，反映貿易政策對傳統製造業供應鏈的實質衝擊。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "關稅概念股",
-        "傳產製造業"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:01:51 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:58:35 GMT"
     }
   ]
 }

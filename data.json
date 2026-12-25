@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026/12/25 18:32",
+  "last_updated": "2026/12/25 19:29",
   "items": [
     {
-      "headline_zh": "美中休戰延長！川普將簽晶片出口法案",
-      "impact_zh": "暫緩關稅戰火並明確晶片規範，有助緩解半導體供應鏈短期政策不確定性。",
+      "headline_zh": "美中休兵再延！川普放行晶片出口法案",
+      "impact_zh": "晶片管制暫露曙光，美中貿易緊張降溫，有利半導體供應鏈短期信心回穩。",
       "sentiment": "偏多題材",
       "sectors": [
-        "半導體",
-        "美中貿易概念股"
+        "台積電/半導體",
+        "美股科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:51:30 GMT"
     },
     {
-      "headline_zh": "阿聯情報首長跳船！斷開川普加密銀行近半股權",
-      "impact_zh": "核心外資合夥人緊急撤資切割，市場對川普家族加密金融項目的政治與監管風險升溫。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "加密貨幣",
-        "金融監管"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
-    },
-    {
-      "headline_zh": "被川普關稅痛擊！瑞士軍刀逼到轉型做3D列印",
-      "impact_zh": "傳統歐洲製造業承受關稅衝擊而被迫轉型，印證關稅措施正實質改變全球製造業生態。",
+      "headline_zh": "關稅重拳逼瘋老牌！瑞士刀改做採菇與3D列印",
+      "impact_zh": "傳產遭川普關稅實質打擊，外銷企業面臨供應鏈與產品線重組陣痛期。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "歐洲製造業"
+        "全球傳產製造"
       ],
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:01:51 GMT"
+      "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT"
     },
     {
-      "headline_zh": "遭掀底！川普父子被查出坐擁3.6億美元加密幣",
-      "impact_zh": "鉅額私人幣圈利益被攤在陽光下，恐引發利益衝突質疑與國會更嚴格的立法審查。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "說好的不沾鍋？外媒抓包川普家族撈走3.6億加密幣",
+      "impact_zh": "調查披露川普家族涉鉅額加密資產，恐加劇監管機構調查力度並引發政治風暴。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "比特幣",
-        "Web3概念"
+        "加密貨幣監管"
       ],
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUhYQ1B3c2oyTTBxQWt2WEdHbFBFbEhxMmZhVl9Tb3FLYjM5MC1NNjVFMmtWWnZfb3JUM0JleFVnNXFaX19EUEhfVW1ZNlpoeGVlVHAxbmUxQ1pkVmxfNU9vaXBwMWpCUDhrWFFhOXpKLTQ4M2JFUlFUbFNNZkg2S29wNE9CMGRhcnc?oc=5",
       "pubDate": "Fri, 25 Dec 2026 05:42:57 GMT"
     },
     {
-      "headline_zh": "民主黨清算將至？阿聯皇室閃退川普加密合資案",
-      "impact_zh": "民主黨國會調查威脅迫使中東主權資金止損退出，加劇美國加密政策政治化風險。",
+      "headline_zh": "嗅到政治火藥味！阿聯酋間諜酋長急拋川普加密銀行股份",
+      "impact_zh": "中東核心金主大砍49%股權跳船，川普家族金融旗艦計畫受阻，添增不確定性。",
       "sentiment": "偏空警訊",
       "sectors": [
         "加密貨幣",
-        "地緣政治"
+        "金融科技"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
+    },
+    {
+      "headline_zh": "民主黨查帳大刀殺到！阿聯皇室火速切割川普加密項目",
+      "impact_zh": "國會審查壓力擴大，外資機構為規避地緣與法遵風險提前撤資，打擊板塊流動性。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "地緣政治概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
       "pubDate": "Fri, 25 Dec 2026 09:36:11 GMT"
     },
     {
-      "headline_zh": "怕爆國會查水表！阿聯金主無償捐股斷尾求生",
-      "impact_zh": "外國投資人寧願捐出持股也不願捲入美國政爭，突顯政治風險對跨境資本流動的威懾。",
+      "headline_zh": "股權直接用送的？阿聯金主急捐川普加密持股避險",
+      "impact_zh": "投資人寧可捐股脫身，規避國會審查意味濃厚，實質影響與後續效應仍待觀察。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "跨國投資",
-        "加密貨幣"
+        "加密貨幣",
+        "政策法規概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3?oc=5",
       "pubDate": "Wed, 23 Dec 2026 17:58:35 GMT"

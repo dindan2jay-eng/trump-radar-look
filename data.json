@@ -1,71 +1,72 @@
 {
-  "last_updated": "2026/12/26 17:24",
+  "last_updated": "2026/12/26 19:18",
   "items": [
     {
-      "headline_zh": "關稅退稅破千億！政府把收來的錢吐回企業",
-      "impact_zh": "千億退稅舒緩企業現金流，但凸顯關稅政策執行混亂與財政缺口隱憂。",
+      "headline_zh": "耶誕行情照樣補刀！川普放話照簽晶片出口法案",
+      "impact_zh": "晶片出口禁令直接牽動全球半導體供應鏈出口配額，壓抑科技股反彈氣勢。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "美股科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 09:18:33 GMT"
+    },
+    {
+      "headline_zh": "關稅戰反噬！美政府吐出千億美元退稅創紀錄",
+      "impact_zh": "巨額退稅加劇美國財政赤字壓力，但部分緩解進口製造商與零售通路的成本負擔。",
       "sentiment": "偏多題材",
       "sectors": [
-        "跨國貿易",
-        "關稅概念股"
+        "關稅概念股",
+        "美債",
+        "零售/消費"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
       "pubDate": "Fri, 25 Dec 2026 13:19:30 GMT"
     },
     {
-      "headline_zh": "阿聯間諜酋長跳船！川普家族加密銀行玩不下去？",
-      "impact_zh": "關鍵中東大金主撤資49%，打擊川普加密帝國信譽，市場質疑政治與金融糾葛。",
+      "headline_zh": "阿聯酋大老跳船！川普家族加密銀行49%股權泡湯",
+      "impact_zh": "關鍵外資大股東撤出，川普概念金融專案推進受挫，引發相關加密資產估值疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
+        "加密貨幣",
+        "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 21:23:37 GMT"
     },
     {
-      "headline_zh": "洗錢還是發大財？川普家族被爆爽收3.6億加密幣",
-      "impact_zh": "鏈上調查顯示巨額資金流向家族錢包，引爆政商利益衝突調查與監管風險。",
+      "headline_zh": "狠課100%暴利稅！川普親簽無煙煤關稅重擊原料",
+      "impact_zh": "進口成本翻倍衝擊高階鋼鐵冶煉業，迫使供應鏈重組並推升通膨隱憂。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "比特幣",
-        "Web3/DeFi"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanlVM0ZIbzNlWmIxakNfZ3YwX014NmN5VDdkNXhJSFl3Q0tVN1hBU3VWeno4ZTRwYVB6TW1ha3ZxUzlsTU96RGRtTnVxWnpfLVczV0tOMWFReHJEeUVrUjNKVGFzRWVlYzVJcDMwX0t5OHI2SGNCZmxWa1FjTUFDZDM4Zi1NMHEtQ1FHMzFzWnZxb2RQeTljQlp1ekdCS3Z4OERmelJVakp2UnNLZVA2YThlQUxqVlk?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 07:13:56 GMT"
-    },
-    {
-      "headline_zh": "恐嚇成習慣？川普嗆加碼加拿大車稅市場根本懶得理",
-      "impact_zh": "市場對關稅威脅逐漸鈍化，北美汽車供應鏈暫無恐慌性拋售，轉為觀望態度。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "汽車零組件",
-        "美股工業板塊"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "headline_zh": "無煙煤直接課100%！川普又在能源政策玩極端",
-      "impact_zh": "懲罰性關稅重塑重工業與能源成本結構，短期內推升原物料波動風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "傳統能源",
-        "原物料概念股"
+        "原物料/鋼鐵",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
       "pubDate": "Fri, 25 Dec 2026 00:38:00 GMT"
     },
     {
-      "headline_zh": "不是AI泡沫！川普牛市背後暗藏引爆市場的未知炸彈",
-      "impact_zh": "分析警示高通膨、財政赤字累積等非科技結構性風險，恐終結多頭榮景。",
+      "headline_zh": "經濟警報大響！投資人對川普經濟學投下猶豫票",
+      "impact_zh": "市場對停滯性通膨與政策不確定性的擔憂加劇，高檔美股承壓並推升避險情緒。",
       "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
         "美債"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0JEUlRfejRfWUN4bUFMUnRURGlhY2VXbkhGbHdiSk5iVWFiai1WS1FSVFhOQVNELURUSEtzRU9reWVsQ0d1V1lEOUpFck51QWx5M2hqQjNNaWlPTXRHOVd0Ym5ZS3ZPWU12MUMtSWRCT3pfRG1aSGtMd0lIRVEzX0Y5dHFFZGhGWkhJemdaSTBSdDVNR0cwaWNtXzllcUFHNWdwOWlkano2RnJOenRBQnZTQVdyYUxIQkpnQnRkdU1jeWYybENEMzhxVQ?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 09:06:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 09:48:02 GMT"
+    },
+    {
+      "headline_zh": "金庫通私囊？川普加密錢包遭爆暗藏3.6億美元",
+      "impact_zh": "涉潛在利益衝突恐招致監管機關調查，打擊去中心化金融板塊的市場信任度。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "加密貨幣",
+        "去中心化金融"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanZQSElFVU8yREF1UmY1VzBqbVBGeU5Sd2NmejE1RmN1ZzEyblhic0JGUFAwd05BQkpiNHpVbHVZcHI4ZkVHOUlvcjAtR2NsUnQ4di0xSmFCZ2czQjExV29YbEFKVFZBOXhDRHdyRzB3cHUwdmhLMnJZNVVscmhreTk0T1RpUjdzQ2xUOUgwYUpJUUIxVFE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:25:04 GMT"
     }
   ]
 }

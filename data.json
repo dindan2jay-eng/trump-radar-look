@@ -1,71 +1,68 @@
 {
-  "last_updated": "2026/12/27 08:20",
+  "last_updated": "2026/12/27 10:34",
   "items": [
     {
-      "headline_zh": "跟單總統能發財？川普三大持股曝光引熱議",
-      "impact_zh": "投資人緊盯總統個人持倉帶來的跟風效應，相關標的短期或湧入跟單資金與投機買盤。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股個股",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2hmQ1IwY1d0UUZGWVlUbEoya2VkcXRfWnB0cmFZdG42V3JHMGRJeVc5bXBlYTBHaVBOQUxhZVJqcUczSThvR3NDQmVBWTE3STV1QlJ2TllBQmJ1dExRTm5BVjB4Y096Y1FMWTNhcWhVT2tGTXg3SGVsQmJvOURIOTFHS3RQbmhTMHk4N0lZblBicDQ5WWNoSkRrTQ?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 16:26:02 GMT"
-    },
-    {
-      "headline_zh": "關稅大刀砍向無煙煤！川普簽署百分之百重稅",
-      "impact_zh": "傳統能源與採礦進口成本飆升，可能推升相關工業原料成本，衝擊鋼鐵與發電供應鏈。",
+      "headline_zh": "川普錢包被抄底！傳3.6億美元流入家族",
+      "impact_zh": "鏈上追蹤揭露巨額資金流向川普家族，恐引發監管機構對政商利益衝突與加密合規的審查風暴。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "原物料/煤炭",
-        "鋼鐵工業",
-        "關稅概念股"
+        "比特幣",
+        "監管合規"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 00:38:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanlVM0ZIbzNlWmIxakNfZ3YwX014NmN5VDdkNXhJSFl3Q0tVN1hBU3VWeno4ZTRwYVB6TW1ha3ZxUzlsTU96RGRtTnVxWnpfLVczV0tOMWFReHJEeUVrUjNKVGFzRWVlYzVJcDMwX0t5OHI2SGNCZmxWa1FjTUFDZDM4Zi1NMHEtQ1FHMzFzWnZxb2RQeTljQlp1ekdCS3Z4OERmelJVakp2UnNLZVA2YThlQUxqVlk?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 16:14:01 GMT"
     },
     {
-      "headline_zh": "加拿大汽車關稅威脅重擊美製造商自身利益",
-      "impact_zh": "北美高度整合的汽車供應鏈恐面臨中斷與成本墊高風險，引發北美車廠毛利率擔憂。",
+      "headline_zh": "關稅大棒揮向加拿大！美系車廠先挨重拳",
+      "impact_zh": "針對加拿大汽車的加稅威脅若落實，將破壞北美高度整合的汽車供應鏈，衝擊傳統車廠成本。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "汽車產業",
-        "供應鏈/製造",
+        "汽車工業",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
       "pubDate": "Sat, 26 Dec 2026 13:27:06 GMT"
     },
     {
-      "headline_zh": "川普加密錢包遭查！爆家族關聯資金逾三億美元",
-      "impact_zh": "監管審查陰影籠罩相關DeFi專案與川普系代幣，若監管升級將加劇幣圈政策與法律風險。",
+      "headline_zh": "2026普遍關稅幽靈重現，全球供應鏈皮皮挫",
+      "impact_zh": "廣泛性關稅威脅重回大眾視野，令跨國製造業與外貿企業面臨毛利率壓縮與通膨死灰復燃風險。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣",
-        "DeFi專案"
+        "關稅概念股",
+        "跨國製造業"
       ],
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanlVM0ZIbzNlWmIxakNfZ3YwX014NmN5VDdkNXhJSFl3Q0tVN1hBU3VWeno4ZTRwYVB6TW1ha3ZxUzlsTU96RGRtTnVxWnpfLVczV0tOMWFReHJEeUVrUjNKVGFzRWVlYzVJcDMwX0t5OHI2SGNCZmxWa1FjTUFDZDM4Zi1NMHEtQ1FHMzFzWnZxb2RQeTljQlp1ekdCS3Z4OERmelJVakp2UnNLZVA2YThlQUxqVlk?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 16:14:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTlc3QlhlbVVFWUlWdHBWamg3NzV6WVVsUzRPMHQyUXBTV0ZlN0pIU0tIYVZpd1RLSlcxSWtuQVU1azNoeDMxb2FQLXUxa3JDMTBuclFWWXNRa3prQ0Rvd0pSMDVQOWZUZFZJcFd5OVNHdnUzOGxkZjN6aGFfdk1udldqZTRnRDNyWTJya2FGeFhFU2ZuNm4zdjFidThoS2VDdWFlbmRxRG5XOGg5SXh4RGZnaVFCSjN0ZXFPdmFJaGFFNVBxYlhhbkFPemd6VERaeWl4VW41UVczVlpJR1FLbktuNXZrWUVnZDhld2sxLVRzWk9qQVNqbFEwbnhXMXFsV04wYQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 21:35:25 GMT"
     },
     {
-      "headline_zh": "關稅逼人！瑞士軍刀被迫轉型求生搞3D列印",
-      "impact_zh": "凸顯川普關稅實質衝擊歐陸傳統製造業出口，逼迫跨國供應鏈與終端消費品重新布局。",
+      "headline_zh": "瑞士刀被迫轉型！百年工藝遭關稅逼著長大",
+      "impact_zh": "傳統製造業為規避關稅轉向高附加價值新技術，顯示關稅正實質改變跨國消費品定價與生產模式。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "歐洲製造業",
-        "消費品",
-        "關稅概念股"
+        "傳統製造",
+        "3D列印"
       ],
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 05:00:09 GMT"
+      "pubDate": "Fri, 25 Dec 2026 05:01:51 GMT"
     },
     {
-      "headline_zh": "川普迷因幣脫鉤？社群熱炒走勢對決狗狗幣",
-      "impact_zh": "政治社群狂熱推動迷因幣話題，資金輪動頻繁但極易暴起暴落，投機氣氛主導盤面。",
+      "headline_zh": "跟單總統？川普前三大重倉持股引爆散戶跟風",
+      "impact_zh": "總統投資組合曝光常伴隨政治行情與散戶跟單效應，可能在短線內推升特定標的波動與流動性溢價。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "迷因幣",
-        "加密貨幣"
+        "美股大盤",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2hmQ1IwY1d0UUZGWVlUbEoya2VkcXRfWnB0cmFZdG42V3JHMGRJeVc5bXBlYTBHaVBOQUxhZVJqcUczSThvR3NDQmVBWTE3STV1QlJ2TllBQmJ1dExRTm5BVjB4Y096Y1FMWTNhcWhVT2tGTXg3SGVsQmJvOURIOTFHS3RQbmhTMHk4N0lZblBicDQ5WWNoSkRrTQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 16:26:02 GMT"
+    },
+    {
+      "headline_zh": "蹭川普熱度割韭菜？迷因幣走勢分歧藏殺機",
+      "impact_zh": "政治迷因幣與主流代幣連動脫鉤，反映炒作資金高度集中且缺乏基本面支撐，投機風險劇烈。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "比特幣",
+        "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTVoX2p1NDF0ZEZiT0ZlTzJvcWNSU1Q4djZpdEpXVnZCZGY2UEt0bkFIQmczV3FoOVdFSVBQTnF6SENRWHNzYVJCZ3NIcURCN2RvYjgteFFhRGdoblNHS3F6R1U4NGNpZmtYZTRBZ1NTY3BjSHZUSVVCbXJ0bHltcW9QR1dHRWNtbGJieWlraDdPUzNfOXV5dU1ndVc4STVBZ1A1V2dHOHl0aUlENENidFRvLTY2YmU3QUQ0bg?oc=5",
       "pubDate": "Sat, 26 Dec 2026 20:37:00 GMT"

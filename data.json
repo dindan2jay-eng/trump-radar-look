@@ -1,70 +1,71 @@
 {
-  "last_updated": "2026/12/28 04:19",
+  "last_updated": "2026/12/28 05:21",
   "items": [
     {
-      "headline_zh": "白宮示警晶片法案恐加速台海衝突",
-      "impact_zh": "據Axios引述白宮說法，地緣政治風險引發半導體與台海供應鏈震盪擔憂。",
+      "headline_zh": "Axios揭白宮警告：晶片法恐引地緣風險",
+      "impact_zh": "據Axios報導，針對晶片法與台海局勢之言論，引發市場對半導體供應鏈地緣風險的擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "地緣政治概念股"
+        "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
       "pubDate": "Sun, 27 Dec 2026 18:51:34 GMT"
     },
     {
-      "headline_zh": "好市多獲近5億美元關稅退稅宣布降價",
-      "impact_zh": "Kiplinger報導關稅退款使零售巨頭直接回饋消費端，緩解市場通膨預期。",
+      "headline_zh": "Costco獲4.89億關稅退稅後宣布降價",
+      "impact_zh": "據Kiplinger報導，大額關稅退稅減輕零售商成本壓力，有助終端物價放緩並改善獲利預期。",
       "sentiment": "偏多題材",
       "sectors": [
-        "美股零售",
+        "零售消費",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3U2YUNjcm93S1duSXlDcmhLS1F1V2lDemF1eUF1Ry1LYTZ6ZW5qZXJoTUtqVXM5bVNlc1ltZXJtVzJPMzF6WC1JVGd4U2xOQUlMU2I5UHNlREg2X1lTQjd1clM4Z1N5NU85Vk9jSmlkeEw4VHRhdDNPbVIzcUd1MXhZSkhRXy1pVjF2ckgyQ1o?oc=5",
       "pubDate": "Sat, 26 Dec 2026 14:43:49 GMT"
     },
     {
-      "headline_zh": "美股拉響警報！投資人消化川普經濟利空",
-      "impact_zh": "The Motley Fool指出宏觀數據浮現雜音，引發資金對經濟政策前景的避險情緒。",
+      "headline_zh": "媒體追查川普關聯錢包湧入3.66億美元",
+      "impact_zh": "據The Defiant引述報導，相關加密資產流向引發市場對政治人物涉入幣圈及其監管影響的關注。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "比特幣",
+        "加密貨幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG4xLWFxVUI2NTlLdE11bFByNjVwU2RsNVllT0tkYkY3Zld0U2RObHpYUlgyc0ZYbnRJSzlpNnNmREpjbTUtQTJjT1Q0MXBsc08yeXV6dE9Gc2Nha1dVdl9SbXhkUU5aUmNJaXNpOEJwREJleDlmbmJ3ekhSelFUOGh3WE1vTzJkWGEyVU9wczE1dnVPNkE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 06:11:08 GMT"
+    },
+    {
+      "headline_zh": "川普概念股蒸發30億 大盤指數型表現勝出",
+      "impact_zh": "據Yahoo Finance報導，政治概念股劇烈震盪，促使市場資金更加青睞廣泛分散的大盤標的。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
+        "美股",
+        "川普概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVF91bnhkR2ZCdlNlUVVld0QwWGFjcmdlSG9KWnkyX1o3TEVTeUVRRW9NUzlRS3o5Ujl6Y1RqVUVpd20yY1pHNmd0TFZkdklETFdzcUoydWFuZU4yYmd3MFVaT29ONURYbmYtTkQ5bjRjRUw3dWNkQ2Y5NnlOd01NdTk2TXA1dk1ha1R5Zl9ONENYV25QZWNZY2JSc0pHRHFoQ2lrUTRiMGRFQnlDalhTYUE0TTFndVp6WHZJa2pPQ2ZfcHBGbHFKY3BTakNFbmt6WTVWUVZhUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:31:17 GMT"
+    },
+    {
+      "headline_zh": "美股現警訊 投資人評估川普經濟數據",
+      "impact_zh": "據Motley Fool報導，經濟消息引發市場疑慮，投資人聚焦政策延續性與宏觀基本面走勢。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "美股",
         "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
       "pubDate": "Sat, 26 Dec 2026 09:48:02 GMT"
     },
     {
-      "headline_zh": "調查追出川普關聯加密錢包達3.6億美元",
-      "impact_zh": "The Defiant引述調查揭露龐大金流，市場聚焦加密貨幣潛在監管審查與政策利益衝突。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "SpaceX加持 川普相關帳戶單日破百萬",
+      "impact_zh": "據The Next Web報導，科技巨頭合作引發大量用戶加入，帶動市場對航太與社群整合的題材想像。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "比特幣/加密貨幣",
-        "金融監管概念"
+        "太空科技",
+        "社群平台"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG4xLWFxVUI2NTlLdE11bFByNjVwU2RsNVllT0tkYkY3Zld0U2RObHpYUlgyc0ZYbnRJSzlpNnNmREpjbTUtQTJjT1Q0MXBsc08yeXV6dE9Gc2Nha1dVdl9SbXhkUU5aUmNJaXNpOEJwREJleDlmbmJ3ekhSelFUOGh3WE1vTzJkWGEyVU9wczE1dnVPNkE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 06:11:08 GMT"
-    },
-    {
-      "headline_zh": "民主黨施壓！阿聯酋資本撤出川普加密事業",
-      "impact_zh": "外媒報導中東資本因政經壓力退出，加劇市場對特定政治概念幣與區塊鏈項目的疑慮。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣/加密貨幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXJYczc1YVJ2TXFnNzJyak8zaW9MN0diT3o4UFZwNDNzMUs4aXlfS29WR2ZWX2tmUmVKMmhncDYxamliUEEyVlJON2QyTDVNUGZGSFphYmF1MlRaNk1RTkdSVThoa0FvNm1WdHRObGJkazdxYTh6WnZfRnhEQTEtRTFwblhlRmNoRVBUSV9WWC00enhzX010SjhLT3lJM1NTakpjcWhaS2FabFFQMDlF?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 11:39:44 GMT"
-    },
-    {
-      "headline_zh": "個人品牌蒸發30億！川普指數概念股反大贏",
-      "impact_zh": "Yahoo Finance指出市場偏好追捧政策受惠指數，而非基本面堪憂的個人概念股。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "美股大盤",
-        "川普概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVF91bnhkR2ZCdlNlUVVld0QwWGFjcmdlSG9KWnkyX1o3TEVTeUVRRW9NUzlRS3o5Ujl6Y1RqVUVpd20yY1pHNmd0TFZkdklETFdzcUoydWFuZU4yYmd3MFVaT29ONURYbmYtTkQ5bjRjRUw3dWNkQ2Y5NnlOd01NdTk2TXA1dk1ha1R5Zl9ONENYV25QZWNZY2JSc0pHRHFoQ2lrUTRiMGRFQnlDalhTYUE0TTFndVp6WHZJa2pPQ2ZfcHBGbHFKY3BTakNFbmt6WTVWUVZhUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:31:17 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ0NCNlg5NmxUQzIzblo5QzFiT3BhQWhOR3Vfc185NktFNkYwdi0waXkzSTVSb0VmaGMwbUFHSDBKU0k0VzVKeUlQNVoxM2t4RU0zMmJJa1UyNzZQQTVFMnBnUkZVMFJXSWgwa1RaM2FlTVJ1NUlxckJxbXIyT1NDSVZHQU5GZC1ZVVE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 13:59:37 GMT"
     }
   ]
 }

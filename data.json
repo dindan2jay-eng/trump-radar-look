@@ -1,73 +1,71 @@
 {
-  "last_updated": "2026/12/27 16:32",
+  "last_updated": "2026/12/27 17:24",
   "items": [
     {
-      "headline_zh": "川普前三大持股曝光！跟單韭菜還是利益衝突？",
-      "impact_zh": "持股曝光引發散戶跟單效應，同時引發特定產業政策受惠質疑與市場關注。",
+      "headline_zh": "川普揚言對加國汽車關稅翻倍 市場淡定觀望",
+      "impact_zh": "外媒報導汽車關稅恐衝擊北美供應鏈，但市場目前多解讀為談判籌碼。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "美股大盤",
+        "汽車零組件",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "headline_zh": "外媒指川普關稅威脅重燃 學名藥供應鏈拉警報",
+      "impact_zh": "分析指出重啟普遍性關稅將增加進口成本，可能為生技與製藥類股帶來定價壓力。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "製藥生技",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTlc3QlhlbVVFWUlWdHBWamg3NzV6WVVsUzRPMHQyUXBTV0ZlN0pIU0tIYVZpd1RLSlcxSWtuQVU1azNoeDMxb2FQLXUxa3JDMTBuclFWWXNRa3prQ0Rvd0pSMDVQOWZUZFZJcFd5OVNHdnUzOGxkZjN6aGFfdk1udldqZTRnRDNyWTJya2FGeFhFU2ZuNm4zdjFidThoS2VDdWFlbmRxRG5XOGg5SXh4RGZnaVFCSjN0ZXFPdmFJaGFFNVBxYlhhbkFPemd6VERaeWl4VW41UVczVlpJR1FLbktuNXZrWUVnZDhld2sxLVRzWk9qQVNqbFEwbnhXMXFsV04wYQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 21:35:25 GMT"
+    },
+    {
+      "headline_zh": "非營利機構曝川普關聯錢包 坐擁逾三億美元加密幣",
+      "impact_zh": "ProPublica調查引發市場對監管利益衝突與幣圈政策走向的高度關注。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "比特幣",
+        "加密貨幣"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG4xLWFxVUI2NTlLdE11bFByNjVwU2RsNVllT0tkYkY3Zld0U2RObHpYUlgyc0ZYbnRJSzlpNnNmREpjbTUtQTJjT1Q0MXBsc08yeXV6dE9Gc2Nha1dVdl9SbXhkUU5aUmNJaXNpOEJwREJleDlmbmJ3ekhSelFUOGh3WE1vTzJkWGEyVU9wczE1dnVPNkE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 01:18:18 GMT"
+    },
+    {
+      "headline_zh": "川普前三大持股曝光 投資版圖成市場風向球",
+      "impact_zh": "外媒揭露其核心持股標的，市場關注資金是否引發特定板塊的跟風效應。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "美股",
         "川普概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2hmQ1IwY1d0UUZGWVlUbEoya2VkcXRfWnB0cmFZdG42V3JHMGRJeVc5bXBlYTBHaVBOQUxhZVJqcUczSThvR3NDQmVBWTE3STV1QlJ2TllBQmJ1dExRTm5BVjB4Y096Y1FMWTNhcWhVT2tGTXg3SGVsQmJvOURIOTFHS3RQbmhTMHk4N0lZblBicDQ5WWNoSkRrTQ?oc=5",
       "pubDate": "Sat, 26 Dec 2026 16:26:02 GMT"
     },
     {
-      "headline_zh": "以為沒事了？川普全面關稅大刀再度出鞘！",
-      "impact_zh": "關稅威脅死灰復燃，加劇全球供應鏈成本與製造業通膨反撲的擔憂。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "全球供應鏈",
-        "關稅概念股",
-        "生技製藥"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTlc3QlhlbVVFWUlWdHBWamg3NzV6WVVsUzRPMHQyUXBTV0ZlN0pIU0tIYVZpd1RLSlcxSWtuQVU1azNoeDMxb2FQLXUxa3JDMTBuclFWWXNRa3prQ0Rvd0pSMDVQOWZUZFZJcFd5OVNHdnUzOGxkZjN6aGFfdk1udldqZTRnRDNyWTJya2FGeFhFU2ZuNm4zdjFidThoS2VDdWFlbmRxRG5XOGg5SXh4RGZnaVFCSjN0ZXFPdmFJaGFFNVBxYlhhbkFPemd6VERaeWl4VW41UVczVlpJR1FLbktuNXZrWUVnZDhld2sxLVRzWk9qQVNqbFEwbnhXMXFsV04wYQ?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 21:35:25 GMT"
-    },
-    {
-      "headline_zh": "抓到了！外媒爆川普關聯錢包狂吞3.6億鎂",
-      "impact_zh": "巨額鏈上資產引發監管與利益衝突質疑，但也強化市場對川普力挺加密業的預期。",
+      "headline_zh": "外媒曝川普帳戶含SpaceX股票 太空題材受矚目",
+      "impact_zh": "退伍軍人帳戶配置引發討論，帶動未上市航太龍頭概念的市場話題。",
       "sentiment": "偏多題材",
       "sectors": [
-        "比特幣/加密貨幣",
-        "Web3概念股"
+        "太空航太",
+        "國防概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG4xLWFxVUI2NTlLdE11bFByNjVwU2RsNVllT0tkYkY3Zld0U2RObHpYUlgyc0ZYbnRJSzlpNnNmREpjbTUtQTJjT1Q0MXBsc08yeXV6dE9Gc2Nha1dVdl9SbXhkUU5aUmNJaXNpOEJwREJleDlmbmJ3ekhSelFUOGh3WE1vTzJkWGEyVU9wczE1dnVPNkE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 01:18:18 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzBQTERqY3JkUWRidmxrbWx6N19ieDI5UV9TSWc2RVV2dG44Rzg3S3I5QjM5Y0ZCakRuaUNtbnNWcXZEN19QSi13XzdCcjd4QVRTY2ZDa1duSTdTanZ6MEstWXZSMFI0Q2RYSGZDb2ZzT2tRSHc4eUJzSzB5YlNIYTFYNHJnR1RPc2ZfY3F3MDlnVmRP0gGuAUFVX3lxTE1LcGxWRlhHcDJLX3dqVFVtbUUwU2tGV3hyanlKeTlrd0lrMlU1ZmpVMjNXVjVGaDIzMXBYaVl0c1lITk9uZWlyTzhQd2FLZmg0cHhobHYxQkxkTUMya1dsN0JQbDRJcGdyUWxVWVZ2UGVhclcyT1ZLd0hFanBHRjZ2T1A3MndlWk5oMFlzYW5BR3VwUmNtOTlSbHAxRmoxb19UOXlkbk5CMG5qSXVMUQ?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 15:45:59 GMT"
     },
     {
-      "headline_zh": "川普迷因幣比狗狗幣更狂？投機熱錢大洗牌",
-      "impact_zh": "政治名牌迷因幣迅速瓜分市場流動性，投機情緒升溫但波動風險同步劇增。",
+      "headline_zh": "川普迷因幣走勢異於老牌幣 投機資金流向生變",
+      "impact_zh": "財經媒體比對走勢差異，顯示迷因幣板塊受政治話題驅動，波動加劇。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣/加密貨幣",
+        "加密貨幣",
         "迷因幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTVoX2p1NDF0ZEZiT0ZlTzJvcWNSU1Q4djZpdEpXVnZCZGY2UEt0bkFIQmczV3FoOVdFSVBQTnF6SENRWHNzYVJCZ3NIcURCN2RvYjgteFFhRGdoblNHS3F6R1U4NGNpZmtYZTRBZ1NTY3BjSHZUSVVCbXJ0bHltcW9QR1dHRWNtbGJieWlraDdPUzNfOXV5dU1ndVc4STVBZ1A1V2dHOHl0aUlENENidFRvLTY2YmU3QUQ0bg?oc=5",
       "pubDate": "Sat, 26 Dec 2026 20:37:00 GMT"
-    },
-    {
-      "headline_zh": "加國汽車關稅恐翻倍！華爾街居然還在裝睡？",
-      "impact_zh": "北美跨國車廠供應鏈面臨重稅壓力，市場暫時麻木可能低估了斷鏈與成本暴增風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "汽車零組件",
-        "關稅概念股",
-        "北美跨國製造"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 12:00:00 GMT"
-    },
-    {
-      "headline_zh": "被川普關稅痛扁！瑞士刀轉型求生做3D列印",
-      "impact_zh": "百年傳產遭高關稅重創被迫重整產線，印證非美製造業承受實質貿易壁壘衝擊。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "傳統製造",
-        "歐洲外銷股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0QzbzhxZldQUjIwRVVKOGVUcmpHaGs3QzJacjI1bWNiTkhwMjg4V0E0T2dYZGJSUVRta3J2X1UxTk1QWHNJMmZpTlUzaUtIU3A5TWRSdVRhVVhSR0swR0dsRmMtMkQweU9DWE9XRjFZcml6aU9uX1ZELUIzeVZnVW1KWC1wTWpZUlpjb3kzRFZwTFhEcEhTOHp2ZkJGai1oSlJuMVZBVF9TRlB5WlM4OVdUYXB0aU9mNUtha0FJSU5JNWtLaGZKbmhB?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 10:25:45 GMT"
     }
   ]
 }

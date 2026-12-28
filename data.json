@@ -1,71 +1,71 @@
 {
-  "last_updated": "2026/12/28 07:18",
+  "last_updated": "2026/12/28 10:40",
   "items": [
     {
-      "headline_zh": "警告晶片法案引爆三戰？川普砲轟國會",
-      "impact_zh": "地緣政治風險論述升溫，引發市場對全球科技供應鏈與半導體政策動向的高度擔憂。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "晶片法案引發三戰？川普語出驚人再掀波瀾",
+      "impact_zh": "Axios報導川普警告晶片法將引發衝突，地緣政治風險升溫使避險資產受到資金關注。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "美股大盤"
+        "半導體/台積電",
+        "黃金/美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 22:16:40 GMT"
+      "pubDate": "Sun, 27 Dec 2026 21:34:33 GMT"
     },
     {
-      "headline_zh": "直言晶片法若過「中國攻台難免」牽動台海",
-      "impact_zh": "加劇台海地緣政治折價壓力，外資對台灣晶圓代工族群避險情緒可能短期升溫。",
+      "headline_zh": "華爾街日報：川普稱晶片法恐致台海衝突難免",
+      "impact_zh": "華爾街日報引述川普發言，加深市場對台灣供應鏈中斷之疑慮，壓抑科技股整體評價。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "國防軍工"
+        "科技股"
       ],
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 21:53:00 GMT"
+      "pubDate": "Mon, 28 Dec 2026 00:10:00 GMT"
     },
     {
-      "headline_zh": "不簽AI晶片管制法？川普消極放行成定局",
-      "impact_zh": "法案仍可能自動生效，AI出口管制不確定性持續籠罩輝達等晶片巨頭全球營收。",
+      "headline_zh": "川普施壓共和黨：推晶片法等同逼中共攻台",
+      "impact_zh": "據TechCrunch報導，川普遊說黨內反對晶片法案，立法不確定性牽動科技出口管制走勢。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "AI概念股",
-        "美股晶片巨頭"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 22:11:32 GMT"
-    },
-    {
-      "headline_zh": "施壓共和黨阻擋晶片法，美科技戰線動盪",
-      "impact_zh": "黨內對出口管制歧見加劇政策不確定性，市場觀望美中半導體脫鉤政策是否出現轉折。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "關稅概念股"
+        "美股科技股",
+        "半導體設備"
       ],
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaDJzS1BQbFQ0dHZOT2RvRjRLeXQyVlZUeDZjajRZRUxucm5BN2oybGdua2xPQ1RhWElrODhiN1hNX01oclQ4MlF2eHNvdjgtOWkyclZ2LUtCd1RON0tIdGswam5iYmZjaHcyNzFpVUJKV3kzOUU4UHVYdUhFSUNwREg5RXdFay1CeHBIaHBob1RMNkJSYnVMbllucjVDU3RCMDFlajFZTEpFLVZTUTg0YlZuQ0NBMXdfUy1F?oc=5",
       "pubDate": "Sun, 27 Dec 2026 22:15:00 GMT"
     },
     {
-      "headline_zh": "川普概念股蒸發百億，大盤指數卻逆勢笑納",
-      "impact_zh": "政治迷因股基本面疲弱與主流指數脫鉤，凸顯投機題材退潮、資金回歸實質獲利。",
-      "sentiment": "偏多題材",
+      "headline_zh": "川普拒簽AI晶片法案，但坦言法案恐逕自生效",
+      "impact_zh": "PBS指出川普雖表態不簽署，但若國會過關將生效，顯示高階AI晶片出口緊箍咒難解。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "美股大盤",
-        "投機迷因股"
+        "AI晶片/伺服器",
+        "美股科技股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVF91bnhkR2ZCdlNlUVVld0QwWGFjcmdlSG9KWnkyX1o3TEVTeUVRRW9NUzlRS3o5Ujl6Y1RqVUVpd20yY1pHNmd0TFZkdklETFdzcUoydWFuZU4yYmd3MFVaT29ONURYbmYtTkQ5bjRjRUw3dWNkQ2Y5NnlOd01NdTk2TXA1dk1ha1R5Zl9ONENYV25QZWNZY2JSc0pHRHFoQ2lrUTRiMGRFQnlDalhTYUE0TTFndVp6WHZJa2pPQ2ZfcHBGbHFKY3BTakNFbmt6WTVWUVZhUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:31:17 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 22:11:32 GMT"
     },
     {
-      "headline_zh": "加密財富引爆利益衝突疑慮，監管陰影重重",
-      "impact_zh": "政治倫理調查恐延遲友善加密資產法案推進，為數位資產市場帶來合規與監管變數。",
+      "headline_zh": "紐時：川普表態拒簽AI晶片法案，市場繃緊神經",
+      "impact_zh": "紐約時報報導川普拒簽晶片管制法，政策博弈牽動晶片業者海外市場布局與合規成本。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "比特幣",
-        "金融科技"
+        "AI晶片",
+        "半導體/台積電"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTIzVkhUbUtrblJ0Q1VGZjhMaXJ3OENKWHBESmthaWV6VkhONlhfWXRTUHAwWW5BUnJrcnhteXgycEdjN3IxamxVUGJqaHh4T1lFb3dWSnF4aDJBaVMtT0l2SHN0ZHphWmJmMUFZX3JTZWh5LXB0cjJpejVMdF8wX3N3azltaDNzZS1MLWU1dGNFUzJrcmtNSzFqQzZFNS05dkZv?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 18:30:49 GMT"
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 00:49:45 GMT"
+    },
+    {
+      "headline_zh": "白宮示警晶片管制法恐激化台海危機",
+      "impact_zh": "The Hill報導政界警告出口法案或加劇美中對抗，地緣政治溢價或推升避險資產需求。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "美債"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONFBfdlgzTHA2dmJ2MGE4bTVNUEFibXA5SXFNZG5iVzFaMVBPQUNJalJfS0YyRDhfb2ZsZVMzSm1RLUxYLTloNUZjckctTnhNaDZmOXRaOFlNSi1hek1GQlIwMzNzUFl6cjdJN0R5amtSOG5pcllBUnhWNGZXdE8tbzN4S0l0WGRPMmFSNER4bElkd9IBlwFBVV95cUxQeC1CU19TeEZnUmI1dENLZS1ZSlE1MEo3UU51aDRMdUR3VlRPUC04c1gzOUMwMFlodXZQajc2ald0MXlYX3d3c1loYzlKLUd0UUFPdkREdE9kejBvN0FqcWxLVW5qaVhuRHE2UkhGVkV3YVZaeElJSkYtemJ6bVNvd2x5WXQza3paUzhUbkNwMERxMnBFMHVz?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 20:14:00 GMT"
     }
   ]
 }

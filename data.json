@@ -1,72 +1,71 @@
 {
-  "last_updated": "2026/12/30 06:23",
+  "last_updated": "2026/12/30 07:22",
   "items": [
     {
-      "headline_zh": "川普放生晶片禁令卻稱台屬中？台廠皮繃緊",
-      "impact_zh": "美對陸晶片鬆綁恐打亂防線，加上地緣發言搖擺，使半導體供應鏈估值與地緣溢價波動加劇。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "棄守晶片禁令喊台灣屬中？川普大開地緣政治倒車",
+      "impact_zh": "若放寬AI晶片輸中利好硬體出貨，但台灣地位言論恐加劇台股地緣政治折價風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "AI概念股"
+        "AI伺服器"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
       "pubDate": "Tue, 29 Dec 2026 13:51:47 GMT"
     },
     {
-      "headline_zh": "北京盛讚美中關係，川普對台訊號引揣測",
-      "impact_zh": "美中釋出降溫訊號但伴隨政策轉向風險，牽動國際資金對兩岸資產配置與防禦性板塊部位。",
+      "headline_zh": "炸古巴為了救股市？川普高喊古巴概念反彈行情",
+      "impact_zh": "將軍事打擊與美股走勢掛鉤，引發市場對地緣政治操作金融化之疑慮與波動。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "大盤指數",
-        "外資權值股"
+        "美股大盤",
+        "軍工概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:16:00 GMT"
+    },
+    {
+      "headline_zh": "北京盛讚美中歷史轉折！川普對台訊號引發震盪",
+      "impact_zh": "中美關係若轉趨緩和或重構協議，將牽動兩岸經貿供應鏈與避險資產定價走向。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "中概股",
+        "台海地緣概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmZkN1pXZDR3dGEtSV9KdHliZ0NBUFVwdm1qZDRnVmpiV1VqUjFnbm5IdF9zN1Q1VGRrLWJEZWtqQzdKS2hYTV9hNEtsXzNHZTdBakxkMTg3STNqTlQ3T1k1dEQ5Z18wVndYcDV4MHFPUEY2Nml3ZFRyME1NZHVTT2RvVE5pY3dEaXh3Q2Z5MGJSMnZPVWh4STRkTnU3YktGdllr?oc=5",
       "pubDate": "Tue, 29 Dec 2026 12:43:36 GMT"
     },
     {
-      "headline_zh": "川普突襲古巴恐壯陸膽？紐時示警台海風險",
-      "impact_zh": "美軍海外軍事動作分散戰略焦點，外媒憂引發連鎖反應，避險資產如美債、黃金買盤升溫。",
+      "headline_zh": "反擊川普「台灣屬中說」！官方回擊難阻市場疑慮",
+      "impact_zh": "官方強硬駁斥川普言論，但外資恐重估台海主權風險溢價，壓抑台幣與權值股表現。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美債",
-        "軍工概念股",
-        "黃金/貴金屬"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 16:47:55 GMT"
-    },
-    {
-      "headline_zh": "川普頻喊「台灣是中國的」！官方火速駁斥",
-      "impact_zh": "雙方言論交鋒突顯主權論述歧見，外資短線對台股地緣政治風險溢價要求可能調高。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "匯市/台幣"
+        "外匯/台幣",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 08:48:00 GMT"
     },
     {
-      "headline_zh": "空襲古巴牽動台海局勢？CNBC深度拆解",
-      "impact_zh": "市場評估美國對外戰略轉變是否影響印太承諾，資金對區域科技股評價轉趨審慎。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "美軍空襲古巴牽動台海！華爾街緊盯北京動向",
+      "impact_zh": "美方海外軍事行動引發骨牌效應聯想，市場憂心台海局勢惡化拉高國防避險成本。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
+        "國防軍工",
         "航運/物流"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYQ?oc=5",
       "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT"
     },
     {
-      "headline_zh": "外媒示警古巴空襲引發台海擔憂升溫",
-      "impact_zh": "國際政治學者與機構相繼發出警戒，壓抑市場風險偏好，高本益比科技股首當其衝受檢驗。",
+      "headline_zh": "空襲古巴釋放危險訊號！紐時示警台灣承諾動搖",
+      "impact_zh": "美軍事焦點轉移引發對台防衛承諾疑慮，外資資金恐對台股供應鏈轉趨保守。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "軍工概念股",
-        "美債"
+        "台股大盤",
+        "半導體供應鏈"
       ],
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44TlRVNnA4d19FM0xGejRXT2ZoVm1aMnR4cnFXVmtfNklNRDdvTDNmbXVCTDJNSEV0dEdFTU9aekxDNlhlRHhIbkpzSUIwZTRCejFDNlZZQXJGaHIxLXhzRVFReHR3ZE85NFA5WEduSEoyLXR1ejNN?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:27:18 GMT"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:55:21 GMT"
     }
   ]
 }

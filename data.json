@@ -1,72 +1,77 @@
 {
-  "last_updated": "2026/12/29 20:35",
+  "last_updated": "2026/12/29 22:36",
   "items": [
     {
-      "headline_zh": "川普加密帝國要涼了？市場聚焦政策紅利是否出盡",
-      "impact_zh": "若相關加密事業受挫或面臨監管清算，恐打擊川普交易帶動的投機熱錢，加劇幣圈震盪。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "加密貨幣概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MzFQVEFqckV6NG9MaGs4SnJCT0tvSFhjMm5zZE5HaVVUVmNIX05Rc2ttZHc2Y1RHNFk0cWRDYW8tMEJNOTR2WGhQMDlNN1RVeWVOREtjNm52TmxOYjhNVWlMejJQNk9xczFzMWVaVWN1RE5BTG5QSERpY2w?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 07:00:00 GMT"
-    },
-    {
-      "headline_zh": "川普脫口「台灣是中國一部分」！官方罕見強硬駁斥",
-      "impact_zh": "加劇台海地緣政治溢價，衝擊外資對台股供應鏈長期穩定性的評估，引發台股提款潮預期。",
+      "headline_zh": "川普放話稱台灣是中國一部分引台擔憂",
+      "impact_zh": "路透社指出言論引發美對台政策轉向疑慮，地緣政治風險升溫恐干擾外資對台股信心。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
+        "外資動向",
         "台股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:09:52 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:54:24 GMT"
     },
     {
-      "headline_zh": "日媒示警：川普對台言論恐標誌美國戰略大轉向",
-      "impact_zh": "美國印太政策若從戰略模糊轉為交易籌碼化，亞洲半導體聚落將面臨產能重組與關稅威脅。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台積電/半導體",
-        "關稅概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWZ0bGptSmc4TWtPRHdVdTBBMFk2LTRGRmFseTg1SGlKSTR5eExyYXF4NTQzUldQRDdMMTR3aTVsOUU5VlhFVGRrbkdRdGhJVHg4dUFDNC05OC1XU2VTRkQ4NDNpeGc5QW95b2lNOS1LVXFPWTBkcVNXUVYwYzdnbkVoTlltMThmRml2VGMwSUJUUDdXZ3c?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 08:20:00 GMT"
-    },
-    {
-      "headline_zh": "空襲古巴敲山震虎？美軍事動作牽動台海避險神經",
-      "impact_zh": "地緣軍事衝突風險上升，帶動國際避險情緒，資金可能轉向美元、美債與軍工防衛板塊。",
+      "headline_zh": "傳川普冷落AI晶片禁令引市場揣測",
+      "impact_zh": "半島電視台報導其對晶片限制冷淡並發表涉台言論，引發晶片禁令放寬與地緣政治雙重解讀。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "軍工概念股",
-        "美債",
-        "美元"
+        "AI晶片",
+        "台積電/半導體",
+        "科技股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:51:47 GMT"
+    },
+    {
+      "headline_zh": "美軍空襲古巴牽動台海局勢聯想",
+      "impact_zh": "CNN分析川普對古巴行動引發對北京信號的揣測，美中博弈緊張局勢牽動區域避險情緒。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "地緣政治",
+        "原油",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
       "pubDate": "Tue, 29 Dec 2026 07:54:00 GMT"
     },
     {
-      "headline_zh": "台美關係現裂痕？台方罕見斥責川普「歸屬說」",
-      "impact_zh": "台美外交若陷入摩擦，恐牽動雙邊貿易進展與高科技輸美關稅談判，增添產業政策變數。",
+      "headline_zh": "北京稱美中關係歷史性突破引起關注",
+      "impact_zh": "NBC報導中國讚揚雙邊關係進展且川普釋放政策訊號，市場密切評估美中經貿與科技戰風向。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "關稅概念股"
+        "中概股",
+        "關稅概念股",
+        "匯率市場"
       ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmNfSzBzbHM4TnB1WHdpdHFyYkFqSzNlRFVRdy1UdWpfdVdjVFgxVXdHeE9OMmxXYVktUnQwT0kyQ0dlcWJ5RWx1NFpnOHBQQ0pUOVlXejhQOHh6b3NzWlJ2ZDlxVlNwQXlIYk5DZlJXYllWMm5qWm5MVXZZWnZuNVBVTS00czZwV1lYaWVNOHgwRUVUWkpNckNiT0Fqbm1Fb0I1M0twUWd3QmlsR2RJOHFhVUE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 06:39:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmZkN1pXZDR3dGEtSV9KdHliZ0NBUFVwdm1qZDRnVmpiV1VqUjFnbm5IdF9zN1Q1VGRrLWJEZWtqQzdKS2hYTV9hNEtsXzNHZTdBakxkMTg3STNqTlQ3T1k1dEQ5Z18wVndYcDV4MHFPUEY2Nml3ZFRyME1NZHVTT2RvVE5pY3dEaXh3Q2Z5MGJSMnZPVWh4STRkTnU3YktGdllr?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 12:43:36 GMT"
     },
     {
-      "headline_zh": "美政策急轉彎？川普把台灣當籌碼引發鏈上恐慌",
-      "impact_zh": "市場擔憂台灣可能被置於美中博弈談判桌，科技硬體供應鏈面臨不對稱的政治干擾風險。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "台灣官方嚴正反駁川普主權相關言論",
+      "impact_zh": "紐約時報與華盛頓郵報報導台灣駁斥言論，美台外交不確定性升高恐壓抑供應鏈資產評價。",
+      "sentiment": "偏空警訊",
       "sectors": [
+        "台積電/半導體",
         "電子代工",
-        "台積電/半導體"
+        "台幣匯率"
       ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVmEwQjVBSHJsTUtodFlRcVhaSHZnWEM3QjV6dlplUmdyVEYwbUVjcFpiRThUZVhsMnpKcXVhdTFMWEZsQ0s3bXZmMHVWTGdDc2lPNXRhaGg1RXpEeGk4eERhOXJ4eFJPTTRXNUhORWR0LVR2ZWp3TFBsaw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 06:20:07 GMT"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:09:52 GMT"
+    },
+    {
+      "headline_zh": "日媒指川普言論恐預示東亞防務變數",
+      "impact_zh": "日本時報報導其談話顯示涉台政策或有調整，引發日韓及印太區域國防與供應鏈板塊警惕。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "國防軍工",
+        "亞太供應鏈",
+        "半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWZ0bGptSmc4TWtPRHdVdTBBMFk2LTRGRmFseTg1SGlKSTR5eExyYXF4NTQzUldQRDdMMTR3aTVsOUU5VlhFVGRrbkdRdGhJVHg4dUFDNC05OC1XU2VTRkQ4NDNpeGc5QW95b2lNOS1LVXFPWTBkcVNXUVYwYzdnbkVoTlltMThmRml2VGMwSUJUUDdXZ3c?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 08:20:00 GMT"
     }
   ]
 }

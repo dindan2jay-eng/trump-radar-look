@@ -1,71 +1,74 @@
 {
-  "last_updated": "2026/12/29 08:44",
+  "last_updated": "2026/12/29 18:40",
   "items": [
     {
-      "headline_zh": "紐時稱川普涉台發言暗示美政策恐迎劇烈轉變",
-      "impact_zh": "據紐時報導，發言引發市場對美對台政策轉向擔憂，增添地緣政治風險溢價。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普涉台言論引猜疑，紐時點名美政策生變",
+      "impact_zh": "紐約時報指出川普言論暗示對台政策可能轉向，引發市場對地緣政治與供應鏈穩定性的疑慮。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "台股大盤",
-        "台積電/半導體"
+        "台積電/半導體",
+        "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WV84T0VNV1RrdmVZbzFtNlBmRVZhYXVMSmdZdm5GTmswWmFJU3FoS3Y3NnpjNGxXYkp6WlhFY05tVjlJNWVsNWNKaVBiYTVPd3FKTE5jM1VyenV5TVdsMlZWLW44QkgxN3lzM1Y2OGlTbF9KOTZNLTZn?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 22:50:07 GMT"
+      "pubDate": "Mon, 28 Dec 2026 22:50:08 GMT"
     },
     {
-      "headline_zh": "華郵社論評川普關稅成績單劣於預期",
-      "impact_zh": "華郵專欄指出關稅政策恐加劇通膨與供應鏈負擔，市場持續評估貿易壁壘成本。",
+      "headline_zh": "空襲古巴敲山震虎？CNN分析劍指台海局勢",
+      "impact_zh": "CNN分析美方對古巴行動是否意在牽制中國對台策略，軍事冒險主義升溫牽動全球防務與區域風險。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "軍工概念股",
+        "原油",
+        "航運"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:54:00 GMT"
+    },
+    {
+      "headline_zh": "華郵專欄開砲：川普關稅成績單比想像更慘",
+      "impact_zh": "華盛頓郵報評析關稅政策實際成效低於預期，通膨隱憂與貿易壁壘使跨國供應鏈成本承壓。",
       "sentiment": "偏空警訊",
       "sectors": [
         "關稅概念股",
-        "美股大盤"
+        "零售消費",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
       "pubDate": "Mon, 28 Dec 2026 19:00:00 GMT"
     },
     {
-      "headline_zh": "Axios指川普警告晶片法案恐引發三戰",
-      "impact_zh": "Axios報導川普批評晶片法案，市場關注未來補貼政策走向及半導體設廠進度。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxNFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 21:59:04 GMT"
-    },
-    {
-      "headline_zh": "富比世指川普稱台灣為中國一部分遭批失策",
-      "impact_zh": "據富比世報導，相關言論引發外交爭議，市場關注台海地緣局勢對外資動向影響。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "外匯/新台幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFFIVGhyQi1KQjBlN2J3a1loZHRpeHREZXo0T3pqVjQySGJLU0RWV1I2dkJDaDMxc0FoQ3hCa0FsMUNZUGRNSmtiT2F1LVM5Y05wM2ZyclBpUUREVE02a1o3akVqYU9sTkxXRVNkNWRnZnl3aTBCYWNJZ1BYMzBXeF9hN0pZeFdIMnZNOHlXMzlfc0FVY0dER3p5Z1U4UGlCeDhBZzFPUU5iN1ZCVnJFMHlzZ0p6NDNvWkFYWg?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 18:11:15 GMT"
-    },
-    {
-      "headline_zh": "WSJ：地緣動盪與晶片法爭議拖累那指收黑",
-      "impact_zh": "WSJ報導科技股受晶片政策及國際事件衝擊，壓抑美股半導體與科技板塊情緒。",
+      "headline_zh": "加密帝國氣數已盡？外媒關注川普概念幣動向",
+      "impact_zh": "The Week探討川普相關加密資產的前景，市場投機情緒降溫直接影響相關數位資產流動性。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股科技股",
-        "台積電/半導體"
+        "比特幣",
+        "加密貨幣概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MzFQVEFqckV6NG9MaGs4SnJCT0tvSFhjMm5zZE5HaVVUVmNIX05Rc2ttZHc2Y1RHNFk0cWRDYW8tMEJNOTR2WGhQMDlNN1RVeWVOREtjNm52TmxOYjhNVWlMejJQNk9xczFzMWVaVWN1RE5BTG5QSERpY2w?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:00:00 GMT"
+    },
+    {
+      "headline_zh": "古巴衝突疊加晶片法案疑慮，那斯達克收低",
+      "impact_zh": "華爾街日報報導軍事打擊與晶片法案不確定性打擊投資信心，科技股首當其衝出現回檔修正。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "科技股",
+        "半導體",
+        "美股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
       "pubDate": "Mon, 28 Dec 2026 19:49:00 GMT"
     },
     {
-      "headline_zh": "NBC報川普涉台言論引發台灣官方強烈反駁",
-      "impact_zh": "據NBC報導，言論升溫地緣政治討論，市場聚焦台海穩定度及對供應鏈之潛在效應。",
+      "headline_zh": "川普警告晶片法案恐釀三戰，Axios曝內幕",
+      "impact_zh": "Axios披露川普將晶片補助法案升級至地緣衝突層次，半導體補貼政策未來是否生變成為市場焦點。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台股大盤",
-        "外匯/新台幣"
+        "台積電/半導體",
+        "政策補貼概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 12:36:22 GMT"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 21:59:04 GMT"
     }
   ]
 }

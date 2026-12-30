@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026/12/30 14:42",
+  "last_updated": "2026/12/30 15:56",
   "items": [
     {
-      "headline_zh": "晶片禁令懶得管？川普驚天脫口台灣是中國的",
-      "impact_zh": "鬆綁AI晶片短多，但地緣政治定調動搖台股評價模型，外資避險情緒恐升溫。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "川普放寬AI晶片又稱台屬中，半導體嚇出冷汗",
+      "impact_zh": "晶片解禁紅利遭地緣主權雜音抵消，科技股面臨外資重新評估地緣政治風險貼水。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
         "AI伺服器"
@@ -13,60 +13,60 @@
       "pubDate": "Tue, 29 Dec 2026 13:51:47 GMT"
     },
     {
-      "headline_zh": "打古巴是為了救股市？川普高喊「古巴慶祝行情」",
-      "impact_zh": "突顯決策不可預測性，地緣動盪加劇板塊震盪，資金轉向軍工防禦型資產。",
+      "headline_zh": "空襲只為股市？川普高喊古巴行情引譁然",
+      "impact_zh": "軍事行動被包裝成股市催化劑，加劇市場對不可測政策風險的戒心，軍工題材波動加大。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "軍工航太",
-        "原油能源",
-        "美股大盤"
+        "美股大盤",
+        "軍工概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 22:16:00 GMT"
     },
     {
-      "headline_zh": "川普對台言論反覆橫跳！台北政經神經全線緊繃",
-      "impact_zh": "美國安全承諾模糊化，推升台灣地緣風險溢價，恐壓抑台幣匯率與權值股表現。",
+      "headline_zh": "川普對台立場閃爍，外資避險情緒恐升溫",
+      "impact_zh": "言論搖擺增加戰略模糊成本，恐促使國際資金在台股現貨與匯市進行預防性避險調配。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台股大盤",
-        "外匯/台幣"
+        "外匯/美元台幣"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNxUUlNRXZOYUdtakJpak5MR0dYYWxObnBMYnB6NE1iRU5IODEtVzF5SkxFNjdzZEZieFFRN1B4NmpJaGZZMkpUM3MtSy14M1FiWE56ZnppTk5UMlY1ZXR1UFRSeG0tRTJnVVo2X1RuT0R4bk5VRFduQ1E4ZDhfSjlOVWtURmJoY21wVW50YTZjZEZGUWVEdQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 05:23:50 GMT"
     },
     {
-      "headline_zh": "美軍突襲古巴創惡例？外媒憂北京仿效對台動武",
-      "impact_zh": "台海衝突升溫疑慮再起，衝擊供應鏈信心，海外客戶去台化避險聲浪恐增加。",
+      "headline_zh": "美突襲古巴恐引骨牌效應，外媒示警台海風險",
+      "impact_zh": "美軍重心轉移牽動台海安全預期，推升航運保費與避險資產買氣，壓抑新興市場風險偏好。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "航運/海運"
+        "美債",
+        "航運/海運",
+        "軍工概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
       "pubDate": "Tue, 29 Dec 2026 16:47:56 GMT"
     },
     {
-      "headline_zh": "被當中國一部分！台灣罕見強硬回嗆川普發言",
-      "impact_zh": "台美政治摩擦恐干擾經貿談判與關稅豁免預期，使出口導向科技股受壓抑。",
+      "headline_zh": "白宮主人三大重倉股曝光，川概股再掀投機熱",
+      "impact_zh": "總統持股動向成為市場跟風炒作指標，短線易吸引投機資金湧入特定政策受惠族群。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "川普概念股",
+        "美股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1ZKN2owZ1ZuR3NpX0dKeDF2WG5WbUk2MnhlOS1aMmtwaTNsSFZiMHVQZ3FpZjF0NTJlSkQxQnk4V3ExUW9hbkdvZnVjNE1jd1BnQS1EM2FwQ3NFNF9YbzQ1UXpJZ3ZGQXQ0ODFGZFduVnlIYVViLXBHQ1ozbm5YSHdKY3gwU2ZuMXJoLWF4R1dhT0ZjOW9NZW9hcHYwVjF5VC1Kd0lJaW85MlBfb2lr?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:20:00 GMT"
+    },
+    {
+      "headline_zh": "川普踩紅線稱台屬中，官方反彈加劇地緣折價",
+      "impact_zh": "美台政治定調歧異恐加深外資對權值股的持股疑慮，加劇台股與匯市短期波動震盪。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
+        "台積電/半導體",
         "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazdwSGxUVzdfUUtScmUza0RjVkJKZ1dHMFUyY0NvaUFBRkZTcGVnc3Ywd0cydG5BS1hyclByOGRTX0I4YlE2UmREYkp2dEJJUFBaTlJvUmdISUtLVEl6VmY0WDNyYms1OTZFUFNJT2ZmNW9tYjBoSjRoU00xdm1GTEVNNTJsSWlhYi1ZNldLd3dfZEpHRnhHcjQ1dGQ3N0MxSDJmNkpIWm5kYjJCVFFvOHFoTzkwcFBRT0xONFIyYnhNcFZE?oc=5",
       "pubDate": "Wed, 30 Dec 2026 05:24:06 GMT"
-    },
-    {
-      "headline_zh": "川普閃擊古巴立威　外媒示警北京加速盤算台海",
-      "impact_zh": "強權單邊軍事行動成常態，引發新一波地緣博弈，避險資金可能轉進美債與黃金。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美債",
-        "黃金/避險"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT"
     }
   ]
 }

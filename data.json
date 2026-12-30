@@ -1,71 +1,72 @@
 {
-  "last_updated": "2026/12/31 03:39",
+  "last_updated": "2026/12/31 04:31",
   "items": [
     {
-      "headline_zh": "川普屢稱台灣屬中國 牽動地緣神經",
-      "impact_zh": "外媒關注川普對兩岸關係的定調，引發外資對地緣政治風險溢價與供應鏈安危的疑慮。",
+      "headline_zh": "川普屢稱台灣屬中國，美媒檢視論調",
+      "impact_zh": "CNN引述相關發言探討對台定位，地緣政治論述波動直接牽動台海風險溢價與半導體供應鏈神經。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "外匯/台幣"
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 17:04:00 GMT"
     },
     {
-      "headline_zh": "分析指川普稱美難阻攻台 國防題材升溫",
-      "impact_zh": "外媒引述分析稱美方在特定衝突情境下受限，使市場聚焦亞太防衛能力與避險資產走勢。",
+      "headline_zh": "分析指川普稱若共軍犯台美軍無能為力",
+      "impact_zh": "外媒引述分析指防衛承諾現疑慮，若美方介入意願降溫，將使市場重估亞太區域安全及避險資產定價。",
       "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "軍工概念股"
+        "美債",
+        "國防軍工"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVlBkRGktWjBDMHVweDVqbzhCMWF2SElINkpCNS1wand1aVVzUWUzSnVUU0doaHg0TDIzaGFOaDY4LXFBTnRqR3BKdVM2akoxUzU0ckZfSVFma0FDeUlKaThHQXdzMFlySE00czNqN2tIenhYVVZtcFJvR3RhekMwM2FpYUhlZXd5UXRnS0dkaWF0ckUwb3FGNUM3aGR4ajhrdG9lU0hn?oc=5",
       "pubDate": "Wed, 30 Dec 2026 12:08:26 GMT"
     },
     {
-      "headline_zh": "美打擊古巴行動 牽動北京與台海博弈",
-      "impact_zh": "市場評估美方對外軍事動作對全球地緣戰略的連鎖效應，牽動跨國資本的避險情緒與能源板塊。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "原油/能源",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT"
-    },
-    {
-      "headline_zh": "川普簽署法案 禁預測市場押注死亡與戰爭",
-      "impact_zh": "去中心化預測平台面臨監管重擊，直接限縮相關Web3賽道之衍生品交易量與流動性。",
+      "headline_zh": "川普簽署法案，禁預測市場賭死亡與戰爭",
+      "impact_zh": "法案正式禁止押注暗殺與軍事衝突，打擊Polymarket等鏈上平台爭議業務，引發合規監管洗牌。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣/DeFi",
-        "FinTech"
+        "比特幣",
+        "Web3/加密貨幣"
       ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJ3NERaenpBT200MWlnbmdfZmlnYUlDZ0JtWUhKU2UxMi1wM3VpTlQtMkVvSzQwaHBTLUpiMzNZNzJaVkdMaUNTd2ZfcHpYeGJ0TVJJQ0RkX1dFa1dlTm93TUNXMWdHMTZNWnY1M3JHS3lsMzY2a3h2bnBjWjhhX0d4cHhtVlRlUU9jenlGVTZfQi05THB5M1NXU2dYQQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 16:53:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdks5endMMTk1S1hPeURIWkFTX3lKQVRlOUtJcW1PLVZwLXp4Y3NzTWllN3o0VndDY1VfejRzWXctWVoyUHBpWGNuWC1xLUJ0UXhJNTlSSVMzclM5cnVMYzkwZGFxQldlQkZkYkE3LWRmMEhwZ1NhZkZLYU1UU2Vrb1FnNWY5bkRkMGMwMmZCWEJLbkxzeVNRNUJHcnNuTFVMQVJkem5FSWE3SVdCMHpZWmxzRFFYa3dIMC1jLXdzb3JpeFZuVlNQUTZMWXk2ZHd3WnZ3QU5fUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 19:13:50 GMT"
     },
     {
-      "headline_zh": "川普媒體年崩87% 面臨仙股保衛戰",
-      "impact_zh": "DJT股價重挫引發迷因股退潮疑慮，基本面虧損持續考驗散戶信心與社群概念股估值。",
+      "headline_zh": "DJT年跌87%，迷因狂歡面臨下市考驗",
+      "impact_zh": "川普媒體股價崩跌且面臨跌破1美元風險，基本面難撐高估值，川普概念股投機資金加速退潮。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "美股迷因股",
-        "社群媒體板塊"
+        "川普概念股",
+        "美股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3hFSjZMY0hoVnNzcGRIQXpVSGtGbDJBeXJHY1U0QW5sb1AyOUlfMXdJVmF4QTJwaXctaTdMaDRfYUlQUm5sY2dBSzBqdzRVY243OVJaUzdNQ3ROQlBLdkNSeFcyblFZWkdhaWZzRjdyVWZTS1lULTlzeG55QmNpNjJPXzJ2UTVfdmJwVzUxYWdFams5QUpj?oc=5",
       "pubDate": "Wed, 30 Dec 2026 16:05:27 GMT"
     },
     {
-      "headline_zh": "五角大廈示警軍力擴張 台海風險受矚",
-      "impact_zh": "官方報告確認軍力消長，強化國防預算擴張預期，也加劇供應鏈多元化與移轉之急迫性。",
+      "headline_zh": "五角大廈警告共軍升級，台海風險攀升",
+      "impact_zh": "國防部示警解放軍戰力增強，台海軍事平衡生變推升防務支出預期，相關軍工供應鏈獲市場關注。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "軍工概念股",
-        "台積電/半導體"
+        "國防軍工",
+        "美債"
       ],
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVNZWFp5S1JfeDlfWGtPWHNPMjNZcG00UGtiYWhJSDZNY3JsOHJOMHp1UVBBTk8tbmJwMGhuZ0FXdEFmV1FkeFhIM1REN0N3bTNvdERuR3hQakVrMWZjcS01bE9CdDNYVDFPc01rOThFYVlUbEFPQmJxT2JLNW5vQVFBbDFlSDNtUFJvcHZ6S3BKNlRZRG9aMXNsb3c1TTYxZi1pQ2l2eHc5ZWhZYWZKVU1BdTcxbm9tZ3hBckttUQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 14:45:41 GMT"
+    },
+    {
+      "headline_zh": "川普對古巴動武，美媒評估北京對台算盤",
+      "impact_zh": "CNBC分析美方軍事行動或重塑大國博弈威懾力，國際局勢變數直接牽動外資對新興市場曝險意願。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "全球航運",
+        "原油能源"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT"
     }
   ]
 }

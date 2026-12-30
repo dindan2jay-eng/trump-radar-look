@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026/12/30 07:22",
+  "last_updated": "2026/12/30 08:24",
   "items": [
     {
-      "headline_zh": "棄守晶片禁令喊台灣屬中？川普大開地緣政治倒車",
-      "impact_zh": "若放寬AI晶片輸中利好硬體出貨，但台灣地位言論恐加劇台股地緣政治折價風險。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普放行AI晶片卻稱台灣屬中國，半導體剉咧等",
+      "impact_zh": "放寬晶片限制助攻AI族群，但地緣政治定調恐引發外資對台海風險溢價重估。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
         "AI伺服器"
@@ -13,59 +13,61 @@
       "pubDate": "Tue, 29 Dec 2026 13:51:47 GMT"
     },
     {
-      "headline_zh": "炸古巴為了救股市？川普高喊古巴概念反彈行情",
-      "impact_zh": "將軍事打擊與美股走勢掛鉤，引發市場對地緣政治操作金融化之疑慮與波動。",
+      "headline_zh": "轟炸古巴只為股市大漲？川普高喊「古巴慶祝行情」",
+      "impact_zh": "軍事行動直接掛鉤股市炒作，增添地緣動盪不可預測性，引發軍工與油價劇烈波動。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "美股大盤",
-        "軍工概念股"
+        "軍工概念股",
+        "原油能源"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 22:16:00 GMT"
     },
     {
-      "headline_zh": "北京盛讚美中歷史轉折！川普對台訊號引發震盪",
-      "impact_zh": "中美關係若轉趨緩和或重構協議，將牽動兩岸經貿供應鏈與避險資產定價走向。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "中國大讚美中關係，川普棄台論調恐掀外資撤退潮",
+      "impact_zh": "美方對台立場若轉向妥協，恐大幅提升台灣地緣政治風險，衝擊台股整體估值倍數。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "中概股",
-        "台海地緣概念"
+        "台股大盤",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQmZkN1pXZDR3dGEtSV9KdHliZ0NBUFVwdm1qZDRnVmpiV1VqUjFnbm5IdF9zN1Q1VGRrLWJEZWtqQzdKS2hYTV9hNEtsXzNHZTdBakxkMTg3STNqTlQ3T1k1dEQ5Z18wVndYcDV4MHFPUEY2Nml3ZFRyME1NZHVTT2RvVE5pY3dEaXh3Q2Z5MGJSMnZPVWh4STRkTnU3YktGdllr?oc=5",
       "pubDate": "Tue, 29 Dec 2026 12:43:36 GMT"
     },
     {
-      "headline_zh": "反擊川普「台灣屬中說」！官方回擊難阻市場疑慮",
-      "impact_zh": "官方強硬駁斥川普言論，但外資恐重估台海主權風險溢價，壓抑台幣與權值股表現。",
+      "headline_zh": "美軍空襲古巴立前例？專家憂中共對台動作更加大膽",
+      "impact_zh": "國際秩序失衡加深台海衝突預期，防禦性避險資產受青睞，高估值科技股承壓。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "外匯/台幣",
-        "台積電/半導體"
+        "美債",
+        "黃金避險",
+        "台股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 16:47:55 GMT"
+    },
+    {
+      "headline_zh": "不忍了！台灣強硬回擊川普「台灣是中國一部分」說",
+      "impact_zh": "雙邊官方言論交鋒白熱化，台美經貿談判增添變數，外資對台資產配置趨於審慎。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "新台幣/外匯",
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 08:48:00 GMT"
     },
     {
-      "headline_zh": "美軍空襲古巴牽動台海！華爾街緊盯北京動向",
-      "impact_zh": "美方海外軍事行動引發骨牌效應聯想，市場憂心台海局勢惡化拉高國防避險成本。",
+      "headline_zh": "CNBC示警：川普打古巴恐成中國封鎖台灣的推手",
+      "impact_zh": "華爾街高度關注區域權力真空，地緣政治風險溢價攀升可能壓抑供應鏈資本支出。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "國防軍工",
-        "航運/物流"
+        "台積電/半導體",
+        "航運/海運"
       ],
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYQ?oc=5",
       "pubDate": "Tue, 29 Dec 2026 21:31:47 GMT"
-    },
-    {
-      "headline_zh": "空襲古巴釋放危險訊號！紐時示警台灣承諾動搖",
-      "impact_zh": "美軍事焦點轉移引發對台防衛承諾疑慮，外資資金恐對台股供應鏈轉趨保守。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "台股大盤",
-        "半導體供應鏈"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 10:55:21 GMT"
     }
   ]
 }

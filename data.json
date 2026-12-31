@@ -1,77 +1,73 @@
 {
-  "last_updated": "2026/12/31 18:37",
+  "last_updated": "2026/12/31 19:34",
   "items": [
     {
-      "headline_zh": "川普揮關稅大刀，銅價暴衝誰買單？",
-      "impact_zh": "關稅政策推高工業金屬進口成本，刺激銅價急漲，引發通膨與下游製造業成本壓力。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/銅",
-        "通膨概念",
-        "工業製造"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 09:57:46 GMT"
-    },
-    {
-      "headline_zh": "關稅退稅破千億！白宮把錢吐回企業？",
-      "impact_zh": "千億美元退稅舒緩進口商資金壓力，但凸顯前期貿易爭端引發的法規與財政負擔。",
+      "headline_zh": "關稅大刀砍向精煉銅 銅價應聲飆漲",
+      "impact_zh": "據金融時報報導，新關稅帶動原物料價格波動，原物料族群及製造業面臨成本重估壓力。",
       "sentiment": "偏多題材",
       "sectors": [
-        "進出口貿易",
-        "零售消費",
-        "美債/財政"
+        "原物料/銅概念",
+        "傳統製造業"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 09:18:57 GMT"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:48:45 GMT"
     },
     {
-      "headline_zh": "川普言論成背景板！習新年賀詞盯台灣",
-      "impact_zh": "美中雙方對台表態推升地緣政治不確定性，市場觀望兩岸局勢對科技供應鏈之影響。",
+      "headline_zh": "川普祭15%精煉銅關稅 供應鏈成本驟增",
+      "impact_zh": "據路透報導，對精煉銅課徵15%關稅加劇通膨與進口成本預期，直接衝擊工業與線纜板塊。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "線纜族群",
+        "工業金屬"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 10:13:46 GMT"
+    },
+    {
+      "headline_zh": "原油與銅價雙飛 川普政策擾動美股走勢",
+      "impact_zh": "據華爾街日報報導，能源與原物料走高牽動通膨預期，帶動大宗商品板塊但壓抑大盤評價。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "能源類股",
+        "原物料概念",
+        "美股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 10:11:00 GMT"
+    },
+    {
+      "headline_zh": "川普涉台言論成焦點 地緣政治添波瀾",
+      "impact_zh": "據路透社報導，美中言論交鋒增添兩岸地緣政治不確定性，引發外資對權值股避險情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "大中華股市",
-        "外資避險"
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
       "pubDate": "Thu, 31 Dec 2026 05:42:44 GMT"
     },
     {
-      "headline_zh": "管你川普怎麼噴！台灣140億軍購照走",
-      "impact_zh": "台灣確認軍購按進度推進，緩解政策搖擺疑慮，維繫國防自主與軍工產業訂單預期。",
-      "sentiment": "偏多題材",
+      "headline_zh": "外媒熱議涉台談話 兩岸地緣風險溢價升溫",
+      "impact_zh": "據德國之聲報導，國際關注美方發言對區域格局之影響，半導體與高科技供應鏈續受檢視。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "國防軍工",
-        "航太概念股",
-        "台美經貿"
+        "台積電/半導體",
+        "國防軍工"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcEpTZFVTcHFFcTluSS12S0U0S0I5bEZWYkhJZExsNjRpbUVNcWV3dW5rOEViSXIxLVU4aDBxdzBoUWZkdURLRHBLb05lVUJBcXlCUWY4aw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 08:56:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdW1yRzI3ZFJKaUJJYUJCLUdLSGJMV3doc2xNd05OYVRia3lvWmRwWDJCNlBHS2ZxaUc5NTRMbEpUZWxWRVlTRDFfZ213VTRmQWlUa2JxQVdZVG12d284cTQtcWNkc1A4THd1T1UzZlh1ckJVOTZBUi04MTJ6Wm5ITG9n?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:40:17 GMT"
     },
     {
-      "headline_zh": "賭命賭戰爭？川普簽署預測市場禁令",
-      "impact_zh": "白宮出手限制涉及戰爭與死亡的衍生性合約，預測市場與去中心化平台監管趨嚴。",
+      "headline_zh": "禁賭戰爭死傷 川普簽署預測市場新禁令",
+      "impact_zh": "據Axios報導，監管法案限縮預測市場特定合約，對新興金融衍生品平台流動性構成壓抑。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "加密貨幣/Web3",
-        "預測市場",
-        "金融科技"
+        "金融科技",
+        "虛擬資產/Web3"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
       "pubDate": "Wed, 30 Dec 2026 20:23:34 GMT"
-    },
-    {
-      "headline_zh": "動武不算啥，川普一張嘴才動搖台海？",
-      "impact_zh": "智庫警示美方言論可能重構台海風險溢價，牽動外資對區域資產的長期配置與避險情緒。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "台積電/半導體",
-        "外資避險"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObENRTEZsek84X3FEVFluOFdsSlBSR2hJbENQS1NoXzUwM01kVWd5N1ZoeVJPNlJ3MTQ2X1lnc1RScGpoNFpmaUw5WExRUmlLRVpkZk1ESFhIc3Z2S0V6anBqc2xGLV9IZ2lZckg2eDFKTkRzVGt5alp2UzAtRFNsUTF0MzBHUTJ5dHFwRnNUd1BkVzU4TGxBMXowc3lIaFo0VWVNQzNLQ2M3V2w2LXI0bkpVS3RjMXNma19aT2VR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 23:19:58 GMT"
     }
   ]
 }

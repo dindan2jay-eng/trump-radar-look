@@ -1,77 +1,71 @@
 {
-  "last_updated": "2026/12/31 14:43",
+  "last_updated": "2026/12/31 17:40",
   "items": [
     {
-      "headline_zh": "川普拍板對精煉銅課15%關稅，元旦生效",
-      "impact_zh": "進口關稅將提高精煉銅採購成本，加劇終端製造成本與通膨壓力，衝擊金屬供應鏈。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/工業金屬",
-        "製造業",
-        "通膨概念股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 06:00:53 GMT"
-    },
-    {
-      "headline_zh": "關稅大棒一揮！國際期銅價格應聲暴漲",
-      "impact_zh": "關稅消息迅速刺激期貨市場多頭情緒，推升銅價波動，牽動原物料開採族群走勢。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "原物料/工業金屬",
-        "電線電纜",
-        "期貨市場"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 05:48:45 GMT"
-    },
-    {
-      "headline_zh": "川普簽法案全面封殺中國車進口美國",
-      "impact_zh": "全面阻絕中國車企進軍美國，為美系車廠築起護城河，但美中經貿脫鉤風險再度升溫。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "汽車產業",
-        "電動車",
-        "美中貿易概念"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 04:30:42 GMT"
-    },
-    {
-      "headline_zh": "川普簽署豪豬法案，深化台美安全合作",
-      "impact_zh": "法案強化美對台國防援助機制，有助鞏固區域安全預期，牽動軍工與地緣板塊關注。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "軍工概念股",
-        "台海地緣政治",
-        "台股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTWViVGdNSVFlcGh6ZEpjRXB4YkRLSzdPNVJocjdDcFhUZVlYUVFvLWZLSzhMeTJqOWs4aVUyblhwdGY4dWZmcUQ2SHdpUk9qbGp6V2VyRThmUXdpeUxtTUR0dzZWcE0?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 00:52:22 GMT"
-    },
-    {
-      "headline_zh": "川普屢稱台灣為中國一部分，市場神經緊繃",
-      "impact_zh": "言論引發對美方戰略清晰度的揣測，提高台海政治風險溢價，短期干擾外資持股意願。",
+      "headline_zh": "習近平新年賀詞背後，川普台灣言論成焦點",
+      "impact_zh": "地緣政治表態牽動美中台三角關係，市場緊盯半導體供應鏈潛在風險與外資避險情緒。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "外資動向",
         "台股大盤"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:42:44 GMT"
+    },
+    {
+      "headline_zh": "川普揮關稅大刀，國際銅價應聲飆漲",
+      "impact_zh": "新關稅推升金屬原物料進口成本與通膨預期，原物料板塊與製造業成本壓力同步升高。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "原物料/銅",
+        "通膨概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 08:17:57 GMT"
+    },
+    {
+      "headline_zh": "川普頻踩台灣主權紅線，外媒聚焦白宮動向",
+      "impact_zh": "反覆模糊美對台戰略承諾引發市場對地緣避險的重估，科技股估值面臨折價壓力。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "外匯市場"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 17:04:00 GMT"
     },
     {
-      "headline_zh": "川普禁賭命！簽法案禁止預測戰爭生死",
-      "impact_zh": "法規遏止以地緣衝突與人命為標的之投機行為，預計壓抑去中心化預測市場短期交易量。",
+      "headline_zh": "關稅退款破千億美元，美財政收支再添變數",
+      "impact_zh": "政府鉅額退款反映法律與貿易爭端代價，連帶影響進出口商獲利與聯邦財政赤字預期。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "美債",
+        "進出口貿易"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 01:06:32 GMT"
+    },
+    {
+      "headline_zh": "川普簽署新法，禁賭預測市場戰爭與死亡",
+      "impact_zh": "針對新興去中心化預測市場加強監管，打擊部分投機資金流向與加密博弈平台交易量。",
       "sentiment": "偏空警訊",
       "sectors": [
         "加密貨幣",
-        "Fintech",
-        "Web3概念"
+        "Fintech"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:07:54 GMT"
+      "pubDate": "Wed, 30 Dec 2026 20:38:08 GMT"
+    },
+    {
+      "headline_zh": "智庫警示：相比古巴事件，川普言行更能動搖北京",
+      "impact_zh": "美對中政策不確定性增加，企業長期海外布局面臨持續重整與政治風險定價。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "跨國製造業",
+        "航運物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObENRTEZsek84X3FEVFluOFdsSlBSR2hJbENQS1NoXzUwM01kVWd5N1ZoeVJPNlJ3MTQ2X1lnc1RScGpoNFpmaUw5WExRUmlLRVpkZk1ESFhIc3Z2S0V6anBqc2xGLV9IZ2lZckg2eDFKTkRzVGt5alp2UzAtRFNsUTF0MzBHUTJ5dHFwRnNUd1BkVzU4TGxBMXowc3lIaFo0VWVNQzNLQ2M3V2w2LXI0bkpVS3RjMXNma19aT2VR?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 23:19:58 GMT"
     }
   ]
 }

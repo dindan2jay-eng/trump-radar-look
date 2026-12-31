@@ -1,72 +1,77 @@
 {
-  "last_updated": "2026/12/31 12:41",
+  "last_updated": "2026/12/31 14:43",
   "items": [
     {
-      "headline_zh": "精煉銅加徵15%關稅，原物料通膨警鈴再響",
-      "impact_zh": "路透報導精煉銅將課關稅，推升電子與營建業原料成本，引發通膨與供應鏈重組擔憂。",
+      "headline_zh": "川普拍板對精煉銅課15%關稅，元旦生效",
+      "impact_zh": "進口關稅將提高精煉銅採購成本，加劇終端製造成本與通膨壓力，衝擊金屬供應鏈。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "原物料/銅",
-        "電子零組件",
-        "通膨概念"
+        "原物料/工業金屬",
+        "製造業",
+        "通膨概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 03:39:01 GMT"
+      "pubDate": "Thu, 31 Dec 2026 06:00:53 GMT"
     },
     {
-      "headline_zh": "川普簽署豪豬法案，台美安全合作再度升溫",
-      "impact_zh": "天下雜誌指出法案強化台灣防衛機制，市場高度聚焦國防軍工及地緣政治受惠題材。",
+      "headline_zh": "關稅大棒一揮！國際期銅價格應聲暴漲",
+      "impact_zh": "關稅消息迅速刺激期貨市場多頭情緒，推升銅價波動，牽動原物料開採族群走勢。",
       "sentiment": "偏多題材",
       "sectors": [
-        "國防軍工",
+        "原物料/工業金屬",
+        "電線電纜",
+        "期貨市場"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:48:45 GMT"
+    },
+    {
+      "headline_zh": "川普簽法案全面封殺中國車進口美國",
+      "impact_zh": "全面阻絕中國車企進軍美國，為美系車廠築起護城河，但美中經貿脫鉤風險再度升溫。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "汽車產業",
+        "電動車",
+        "美中貿易概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 04:30:42 GMT"
+    },
+    {
+      "headline_zh": "川普簽署豪豬法案，深化台美安全合作",
+      "impact_zh": "法案強化美對台國防援助機制，有助鞏固區域安全預期，牽動軍工與地緣板塊關注。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "軍工概念股",
+        "台海地緣政治",
         "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByTWViVGdNSVFlcGh6ZEpjRXB4YkRLSzdPNVJocjdDcFhUZVlYUVFvLWZLSzhMeTJqOWs4aVUyblhwdGY4dWZmcUQ2SHdpUk9qbGp6V2VyRThmUXdpeUxtTUR0dzZWcE0?oc=5",
       "pubDate": "Thu, 31 Dec 2026 00:52:22 GMT"
     },
     {
-      "headline_zh": "DJT年崩87%，川普概念股泡沫現形？",
-      "impact_zh": "雅虎財經報導該股重挫，投機買盤退潮，凸顯政治概念股缺乏基本面支撐的估值風險。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "美股迷因股",
-        "社群平台"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3hFSjZMY0hoVnNzcGRIQXpVSGtGbDJBeXJHY1U0QW5sb1AyOUlfMXdJVmF4QTJwaXctaTdMaDRfYUlQUm5sY2dBSzBqdzRVY243OVJaUzdNQ3ROQlBLdkNSeFcyblFZWkdhaWZzRjdyVWZTS1lULTlzeG55QmNpNjJPXzJ2UTVfdmJwVzUxYWdFams5QUpj?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 16:05:27 GMT"
-    },
-    {
-      "headline_zh": "禁賭戰爭與人命！川普簽法整頓預測市場",
-      "impact_zh": "Axios報導新法限制地緣政治下注，衝擊預測平台交易量，引發Web3衍生品監管疑慮。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "比特幣",
-        "金融科技"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 21:02:57 GMT"
-    },
-    {
-      "headline_zh": "川普再提台灣言論，市場緊盯地緣風險風向球",
-      "impact_zh": "CNN分析川普相關言論牽動美中台敏感神經，法人多抱持觀望態度以評估實際政策走向。",
+      "headline_zh": "川普屢稱台灣為中國一部分，市場神經緊繃",
+      "impact_zh": "言論引發對美方戰略清晰度的揣測，提高台海政治風險溢價，短期干擾外資持股意願。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "美債"
+        "外資動向",
+        "台股大盤"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 17:04:00 GMT"
     },
     {
-      "headline_zh": "關稅戰遺緒未解，美中供應鏈脫鉤成長期變數",
-      "impact_zh": "NPR回顧關稅政策影響，顯示美中貿易壁壘常態化，製造業與跨國供應鏈成本持續承壓。",
+      "headline_zh": "川普禁賭命！簽法案禁止預測戰爭生死",
+      "impact_zh": "法規遏止以地緣衝突與人命為標的之投機行為，預計壓抑去中心化預測市場短期交易量。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "關稅概念股",
-        "航運/物流"
+        "加密貨幣",
+        "Fintech",
+        "Web3概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkwwYVNhM3RsWTFSLTNfR2Fxb0R4YTVlcGNLdXlCMGI0THQ0a2xIaWhHaWpRUW41SjQtXzF0YlJBQ1ZXZUFPZERCNVhTQUJySUFOeTg3QWk2WUR5OGdwczJ4eXF5Yl8zQ202VE4tVnNlTTdnRWM1M3NmMUoyVk11TDVLeERSWWJlUHZJU003Mzl0Z3phWnBrWTdBMWZWb0p6RE5JZElBRG10TnpkclE?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:30:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:07:54 GMT"
     }
   ]
 }

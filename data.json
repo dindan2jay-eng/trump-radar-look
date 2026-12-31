@@ -1,73 +1,77 @@
 {
-  "last_updated": "2026/12/31 20:32",
+  "last_updated": "2027/01/01 00:35",
   "items": [
     {
-      "headline_zh": "川普又祭關稅大刀！國際銅價應聲暴衝",
-      "impact_zh": "關稅政策引發供應緊縮預期，原物料報價飆漲推升製造業成本與通膨疑慮。",
-      "sentiment": "偏多題材",
+      "headline_zh": "川普大嘴再惹禍！習近平罕見喊兩岸和平",
+      "impact_zh": "地緣政治不確定性升溫，牽動外資對台海局勢與台股半導體供應鏈風險溢價評估。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "原物料/銅",
-        "通膨概念股"
+        "台股大盤",
+        "台積電/半導體",
+        "國防軍工"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 09:57:46 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
     },
     {
-      "headline_zh": "精煉銅遭重擊！川普直接開徵15%關稅",
-      "impact_zh": "美方針對精煉銅進口加稅，衝擊全球金屬供應鏈並墊高下游電氣與電子業成本。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "基礎原物料",
-        "電子代工",
-        "電線電纜"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 11:10:14 GMT"
-    },
-    {
-      "headline_zh": "關稅戰大翻車？美政府退稅破千億美元",
-      "impact_zh": "司法判決迫使政府吐出巨額關稅，進口商短線獲資金回補，但美財政壓力劇增。",
+      "headline_zh": "關稅鬧劇認賠？美政府狠退千億美元退稅",
+      "impact_zh": "鉅額退稅反映先前關稅爭議與法律挑戰，短期緩解進口商金流但加重美財政赤字。",
       "sentiment": "偏多題材",
       "sectors": [
-        "零售通路",
-        "進出口貿易",
-        "美債"
+        "美債",
+        "零售/通路",
+        "航運/物流"
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
       "pubDate": "Thu, 31 Dec 2026 09:18:57 GMT"
     },
     {
-      "headline_zh": "川普嘴砲無礙？台灣140億美元軍購照跑",
-      "impact_zh": "軍購合約如期推進，暫時撫平市場對美方安全承諾生變的恐慌情緒。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "軍工概念股",
-        "台海地緣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcEpTZFVTcHFFcTluSS12S0U0S0I5bEZWYkhJZExsNjRpbUVNcWV3dW5rOEViSXIxLVU4aDBxdzBoUWZkdURLRHBLb05lVUJBcXlCUWY4aw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 08:56:00 GMT"
-    },
-    {
-      "headline_zh": "習近平談話前夕，川普台灣發言淪背景板",
-      "impact_zh": "美中台地緣角力升溫，言論交鋒促使國際資金提高對台海風險溢價的戒備。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "大盤指數"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 05:42:44 GMT"
-    },
-    {
-      "headline_zh": "疑美論再起！川普台灣言論被酸送禮北京",
-      "impact_zh": "外媒質疑美防衛承諾鬆動，加深科技供應鏈外移憂慮及外資觀望氣氛。",
+      "headline_zh": "銅價狂噴！川普突襲祭精煉銅15%關稅",
+      "impact_zh": "精煉銅關稅大幅拉高美企原料進口成本，直接刺激原物料報價與工業通膨預期。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "外資匯市"
+        "原物料/原油金屬",
+        "工業製造",
+        "電纜/電網"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFRyUTVTOFlGZ0F3Y0gtNE0tTTJVWDh5dWRCTmFndjBjeHhwZkN6YmFjZF9VZTdUYnhqUHZCN2Nxclp6TFJUdGxiMERxTTBGYU5rZ1FBNGpxVERwVldHSEE5VTJ3N24wR0h1dGp1WlFsWWx4cG5sN1NBeFJFb1lETFFB?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 10:39:20 GMT"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
+    },
+    {
+      "headline_zh": "一夜逆轉全年走勢！川普一紙公文引爆銅市",
+      "impact_zh": "突發政策扭轉原先銅市供需預期，期貨軋空行情迫使基金與對沖機構緊急調倉。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "原物料/原油金屬",
+        "期貨交易",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:37:28 GMT"
+    },
+    {
+      "headline_zh": "礦業股集體開香檳！關稅帶動期銅採礦齊飆",
+      "impact_zh": "美國本土及非受限產地礦商迎來定價紅利，帶動全球礦業權值股同步走揚。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "原物料/原油金屬",
+        "美股權值股",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE9wRnVjakZvNGJuRkZ6aHJUQ1JwTDg5X0VkcThwSUg1QVljMTRuYWhtS1prQUJReUlQcUNPMkw2cFJkeXlkellUdkdKT2l5OEZ5X0hpR0RQQVF5dUFJR0FDd1RMY0xpMkZtc2lYZGxBRGhZRXpDSktHUU1mRll4a0FtMFlOUE1vTHlvbmlYSkd5X1VsRDBkbEx3?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 14:17:00 GMT"
+    },
+    {
+      "headline_zh": "銅價暴衝嚇壞市場！製造業通膨警鈴再響",
+      "impact_zh": "銅被視為景氣金絲雀，突發暴漲可能推遲降息預期並壓縮終端電子製造毛利。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "電子製造",
+        "美聯準會/利率",
+        "通膨概念"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 15:06:57 GMT"
     }
   ]
 }

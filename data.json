@@ -1,77 +1,72 @@
 {
-  "last_updated": "2027/01/01 00:35",
+  "last_updated": "2027/01/01 01:31",
   "items": [
     {
-      "headline_zh": "川普大嘴再惹禍！習近平罕見喊兩岸和平",
-      "impact_zh": "地緣政治不確定性升溫，牽動外資對台海局勢與台股半導體供應鏈風險溢價評估。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "台積電/半導體",
-        "國防軍工"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
-    },
-    {
-      "headline_zh": "關稅鬧劇認賠？美政府狠退千億美元退稅",
-      "impact_zh": "鉅額退稅反映先前關稅爭議與法律挑戰，短期緩解進口商金流但加重美財政赤字。",
+      "headline_zh": "川普課精煉銅15%關稅 銅價暴衝",
+      "impact_zh": "突襲式關稅推升工業金屬成本，直接牽動全球原物料通膨與製造業供應鏈定價。",
       "sentiment": "偏多題材",
       "sectors": [
-        "美債",
-        "零售/通路",
-        "航運/物流"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 09:18:57 GMT"
-    },
-    {
-      "headline_zh": "銅價狂噴！川普突襲祭精煉銅15%關稅",
-      "impact_zh": "精煉銅關稅大幅拉高美企原料進口成本，直接刺激原物料報價與工業通膨預期。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/原油金屬",
-        "工業製造",
-        "電纜/電網"
+        "原物料/銅概念",
+        "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
       "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
     },
     {
-      "headline_zh": "一夜逆轉全年走勢！川普一紙公文引爆銅市",
-      "impact_zh": "突發政策扭轉原先銅市供需預期，期貨軋空行情迫使基金與對沖機構緊急調倉。",
+      "headline_zh": "川普失言掀波 習近平喊和平穩定兩岸",
+      "impact_zh": "美中台地緣政治雜音再度浮現，牽動國際外資對台海局勢與台股風險溢酬的敏感神經。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "台積電/半導體",
+        "大盤指數"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
+    },
+    {
+      "headline_zh": "川普一夜翻轉銅市整年走勢 空頭哀號",
+      "impact_zh": "政策變數讓大宗商品基本面瞬間改寫，引發期貨市場資金劇烈轉向與斷頭回補。",
       "sentiment": "偏多題材",
       "sectors": [
-        "原物料/原油金屬",
-        "期貨交易",
-        "關稅概念股"
+        "大宗商品",
+        "原物料/銅概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
       "pubDate": "Thu, 31 Dec 2026 12:37:28 GMT"
     },
     {
-      "headline_zh": "礦業股集體開香檳！關稅帶動期銅採礦齊飆",
-      "impact_zh": "美國本土及非受限產地礦商迎來定價紅利，帶動全球礦業權值股同步走揚。",
+      "headline_zh": "川普重提台灣防衛 分析師憂承諾生變",
+      "impact_zh": "川普質疑美軍協防承諾，增加台灣地緣風險溢價，可能抑制科技供應鏈評價水準。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台積電/半導體",
+        "軍工概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYm43QnFhOWVvcTVPdTVJZkFkdGs2S3lFY3FsZVp3dlhlQUxMdV9sN3p5YVBqc1dmYzItWVFMRnI5QWVMTkxIX3ZLaGhYejVlN0JlS3JLS01EeUdDM2tZNWx1ejYyUW5kbnJ6Uzg4VlUtVEp0SU5taDNONjZKRDlWMVhEaTB1SmhYbURwS2ZTWThjSFFhOE9GeTZLMFNYVTVOUXp3YzVkOE5zTFZTTG5TZVhtNV9UTlljX3I0TVlsNThsZmNsZUJaNWhIc0FYTVVuWXpJS9IB1AFBVV95cUxNX0t3NkZydUE1SW0wQ3lzcktxV2tJU0h2QTB3aXpXdkp1T1BQeGNNMWx0dk9QRUxwamg5RTdBVDZtd0p1SGV0M2JKNktJd0RLbmU1MW9iVGtaY2ZMLTBrQlBzVEI3ckpIUkc4Qm1pQU1Zcm1Sem1lTXkyeTFjcnk1ZDRGSVp3V1dfOGxOOXZ2ZXVpc2pGWFY3YkZpQVhDWWJPRmpGeTE1UFQ0NTE5S09tdmI1azYxYzJCTlNDMG9sTHhmbFhVZWhzTlllVVhTSUlDaTJkcA?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:31:53 GMT"
+    },
+    {
+      "headline_zh": "關稅點火 銅期貨與採礦概念股齊噴",
+      "impact_zh": "美國採礦股因關稅壁壘享價格紅利，帶動海外同業估值重估與原物料板塊吸金。",
       "sentiment": "偏多題材",
       "sectors": [
-        "原物料/原油金屬",
-        "美股權值股",
+        "美股採礦股",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE9wRnVjakZvNGJuRkZ6aHJUQ1JwTDg5X0VkcThwSUg1QVljMTRuYWhtS1prQUJReUlQcUNPMkw2cFJkeXlkellUdkdKT2l5OEZ5X0hpR0RQQVF5dUFJR0FDd1RMY0xpMkZtc2lYZGxBRGhZRXpDSktHUU1mRll4a0FtMFlOUE1vTHlvbmlYSkd5X1VsRDBkbEx3?oc=5",
       "pubDate": "Thu, 31 Dec 2026 14:17:00 GMT"
     },
     {
-      "headline_zh": "銅價暴衝嚇壞市場！製造業通膨警鈴再響",
-      "impact_zh": "銅被視為景氣金絲雀，突發暴漲可能推遲降息預期並壓縮終端電子製造毛利。",
-      "sentiment": "偏空警訊",
+      "headline_zh": "川普把台灣當中國？美對華政策恐轉向",
+      "impact_zh": "模糊兩岸定位的言論令美中台政策增添不可預測性，避險資產短線或受避險買盤追捧。",
+      "sentiment": "嘴砲觀望",
       "sectors": [
-        "電子製造",
-        "美聯準會/利率",
-        "通膨概念"
+        "美債",
+        "美元/外匯",
+        "台積電/半導體"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 15:06:57 GMT"
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtaUVNbjhTSXZSNnhJQjhZTVFaMU9oOTdZaW83NTJ1ZWhrRHdXLVZtak84UW91S2VyZXdEM1FSa0dSUVVfZFdGTkZ2SWRwNlozOHUzdkF2MkxMWnRLN3FLLUpzdjFRSkplbjRodFpB?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 16:57:34 GMT"
     }
   ]
 }

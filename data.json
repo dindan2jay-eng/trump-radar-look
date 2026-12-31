@@ -1,73 +1,71 @@
 {
-  "last_updated": "2027/01/01 05:26",
+  "last_updated": "2027/01/01 07:23",
   "items": [
     {
-      "headline_zh": "川普嘴砲再掀波瀾！習近平罕見喊話兩岸和平",
-      "impact_zh": "地緣政治溢價升溫，外資對台股避險情緒可能轉濃。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "加拿大車遭祭35%關稅 供應鏈恐大地震",
+      "impact_zh": "北美汽車高度分工體系受重創，整車與關鍵零組件成本面臨急遽拉升風險。",
+      "sentiment": "偏空警訊",
       "sectors": [
-        "台積電/半導體",
-        "國防軍工"
+        "汽車零組件",
+        "北美供應鏈"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 20:06:10 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 21:48:00 GMT"
     },
     {
-      "headline_zh": "一言不合課重稅！川普精煉銅關稅引爆原物料狂飆",
-      "impact_zh": "關稅直接拉高工業金屬進口成本，帶動國際銅價短線急噴。",
+      "headline_zh": "精煉銅遭課15%關稅 工業之母漲聲響起",
+      "impact_zh": "精煉銅進口稅負大增，將直接推升電網、電子及基礎設施產業的原物料進貨成本。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "原物料/金屬",
+        "工業製造"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:51:58 GMT"
+    },
+    {
+      "headline_zh": "關稅震撼彈點火 銅價飆出罕見漲幅",
+      "impact_zh": "期銅行情受關稅刺激短期暴衝，激勵大宗商品報價，並恐向中下游製程轉嫁成本。",
       "sentiment": "偏多題材",
       "sectors": [
-        "原物料/銅概念",
-        "電線電纜"
+        "原物料/金屬",
+        "商品期貨"
       ],
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
       "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
     },
     {
-      "headline_zh": "戰雲密布油價飆！美股跳水美債殖利率失控衝高",
-      "impact_zh": "中東衝突升級疑慮促使資金逃往原油，壓抑全球股市風險偏好。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "能源/原油",
-        "美債",
-        "美股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 20:09:00 GMT"
-    },
-    {
-      "headline_zh": "一夜翻轉全年度行情！川普關稅重塑全球銅市版圖",
-      "impact_zh": "政策干預造成市場劇烈重估，空單慘遭斷頭，波動度急劇擴大。",
+      "headline_zh": "簽署刺蝟法案簡化軍售 美台防務連線升溫",
+      "impact_zh": "對台軍售交付流程加速推進，牽動區域地緣敏感神經，同時帶動國防軍工題材能見度。",
       "sentiment": "偏多題材",
       "sectors": [
-        "原物料/金屬",
-        "期貨商品"
+        "軍工國防",
+        "地緣政治概念"
       ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:37:28 GMT"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUd5ZEM3WmF6NFFTamZHaHVPTXBkenFxRG5iYldiQW1XRzY0OEVGUHJaNDBUdnlLMWFoTUx6S25XZ09lRk02dUFiRWhQazgzREtNZVFqOHc2ZUdCTnFLdjM3Nk1lQXI3MWFRc19zaXNaWEV2eDJKQlhJc3RlUzMxNW1WUnhWWmJqcjJUdU5fQ2Q3N3RBbzJzbDlOR1VtRmVCeXVQY2JIRTE4NDZnclBhQtIBswFBVV95cUxOSWpnTTduMXRqeWFkbWNSWWpyZmpySXI3UFJWbjhSLUZJdDdORXItSlFUMWhfVzBmaGFtdWMyTm5Ha1VwWDVrb1ZmcXhTcXN1ZDBEQ3o3ODVxaTVoYWNsVEcwNzNDNFNLRlJVSzRwa01pSEpGWm9rSGlHcFZ6SlJKUTNIYnRRQ3JvUUZmcWswRDZiVFNyVi1paW1xeVNRT21oWWpTYTRKdGNCWGJlMVkySGJ0MA?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:37:52 GMT"
     },
     {
-      "headline_zh": "銅稅15%重擊科技與房產！通膨怪獸恐捲土重來",
-      "impact_zh": "基礎材料成本飆升恐轉嫁至終端硬體與建材，加重通膨與降息阻力。",
+      "headline_zh": "美加車稅重拳出擊 CNN警示全民買單",
+      "impact_zh": "關稅成本預期全數轉嫁給美國終端消費者，可能衝擊新車銷量並加劇通膨黏著度。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "科技硬體",
-        "營建房產",
-        "通膨概念"
+        "汽車產業",
+        "終端消費"
       ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlUxTkNBRWpzc00tbDF6aGtXdkRlZ0dNODlIdXFBZHhmc2R1WElvMFhxc1RYUlV4WjVJYkd2bmZ0MnFjcFNFQ0E3SGlzS0FNdjViXzl3dWhKYlZHY3E0dUhsUXFiMzN5bURraHVZakdnS0JlXzlpbGpvR2p2WWg2UjloV3YxaDBzT0N4RDNBVzVRNy1lUDA2Zkl3bWgyQWhwTWdDc09iRTgwZ3l40gGyAUFVX3lxTE9PSXFRS3hhVGZoQVBrTmRfeEo0Tmx2WE5DTXR0QWtLNl9JWUFOZTFEU0JuY2NrZ016eHVORkNRZkdrSE1MTWR0ellzRHpoVWdvUzJNSUNxUXRRMUdUNkkwb2Fvb1hvSlAycS1mLWtnTUFQZVFZR2pSMG9Mcm5JaTEzYTlyNG90dEctSXJRcUlHa2hFcEd4S01CMGVjbEJsWjdubV9LLXB1OGpFVTd4MEtKSUE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 18:09:32 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 22:08:43 GMT"
     },
     {
-      "headline_zh": "川普頻對台開砲！防衛承諾成謎重擊市場信心",
-      "impact_zh": "美國對台協防承諾不確定性增加，半導體供應鏈政治風險評級受壓。",
+      "headline_zh": "貿易戰再掀波瀾 35%車稅恐成談判籌碼",
+      "impact_zh": "高額關稅恐為重談自貿協定的施壓手段，市場觀望後續實施細節與兩國談判轉圜空間。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "美台概念股"
+        "跨國貿易",
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYm43QnFhOWVvcTVPdTVJZkFkdGs2S3lFY3FsZVp3dlhlQUxMdV9sN3p5YVBqc1dmYzItWVFMRnI5QWVMTkxIX3ZLaGhYejVlN0JlS3JLS01EeUdDM2tZNWx1ejYyUW5kbnJ6Uzg4VlUtVEp0SU5taDNONjZKRDlWMVhEaTB1SmhYbURwS2ZTWThjSFFhOE9GeTZLMFNYVTVOUXp3YzVkOE5zTFZTTG5TZVhtNV9UTlljX3I0TVlsNThsZmNsZUJaNWhIc0FYTVVuWXpJS9IB1AFBVV95cUxNX0t3NkZydUE1SW0wQ3lzcktxV2tJU0h2QTB3aXpXdkp1T1BQeGNNMWx0dk9QRUxwamg5RTdBVDZtd0p1SGV0M2JKNktJd0RLbmU1MW9iVGtaY2ZMLTBrQlBzVEI3ckpIUkc4Qm1pQU1Zcm1Sem1lTXkyeTFjcnk1ZDRGSVp3V1dfOGxOOXZ2ZXVpc2pGWFY3YkZpQVhDWWJPRmpGeTE1UFQ0NTE5S09tdmI1azYxYzJCTlNDMG9sTHhmbFhVZWhzTlllVVhTSUlDaTJkcA?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 11:31:53 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 18:05:18 GMT"
     }
   ]
 }

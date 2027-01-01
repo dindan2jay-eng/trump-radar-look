@@ -1,77 +1,72 @@
 {
-  "last_updated": "2027/01/01 20:31",
+  "last_updated": "2027/01/01 23:37",
   "items": [
     {
-      "headline_zh": "關稅打水漂？川普政府退稅破千億美元",
-      "impact_zh": "ABC報導指政府退稅達千億，有助舒緩進口商成本壓力，市場密切關注通膨走勢。",
+      "headline_zh": "川普簽署豪豬法案！對台軍售流程全面加速",
+      "impact_zh": "法案加速美對台軍售，市場關注地緣政治升溫及台美軍工、國防供應鏈後續動能。",
       "sentiment": "偏多題材",
       "sectors": [
-        "關稅概念股",
-        "美股航運/零售",
-        "美債"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 09:13:26 GMT"
-    },
-    {
-      "headline_zh": "原物料中槍！川普宣布進口銅課15%關稅",
-      "impact_zh": "半島電視台指出關稅將推升工業成本，恐使製造業通膨反彈並壓抑電網資本支出。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/銅概念股",
-        "工業製造",
-        "綠能電網"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 01:52:54 GMT"
-    },
-    {
-      "headline_zh": "換馬衝刺？川普投組砍博通轉押新AI股",
-      "impact_zh": "Nasdaq報導其持倉調整，市場聚焦AI次族群輪動是否影響大型晶片股資金佈局。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "AI概念股",
-        "台積電/半導體",
-        "美股科技股"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ29vVDBqSUhYVE9jaTZDc0hxSEYtdmhnb0pNX1dlVXJiR0IwcEJlMk1OMHN6Q3Rfenlqcy1lTGVpbW1zUzl1SjBTXzNqazh3TnRHS2RjVXVhS1V1WmhuTWdOUE40MEFoTXpLazJRR1lQa2s0ak1JSldGWHgxeTd3XzVpVm1EOFdZZ2pkaW1yTXRuUDBDeHc1RHVzV29Gdm44RTlQTzRQUjhyUUlHSkFzYVNxZHlDblU?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 10:17:00 GMT"
-    },
-    {
-      "headline_zh": "刺蝟法案簽署！川普簡化對台軍售流程",
-      "impact_zh": "美國之音報導美方簡化交運程序，強化台灣防衛能量，帶動區域地緣避險與軍工關注。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "軍工概念股",
-        "台股大盤",
-        "外匯/避險資產"
+        "軍工國防",
+        "地緣政治概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUd5ZEM3WmF6NFFTamZHaHVPTXBkenFxRG5iYldiQW1XRzY0OEVGUHJaNDBUdnlLMWFoTUx6S25XZ09lRk02dUFiRWhQazgzREtNZVFqOHc2ZUdCTnFLdjM3Nk1lQXI3MWFRc19zaXNaWEV2eDJKQlhJc3RlUzMxNW1WUnhWWmJqcjJUdU5fQ2Q3N3RBbzJzbDlOR1VtRmVCeXVQY2JIRTE4NDZnclBhQtIBswFBVV95cUxOSWpnTTduMXRqeWFkbWNSWWpyZmpySXI3UFJWbjhSLUZJdDdORXItSlFUMWhfVzBmaGFtdWMyTm5Ha1VwWDVrb1ZmcXhTcXN1ZDBEQ3o3ODVxaTVoYWNsVEcwNzNDNFNLRlJVSzRwa01pSEpGWm9rSGlHcFZ6SlJKUTNIYnRRQ3JvUUZmcWswRDZiVFNyVi1paW1xeVNRT21oWWpTYTRKdGNCWGJlMVkySGJ0MA?oc=5",
       "pubDate": "Thu, 31 Dec 2026 19:37:52 GMT"
     },
     {
-      "headline_zh": "口水戰開打！台灣官方回擊川普言論",
-      "impact_zh": "NPR報導雙方隔空表態，凸顯台美經貿與防衛歧見，引發外資短線觀望氣氛。",
+      "headline_zh": "關稅大棒揮向原物料！美對進口銅加徵15%",
+      "impact_zh": "銅價面臨關稅推升成本壓力，直接牽動全球工業製程、電力及散熱線纜等供應鏈定價。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "原物料/銅",
+        "電子零組件",
+        "關稅概念股"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 01:52:54 GMT"
+    },
+    {
+      "headline_zh": "加稅前先上車？川普帳戶遭爆四度加碼自由港",
+      "impact_zh": "外媒披露其持股在銅關稅前夕異動，引發市場對美股礦業龍頭政策紅利與監管審查的揣測。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "美股礦業",
+        "原物料/銅"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTdXaVFuN1NmZ212YzdCU0NzQ09DcDQ5dlZFUnA0WTlnZWxSUTFRUElYcjFWUWIyVTgwRzlvY3NFTXFUMnF5YmR3M3dMTWY2VzlBSUdDejNfRW5CU0tjNVY5RW90VzQxM1J0MDc2Y2VXQTNfNnVPX043Wk0zc2hBQTV3UlpUbjVaaDVLaVE3VGJ5eEYwUVEyMk1VYVpPVXhpLUJ4dlF2ejRFdWVh?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 13:52:00 GMT"
+    },
+    {
+      "headline_zh": "川普投資組合砍博通！資金轉進高爆發AI股",
+      "impact_zh": "報導引發散戶跟單效應，加劇半導體權值股與中小型AI潛力股之間的資金輪動。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "AI概念股",
+        "半導體/博通"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ29vVDBqSUhYVE9jaTZDc0hxSEYtdmhnb0pNX1dlVXJiR0IwcEJlMk1OMHN6Q3Rfenlqcy1lTGVpbW1zUzl1SjBTXzNqazh3TnRHS2RjVXVhS1V1WmhuTWdOUE40MEFoTXpLazJRR1lQa2s0ak1JSldGWHgxeTd3XzVpVm1EOFdZZ2pkaW1yTXRuUDBDeHc1RHVzV29Gdm44RTlQTzRQUjhyUUlHSkFzYVNxZHlDblU?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 10:17:00 GMT"
+    },
+    {
+      "headline_zh": "回應川普發言！台灣總統重申兩岸互不隸屬",
+      "impact_zh": "地緣政治口水戰再起，外資可能暫時提高台海風險溢價，短線壓抑台股大型權值股評價。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "台股大盤",
+        "台積電/半導體"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 03:05:02 GMT"
+    },
+    {
+      "headline_zh": "外媒社論警告：川普在台灣議題上公然玩火",
+      "impact_zh": "美主流財經媒體示警政策不確定性，市場觀望後續是否引發更嚴格的晶片輸中或關稅審查。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "台股大盤",
-        "匯市"
+        "美股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUZqMEZselZxX2lsR0twNVI2ckZKMWlLV1JyQXFreUhTNzQ3eWVoc3NQeUo4WEJnb1RCcU83anVZTzhkdUxVRHFqRGYzQlZYSWpfM0Y1T0VEbFdfVnB4NFY1S1BDLXZWSlZpd09fZzBkemxta25oNk9obUxKSzBFZG9jdGI3MGlVRC1ieFlDQjI?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 09:14:39 GMT"
-    },
-    {
-      "headline_zh": "川普言論惹議！習近平呼籲台海和平",
-      "impact_zh": "路透報導習近平發言降溫美方言論引起的緊張，市場持續關注美中台三角互動動向。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台股大盤",
-        "大中華股市",
-        "美中關係概念"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 00:15:14 GMT"
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OXQxOTc3SFVPb1V3U2toam9WMU5sU1NVaGJyZXhxSWdFZTJwMEluTHFGRC00Slh4dUhheDZ1ZnhtbUlhcngyb28wVEs4MWJHQW00NUZMWEwzc3RELWtzbkpYWnVIZVkxODJzNHdrT1c2cDlCVGlNTGx1M1VLdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 23:34:00 GMT"
     }
   ]
 }

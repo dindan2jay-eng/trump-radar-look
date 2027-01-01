@@ -1,69 +1,69 @@
 {
-  "last_updated": "2027/01/02 03:31",
+  "last_updated": "2027/01/02 04:24",
   "items": [
     {
-      "headline_zh": "川普祭15%關稅，銅價創一年半最大漲幅！",
-      "impact_zh": "關稅政策引發原物料供應擔憂，帶動金屬原物料價格暴漲，增加製造業通膨成本壓力。",
+      "headline_zh": "簽署豪豬法案！川普加速軍售把台灣武裝成刺蝟",
+      "impact_zh": "法案簡化對台軍售流程，地緣溢價升高，國防軍工與航太零組件供應鏈備受市場關注。",
+      "sentiment": "偏多題材",
+      "sectors": [
+        "國防軍工",
+        "航太零組件"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUd5ZEM3WmF6NFFTamZHaHVPTXBkenFxRG5iYldiQW1XRzY0OEVGUHJaNDBUdnlLMWFoTUx6S25XZ09lRk02dUFiRWhQazgzREtNZVFqOHc2ZUdCTnFLdjM3Nk1lQXI3MWFRc19zaXNaWEV2eDJKQlhJc3RlUzMxNW1WUnhWWmJqcjJUdU5fQ2Q3N3RBbzJzbDlOR1VtRmVCeXVQY2JIRTE4NDZnclBhQtIBswFBVV95cUxOSWpnTTduMXRqeWFkbWNSWWpyZmpySXI3UFJWbjhSLUZJdDdORXItSlFUMWhfVzBmaGFtdWMyTm5Ha1VwWDVrb1ZmcXhTcXN1ZDBEQ3o3ODVxaTVoYWNsVEcwNzNDNFNLRlJVSzRwa01pSEpGWm9rSGlHcFZ6SlJKUTNIYnRRQ3JvUUZmcWswRDZiVFNyVi1paW1xeVNRT21oWWpTYTRKdGNCWGJlMVkySGJ0MA?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 19:37:52 GMT"
+    },
+    {
+      "headline_zh": "川普祭15%重稅！國際銅價狂飆創半年新高",
+      "impact_zh": "關稅帶動原物料報價大漲，不僅加劇製造業成本壓力，更引發通膨反彈的市場疑慮。",
       "sentiment": "偏空警訊",
       "sectors": [
         "原物料/金屬",
+        "電線電纜",
         "工業製造"
       ],
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
       "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
     },
     {
-      "headline_zh": "加拿大汽車關稅拔高至35%！貿易戰升級",
-      "impact_zh": "北美汽車供應鏈面臨重組風險，車廠成本驟增恐直接打擊車用零組件及整車廠獲利表現。",
+      "headline_zh": "關稅大棒再加碼！加拿大汽車硬砍35%重稅",
+      "impact_zh": "北美汽車供應鏈整合破局風險遽增，整車與零組件車廠面臨獲利壓縮及斷鏈考驗。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "汽車零組件",
+        "汽車及零組件",
         "關稅概念股"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
       "pubDate": "Fri, 01 Jan 2027 12:18:00 GMT"
     },
     {
-      "headline_zh": "川普簽署法案挺台美太空合作，台廠迎轉機？",
-      "impact_zh": "法案強化美台在航太及衛星技術合作，市場預期低軌衛星與航太通訊供應鏈可望獲得關注。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "低軌衛星",
-        "航太國防",
-        "半導體"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSZXJNS1JPYTBrT2Eza2hLR3A0a1FsT2xEQ2Q0MGh1dGNWbnoxZk9CUnJHS1J0aUNEaVRQalFNdEs1aWpnQldPbFAtQndtVHBiR01ESFJDZ0FsN05raU40OTI2TFpUUll2cElmTDhzaUFFUzMzeXhvYw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 16:00:00 GMT"
-    },
-    {
-      "headline_zh": "川普言論惹議！習近平喊話維持台海和平",
-      "impact_zh": "大國政治言論交鋒引發地緣政治變數，外資對台海情勢觀望，牽動權值股與外匯市場避險情緒。",
+      "headline_zh": "川普放話攪局！習近平喊兩岸和平先按捺局勢",
+      "impact_zh": "中美台三方角力加劇，言論牽動外資對台股的地緣風險評估與半導體供應鏈穩定性。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "外匯/新台幣"
+        "外資權值股"
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
       "pubDate": "Fri, 01 Jan 2027 00:15:14 GMT"
     },
     {
-      "headline_zh": "台灣官方反駁川普言論，市場審慎看晶片戰",
-      "impact_zh": "言論爭端加深市場對晶片產業政策與地緣風險的敏感度，半導體板塊短期估值面臨情緒考驗。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "不甘當提款機！台灣官方罕見強硬回擊川普",
+      "impact_zh": "台美經貿與防衛保護費爭端檯面化，恐牽動台積電赴美布局及外資短期避險情緒。",
+      "sentiment": "偏空警訊",
       "sectors": [
         "台積電/半導體",
-        "美股ETF"
+        "美股ADR"
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUZqMEZselZxX2lsR0twNVI2ckZKMWlLV1JyQXFreUhTNzQ3eWVoc3NQeUo4WEJnb1RCcU83anVZTzhkdUxVRHFqRGYzQlZYSWpfM0Y1T0VEbFdfVnB4NFY1S1BDLXZWSlZpd09fZzBkemxta25oNk9obUxKSzBFZG9jdGI3MGlVRC1ieFlDQjI?oc=5",
       "pubDate": "Fri, 01 Jan 2027 09:14:39 GMT"
     },
     {
-      "headline_zh": "川普概念股翻倍飆！2026神操作引發熱議",
-      "impact_zh": "名人效應吸引市場目光，雖然提振特定題材買氣，但政策概念股波動劇烈，投機成分居多。",
-      "sentiment": "嘴砲觀望",
+      "headline_zh": "嘴砲歸嘴砲！川普概念股一年暴賺近三倍",
+      "impact_zh": "政策題材股投機氣氛高漲，市場追逐政策受惠特定標的，但本益比過高易引發大幅波動。",
+      "sentiment": "偏多題材",
       "sectors": [
-        "美股概念股",
-        "散戶人氣股"
+        "川普概念股",
+        "美股投機股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjJoWnhVM3RtU0EzMjYxRllpeERRUWtwYTI4ZFJzNlVOZlZycnF2NTJmemNfYnZwdlE3OGxqdEFrLUJmcnpVa1RneW1xOFdPV21Rdk81UE16cER3enRUNlVuTmZKaXJfWkRGenJZb1JUSGxQRXZCRmJkMjV5cjJOS0JZZXJsZEV6YXlIYzZVbjcybkk?oc=5",
       "pubDate": "Fri, 01 Jan 2027 17:43:49 GMT"

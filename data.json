@@ -1,42 +1,54 @@
 {
-  "last_updated": "2027/01/01 10:39",
+  "last_updated": "2027/01/01 11:41",
   "items": [
     {
-      "headline_zh": "習大大喊和平！川普大嘴巴又讓台海心驚驚",
-      "impact_zh": "地緣政治緊張加劇恐引發外資避險情緒，加劇台股與科技權值股波動。",
+      "headline_zh": "路透：川普言論引波瀾，習近平促兩岸和平",
+      "impact_zh": "據路透報導，地緣政治言論引發市場擔憂，外資對台股供應鏈態度轉趨審慎觀望。",
       "sentiment": "嘴砲觀望",
       "sectors": [
-        "台積電/半導體",
-        "國防軍工"
+        "台股大盤",
+        "台積電/半導體"
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
       "pubDate": "Fri, 01 Jan 2027 00:15:14 GMT"
     },
     {
-      "headline_zh": "關稅大棒一揮！銅價創一年半最大單日漲幅",
-      "impact_zh": "原物料成本暴增墊高通膨預期，電線電纜及終端硬體製造成本承壓。",
-      "sentiment": "偏空警訊",
-      "sectors": [
-        "原物料/銅",
-        "電子零組件"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
-    },
-    {
-      "headline_zh": "川普簽署豪豬法案！加速對台軍售大放送",
-      "impact_zh": "法案加速軍品交貨時程，軍工概念股獲題材催化，但牽動中美地緣神經。",
+      "headline_zh": "美國之音：川普簽署豪豬法案加速對台軍售",
+      "impact_zh": "美國之音指出軍售審批流程將獲簡化，市場聚焦國防軍工板塊未來採購訂單放量。",
       "sentiment": "偏多題材",
       "sectors": [
-        "國防軍工",
-        "航太概念股"
+        "軍工航太",
+        "地緣政治概念"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUd5ZEM3WmF6NFFTamZHaHVPTXBkenFxRG5iYldiQW1XRzY0OEVGUHJaNDBUdnlLMWFoTUx6S25XZ09lRk02dUFiRWhQazgzREtNZVFqOHc2ZUdCTnFLdjM3Nk1lQXI3MWFRc19zaXNaWEV2eDJKQlhJc3RlUzMxNW1WUnhWWmJqcjJUdU5fQ2Q3N3RBbzJzbDlOR1VtRmVCeXVQY2JIRTE4NDZnclBhQtIBswFBVV95cUxOSWpnTTduMXRqeWFkbWNSWWpyZmpySXI3UFJWbjhSLUZJdDdORXItSlFUMWhfVzBmaGFtdWMyTm5Ha1VwWDVrb1ZmcXhTcXN1ZDBEQ3o3ODVxaTVoYWNsVEcwNzNDNFNLRlJVSzRwa01pSEpGWm9rSGlHcFZ6SlJKUTNIYnRRQ3JvUUZmcWswRDZiVFNyVi1paW1xeVNRT21oWWpTYTRKdGNCWGJlMVkySGJ0MA?oc=5",
       "pubDate": "Thu, 31 Dec 2026 19:37:52 GMT"
     },
     {
-      "headline_zh": "加拿大車倒大楣！川普祭35%關稅戰火再起",
-      "impact_zh": "北美汽車供應鏈面臨重組陣痛，車價恐轉嫁終端並重挫跨國車企獲利。",
+      "headline_zh": "CNBC：川普祭15%關稅，銅價創波段新高",
+      "impact_zh": "據CNBC報導，關稅政策迅速推升工業金屬價格，加劇下游製造與用銅產業成本負擔。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "原物料/金屬",
+        "電線電纜",
+        "製造業"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
+    },
+    {
+      "headline_zh": "華爾街日報評論：川普台灣政策被指玩火",
+      "impact_zh": "華爾街日報社論警告台海政策不確定性升高，市場避險需求可能帶動債券與美元波動。",
+      "sentiment": "嘴砲觀望",
+      "sectors": [
+        "美債",
+        "避險資產"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OXQxOTc3SFVPb1V3U2toam9WMU5sU1NVaGJyZXhxSWdFZTJwMEluTHFGRC00Slh4dUhheDZ1ZnhtbUlhcngyb28wVEs4MWJHQW00NUZMWEwzc3RELWtzbkpYWnVIZVkxODJzNHdrT1c2cDlCVGlNTGx1M1VLdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 23:34:00 GMT"
+    },
+    {
+      "headline_zh": "FT：川普擬對加拿大汽車課徵35%關稅",
+      "impact_zh": "金融時報報導貿易摩擦加劇，高額關稅預期重挫北美汽車供應鏈整體獲利能見度。",
       "sentiment": "偏空警訊",
       "sectors": [
         "汽車零組件",
@@ -46,26 +58,15 @@
       "pubDate": "Thu, 31 Dec 2026 18:05:18 GMT"
     },
     {
-      "headline_zh": "創85年最慘紀錄！標普連跌四個月慘澹封關",
-      "impact_zh": "歷史級技術破位打擊多頭信心，市場避險需求攀升，壓抑美股新春開局。",
+      "headline_zh": "NBC：標普創1941年來首見連跌四月封關",
+      "impact_zh": "據NBC報導，美股罕見長跌收年，引發投資人對經濟基本面與流動性前景的普遍擔憂。",
       "sentiment": "偏空警訊",
       "sectors": [
         "美股大盤",
-        "美債"
+        "ETF"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
       "pubDate": "Thu, 31 Dec 2026 21:36:31 GMT"
-    },
-    {
-      "headline_zh": "拿台灣玩火？外媒痛批川普言論引爆地緣地雷",
-      "impact_zh": "輿論擔憂白宮政策反覆不定，外資對台海地緣風險溢價調高，擾動資金動向。",
-      "sentiment": "嘴砲觀望",
-      "sectors": [
-        "台積電/半導體",
-        "外匯/台幣"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OXQxOTc3SFVPb1V3U2toam9WMU5sU1NVaGJyZXhxSWdFZTJwMEluTHFGRC00Slh4dUhheDZ1ZnhtbUlhcngyb28wVEs4MWJHQW00NUZMWEwzc3RELWtzbkpYWnVIZVkxODJzNHdrT1c2cDlCVGlNTGx1M1VLdw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 23:34:00 GMT"
     }
   ]
 }

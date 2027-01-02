@@ -1,74 +1,68 @@
 {
-  "last_updated": "2027/01/02 07:19",
+  "last_updated": "2027/01/02 10:33",
   "items": [
     {
-      "headline_zh": "川普祭15%關稅！國際銅價創逾一年最大漲幅",
-      "impact_zh": "關稅政策引發原物料供應鏈成本壓力，推升通膨預期並加重工業製造業成本負擔。",
+      "headline_zh": "川普祭15%銅關稅！原物料應聲飆漲創紀錄",
+      "impact_zh": "據CNBC報導，關稅推升精煉銅進口成本，帶動原物料價格大幅波動，增添製造業通膨壓力。",
       "sentiment": "偏空警訊",
       "sectors": [
         "原物料/金屬",
-        "工業製造",
-        "通膨概念"
+        "工業製造"
       ],
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
       "pubDate": "Thu, 31 Dec 2026 12:52:18 GMT"
     },
     {
-      "headline_zh": "川普簽署豪豬法案！加速對台軍售引市場聚焦",
-      "impact_zh": "美對台軍售程序簡化牽動區域地緣政治，國防軍工板塊受關注，亦為供應鏈增添地緣變數。",
-      "sentiment": "偏多題材",
-      "sectors": [
-        "軍工國防",
-        "地緣政治概念",
-        "台股大盤"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUd5ZEM3WmF6NFFTamZHaHVPTXBkenFxRG5iYldiQW1XRzY0OEVGUHJaNDBUdnlLMWFoTUx6S25XZ09lRk02dUFiRWhQazgzREtNZVFqOHc2ZUdCTnFLdjM3Nk1lQXI3MWFRc19zaXNaWEV2eDJKQlhJc3RlUzMxNW1WUnhWWmJqcjJUdU5fQ2Q3N3RBbzJzbDlOR1VtRmVCeXVQY2JIRTE4NDZnclBhQtIBswFBVV95cUxOSWpnTTduMXRqeWFkbWNSWWpyZmpySXI3UFJWbjhSLUZJdDdORXItSlFUMWhfVzBmaGFtdWMyTm5Ha1VwWDVrb1ZmcXhTcXN1ZDBEQ3o3ODVxaTVoYWNsVEcwNzNDNFNLRlJVSzRwa01pSEpGWm9rSGlHcFZ6SlJKUTNIYnRRQ3JvUUZmcWswRDZiVFNyVi1paW1xeVNRT21oWWpTYTRKdGNCWGJlMVkySGJ0MA?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 19:37:52 GMT"
-    },
-    {
-      "headline_zh": "回應川普發言！台灣總統重申立場牽動地緣避險",
-      "impact_zh": "政治言論交鋒或短線升溫地緣避險情緒，市場關注外資對半導體板塊與台幣匯率的態度。",
+      "headline_zh": "反擊川普言論！台灣官方表態引發市場關注",
+      "impact_zh": "據NPR報導，台灣針對川普發言進行反駁，市場關注美台經貿與半導體供應鏈後續政策動向。",
       "sentiment": "嘴砲觀望",
       "sectors": [
         "台積電/半導體",
-        "外匯/台幣",
         "台股大盤"
       ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 03:05:02 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUZqMEZselZxX2lsR0twNVI2ckZKMWlLV1JyQXFreUhTNzQ3eWVoc3NQeUo4WEJnb1RCcU83anVZTzhkdUxVRHFqRGYzQlZYSWpfM0Y1T0VEbFdfVnB4NFY1S1BDLXZWSlZpd09fZzBkemxta25oNk9obUxKSzBFZG9jdGI3MGlVRC1ieFlDQjI?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 09:14:39 GMT"
     },
     {
-      "headline_zh": "川普升級美加貿易戰！加拿大評估反擊動搖市場",
-      "impact_zh": "美加貿易摩擦升級衝擊跨境貿易流動，關稅威脅與反制措施使北美市場承壓。",
+      "headline_zh": "外媒示警川普在台海玩火 地緣政治風險攀升",
+      "impact_zh": "據華爾街日報評論，川普政策引發地緣政治不確定性，可能加劇科技供應鏈的避險與觀望情緒。",
       "sentiment": "偏空警訊",
       "sectors": [
-        "北美供應鏈",
-        "匯市/加幣",
-        "關稅概念股"
+        "台積電/半導體",
+        "避險資產"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 19:19:33 GMT"
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OXQxOTc3SFVPb1V3U2toam9WMU5sU1NVaGJyZXhxSWdFZTJwMEluTHFGRC00Slh4dUhheDZ1ZnhtbUlhcngyb28wVEs4MWJHQW00NUZMWEwzc3RELWtzbkpYWnVIZVkxODJzNHdrT1c2cDlCVGlNTGx1M1VLdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 23:34:00 GMT"
     },
     {
-      "headline_zh": "美加關稅刀口向內？汽車供應鏈挫著等",
-      "impact_zh": "北美車廠組裝仰賴跨境零組件流通，若落實高額關稅恐直接衝擊汽車業獲利能力。",
+      "headline_zh": "美加貿易戰升溫！卡尼擬強力反擊川普關稅",
+      "impact_zh": "據紐約時報報導，美加貿易爭端加劇恐衝擊跨境供應鏈穩定性，增加北美貿易壁壘與摩擦成本。",
+      "sentiment": "偏空警訊",
+      "sectors": [
+        "關稅概念股",
+        "跨國物流"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 21:28:26 GMT"
+    },
+    {
+      "headline_zh": "加拿大車件恐遭課稅 汽車供應鏈面臨考驗",
+      "impact_zh": "據WGRZ報導，若對加汽車零組件加徵關稅，將直接拉高組裝成本，牽動北美車廠獲利表現。",
       "sentiment": "偏空警訊",
       "sectors": [
         "汽車零組件",
-        "傳統車廠",
-        "北美供應鏈"
+        "關稅概念股"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNM1hVU0RFdTF2OVBoZVhlaGtnT1JMcDItbm1oUTZpUDdMMTZDUlhpUlV2VFlhWmRyUUpPYk1IbGNvN29mUWF5TXMtc0pneU1WaTI3ek5zY3hoUE9naVJGN19FZXFrTzF3RGJxZjZTWUhrSjAzREdjUXZlN3pQZzRmbGxKOHNPY2E1dkxyd2c2MlV5S1hSNkZ5VXp1cHZIX2pxSHJ0a18wdTdFMlZjUVBpRGczVmg2NDl3SmhraDZmRFl0Mmc4M1lZMjVWZDQ1czRydjBxaTZCSUZxQUp0T3VqWUM3bWpxcUctUmRUb0g4R0g1ZkpRM1E?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 22:43:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1VsSDVhYjBRWEhkenRwYnpZTThYV0VLXzhsNmtQUlBvMEo3ODVud0JvdnFORENfU2hSZlROdTUyVHJldVBZQnA5NUFuUU5HOG55UG16akYwNTZuMmNpT21aZkYycDNyd3B3ekVpOGZMMF9LM05MWkRaM1lqeHBmLXBzTGpKb1diNXFtTlFfRU1ZT1FvNzdQRGMycGFMTjFrNk9TR1gtR1lrS29wQmZtQ29mM2k4VWlsalZBRmZqMnlQOXdwZmRwOWY2cFp6SzBWVlFSLW9jV1BHY2N4Z09ZQ25SbTB6T3BIOFE?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 00:07:00 GMT"
     },
     {
-      "headline_zh": "沾光川普股價翻三倍！政策紅利股成吸金焦點",
-      "impact_zh": "報導指出川普相關持股表現強勁，帶動市場投機資金追逐政策受惠題材，加速族群輪動。",
+      "headline_zh": "川普概念股狂飆近三倍！政策題材引爆投機潮",
+      "impact_zh": "據Yahoo Finance報導，特定受惠標的漲幅顯著，帶動市場資金短期追逐政策相關題材。",
       "sentiment": "偏多題材",
       "sectors": [
-        "美股大盤",
-        "川普概念股",
-        "投機資金"
+        "美股",
+        "政策受惠股"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjJoWnhVM3RtU0EzMjYxRllpeERRUWtwYTI4ZFJzNlVOZlZycnF2NTJmemNfYnZwdlE3OGxqdEFrLUJmcnpVa1RneW1xOFdPV21Rdk81UE16cER3enRUNlVuTmZKaXJfWkRGenJZb1JUSGxQRXZCRmJkMjV5cjJOS0JZZXJsZEV6YXlIYzZVbjcybkk?oc=5",
       "pubDate": "Fri, 01 Jan 2027 17:43:49 GMT"
